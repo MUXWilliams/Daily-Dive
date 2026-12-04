@@ -4322,3 +4322,36 @@ def test_only_the_automatic_run_passes_weekly():
     build = steps["Build issue from live feeds"]
     assert build["env"]["IN_WEEKLY"] == "${{ github.event_name == 'schedule' || inputs.automatic }}"
     assert 'if [ "$IN_WEEKLY" = "true" ]; then ARGS="$ARGS --weekly"; fi' in build["run"]
+
+
+def test_a_failed_pages_deploy_is_retried_once_before_the_run_goes_red():
+    """2026-12-04: the issue was emailed and committed, then Deploy to Pages
+    failed on a GitHub hiccup. The fallbacks skip once the issue is committed,
+    so without a retry the site stays a week behind until someone notices."""
+    wf = _strict_yaml(Path(".github/workflows/daily.yml"))
+    build = wf["jobs"]["build"]
+    steps = build["steps"]
+    names = [s.get("name", "") for s in steps]
+    by_name = {s.get("name"): s for s in steps}
+
+    first = by_name["Deploy to Pages"]
+    wait = by_name["Wait before retrying the deploy"]
+    retry = by_name["Retry the deploy to Pages"]
+
+    # The first attempt may fail without ending the job; the retry may not.
+    assert first["continue-on-error"] is True
+    assert "continue-on-error" not in retry
+    assert first["uses"] == retry["uses"] == "actions/deploy-pages@v4"
+
+    # The retry runs only after a failed first attempt, and only when publishing.
+    only_on_failure = "steps.gate.outputs.publish == 'true' && steps.deploy.outcome == 'failure'"
+    assert wait["if"] == retry["if"] == only_on_failure
+    assert wait["run"].strip() == "sleep 60"
+
+    order = [names.index(n) for n in ("Deploy to Pages", "Wait before retrying the deploy",
+                                      "Retry the deploy to Pages", "Fail if the send was refused")]
+    assert order == sorted(order), "retry before the send-failure step can end the run"
+
+    # The environment link comes from whichever attempt succeeded.
+    assert build["environment"]["url"] == (
+        "${{ steps.deploy.outputs.page_url || steps.deploy_retry.outputs.page_url }}")
