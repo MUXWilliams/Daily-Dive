@@ -180,7 +180,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy_retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -504,9 +504,26 @@ jobs:
         with:
           path: site/
 
+      # One retry, a minute later. On 2026-12-04 the issue was built, committed
+      # and emailed, and then this step failed in under a second: "Fetching
+      # artifact metadata failed ... Please re-run the deployment at a later
+      # time." A GitHub hiccup, not ours, but the later fallback runs skip at
+      # the guard once the issue is committed, so nothing else would have
+      # published it. The site stayed on the previous week until someone ran
+      # Redeploy the site by hand. If the retry fails too, the run goes red.
       - name: Deploy to Pages
         id: deploy
         if: steps.gate.outputs.publish == 'true'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Wait before retrying the deploy
+        if: steps.gate.outputs.publish == 'true' && steps.deploy.outcome == 'failure'
+        run: sleep 60
+
+      - name: Retry the deploy to Pages
+        id: deploy_retry
+        if: steps.gate.outputs.publish == 'true' && steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
 
       # Every input below reaches the shell through `env:` rather than through
