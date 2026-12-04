@@ -1,0 +1,532 @@
+{
+ "date": "2026-12-04T15:03:03.105463Z",
+ "items": [
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Diseases of Aquatic Organisms",
+   "title": "Histopathology of corals showing tissue loss during a mass mortality event in Jamaican north coast reefs",
+   "url": "https://doi.org/10.3354/dao03948",
+   "published_at": "2026-12-03T00:00:00Z",
+   "author": "Amy Webb et al.",
+   "raw_text": "Corals have been declining for decades, and disease is an important contributing factor. Rapidly progressive tissue-loss diseases are among the most aggressive sources of mortality but are poorly understood. Following a large-scale outbreak of tissue-loss disease affecting multiple species of scleractinian corals on the Florida Reef Tract in 2014, the term stony coral tissue loss disease (SCTLD) was adopted to name what was believed to be a single disease of unknown etiology. By 2018, a mass mortality epidemic with similar lesions was affecting similar coral species in Jamaica. The objective of this study was to describe the lesions and determine the extent to which they resembled Floridian SCTLD. Biopsies were taken from diseased and apparently healthy colonies of 7 SCTLD-susceptible coral species and 1 locally non-susceptible species, from 2 sites along the northern coast of Jamaica in spring and summer 2019. Of 37 biopsies, the observed microscopic lesions were gastrodermal vacuolation (n = 11, 30%), symbiont injury (n = 9, 24%), symbiont loss (n = 8, 22%), mucocyte hypertrophy (n = 8, 22%), lytic necrosis (n = 2, 5%), and dilated symbiosomes (n = 2, 5%), with many biopsies (n = 14, 38%) having more than 1 microscopic lesion. None of the biopsies demonstrated the same type of necrosis observed in Floridian SCTLD, and no infectious agents were evident microscopically. It is unclear if this mortality event is the result of a different disease etiology or a different manifestation of SCTLD. This study highlights the importance of histology and sampling active tissue-loss lesions with bare white skeleton during mortality events in coral disease investigation, as well as the need to develop more refined case definitions for coral disease.",
+   "category_hint": "Wild Reefs",
+   "extra": {
+    "venue": "Diseases of Aquatic Organisms",
+    "section": "Journal",
+    "doi": "https://doi.org/10.3354/dao03948",
+    "gist": "Study of histopathology in corals during stony coral tissue loss disease mass mortality in Jamaica. Understanding SCTLD progression directly informs coral biology and disease mechanisms reef keepers need to know.",
+    "relevance": "0.95"
+   }
+  },
+  {
+   "source_id": "reefbuilders",
+   "source_name": "Reef Builders",
+   "title": "World First! Abe’s Angelfish (Centropyge abei) Successfully Bred in Captivity",
+   "url": "https://reefbuilders.com/2026/12/02/world-first-abes-angelfish-centropyge-abei-successfully-bred-in-captivity/",
+   "published_at": "2026-12-02T17:58:42Z",
+   "author": "Raj Shingadia",
+   "raw_text": "When I opened the email from Yamamoto this morning, I didn’t know what to expect. But it certainly wasn’t this! In what can only be described as a monumental achievement for marine aquaculture and rare fish husbandry, KAMIHATA FISH IND. LTD in Japan has officially achieved the world&#8217;s first successful captive breeding of the legendary&#8230; Source",
+   "category_hint": "Livestock & Corals",
+   "extra": {
+    "gist": "Kamihata has achieved first captive breeding of Abe's angelfish. A major aquaculture milestone for one of the hobby's most sought rare species.",
+    "relevance": "0.95"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Journal of Experimental Marine Biology and Ecology",
+   "title": "Shading corals to mitigate heat-stress bleaching during marine heatwaves",
+   "url": "https://doi.org/10.1016/j.jembe.2026.152237",
+   "published_at": "2026-12-02T00:00:00Z",
+   "author": "Ilsa B. Kuffner et al.",
+   "raw_text": "Experiments to guide restoration strategies for the threatened elkhorn coral, Acropora palmata , were interrupted by the global-marine heatwave of 2023 to 2024. Studies in Florida, U.S.A., and St. Croix, U.S. Virgin Islands, testing growth phenotypes of different genetic lines (genets) across environmental gradients were underway, but as the heat progressed through the region differently, the opportunity to test hypotheses about shading as a mitigation technique emerged. In efforts to stem experimental-coral mortality, tinted-polycarbonate shades were deployed underwater in August and September 2023 as heat stress emerged in Florida and St. Croix, respectively, and again in July 2024 when it re-emerged in St. Croix. Coral survival in 2023 ranged from 0% at all sites in Dry Tortugas (SW Florida), 44% at a shaded site and 20% at an unshaded site in Biscayne (SE Florida), and 10 to 40% at shaded sites in St. Croix compared to 0% of unshaded corals nearby. In St. Croix, heat stress was worse in 2024 than in 2023, and corals shaded in July were dead by November. While these semi-controlled experiments did not offer strong, direct evidence of shading efficacy, the differential survival among corals at the three locations and sites within locations suggest that coral mortality could be reduced if shades are deployed early and when temperatures are not yet extreme (e.g., over 31 °C). The timing and intensity of the heat stress and the biological response we observed at the different locations also revealed patterns pertinent to understanding the mechanisms of bleaching and mortality, which will be key to long-term strategies for managing and restoring coral reefs as ocean conditions continue to rapidly change.",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "venue": "Journal of Experimental Marine Biology and Ecology",
+    "section": "Journal",
+    "doi": "https://doi.org/10.1016/j.jembe.2026.152237",
+    "gist": "Shading with tinted polycarbonate reduced bleaching mortality in elkhorn coral during the 2023–2024 global heatwave. Direct, field-tested intervention applicable to coral nurseries and threatened wild populations.",
+    "relevance": "0.90"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Advances in Biology & Earth Sciences",
+   "title": "Contrasting Reorganization of Chaetodontidae Communities Across Mainland-Associated Reefs of Bintan and Oceanic Reefs of Natuna Following The 2016 Global Coral Bleaching Event",
+   "url": "https://doi.org/10.62476/abes113997",
+   "published_at": "2026-12-03T00:00:00Z",
+   "author": null,
+   "raw_text": "Understanding how coral-associated fish communities reorganize across contrasting reef settings is critical for evaluating ecological responses to large-scale thermal disturbance. This study examined the spatio-temporal reorganization of Chaetodontidae communities across mainland-associated reefs of Bintan and oceanic reefs of Natuna, Indonesia, using four matched survey years (2015, 2016, 2018 and 2019) spanning a pre-disturbance baseline, the disturbance-year coinciding with the 2016 global coral bleaching event and the post-disturbance period. Chaetodontidae assemblages were surveyed using underwater visual census, while coral life-form composition was quantified using underwater photo transects. Community patterns were analyzed using richness and abundance metrics, nMDS, PERMANOVA, PERMDISP, SIMPER, dbRDA and zero-inflated negative binomial GLMMs. Natuna consistently supported higher Chaetodontidae richness than Bintan, whereas Bintan showed higher mean abundance per transect and a more simplified assemblage dominated by few taxa. Community composition differed significantly between reef systems and among years, although the reef-system effect explained substantially more variation than the year effect and the interaction was not significant. Species-level turnover was driven primarily by Chaetodon octofasciatus , Chelmon rostratus , Chaetodon adiergastos , Chaetodon lunulatus and Chaetodon baronessa . Temporal benthic variation was concentrated in degraded substrate categories, particularly dead coral with algae (DCA), dead coral and rubble, whereas hard coral cover did not vary significantly among years. dbRDA showed that Bintan assemblages were aligned with hard coral, whereas Natuna assemblages were associated with DCA and rubble. Consistently, GLMM results indicated a significant negative relationship between Chaetodontidae abundance and DCA, while hard coral was not a significant predictor. These findings indicate that Chaetodontidae communities reorganize",
+   "category_hint": "Wild Reefs",
+   "extra": {
+    "venue": "Advances in Biology & Earth Sciences",
+    "section": "Journal",
+    "doi": "https://doi.org/10.62476/abes113997",
+    "gist": "Butterflyfish communities reorganized differently on island vs. oceanic reefs after 2016 bleaching. Shows how reef fish respond to thermal stress and habitat change across reef types.",
+    "relevance": "0.80",
+    "similar": "1"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Revista de Biología Tropical",
+   "title": "Evaluación de la variación de la estructura de los ensambles de macroalgas y la cobertura coralina durante el ENOS 2023-24 en Zihuatanejo, Guerrero",
+   "url": "https://doi.org/10.15517/9bwywm66",
+   "published_at": "2026-12-03T00:00:00Z",
+   "author": "Lourdes María Alejandre-Arreola et al.",
+   "raw_text": "Introduction: Coral bleaching and mortality can rapidly alter the availability of benthic substrate and the organization of algal assemblages on tropical reefs. Objective: To assess changes in the composition and taxon richness of macroalgal assemblages and in algal group cover in relation to coral substrate cover at Playa Las Gatas reef, Zihuatanejo, before and during the 2023–2024 ENSO event. Methods: Sampling was conducted in March (dry season; 46 algal samples) and September 2023 (rainy season; 58 samples) within a permanent 50 m² monitoring plot. Two complementary approaches characterized macroalgal assemblages at different levels of resolution: directed collections from algal-covered coral surfaces provided taxonomic information, while photoquadrats quantified the cover of operational algal groups and benthic categories. Macroalgae were identified from 10 × 10 cm samples, and presence–absence data were used to characterize taxonomic composition, richness, and relative frequency of occurrence. Two hundred 0.25 m² photoquadrats were analyzed to estimate the cover of crusts, articulated algae and turfs, together with coral-condition and non-coral substrate categories. Temporal and substrate-related differences in assemblage structure were evaluated using multivariate analyses. Results: Forty-six taxonomic entities were recorded: 35 Rhodophyta, eight Chlorophyta, two Phaeophyceae and one Cyanobacteriophyta. Observed richness was similar in March (33 entities) and September (34), but only 21 entities occurred on both dates, indicating substantial compositional turnover. Crustose coralline algae showed the highest overall occurrence (88.0%), followed by Ulvellaceae (65.7%), Derbesia marina (53.7%) and Peyssonnelia sp. (48.1%). Turf cover increased from 20.14 % in March to 34.72 % in September, whereas articulated algae declined from 10.35 % to 0.13 % and healthy-coral cover from 9.06 % to 0%. PERMANOVA detected temporal differences in assemblage composition (p = 0.0",
+   "category_hint": "Wild Reefs",
+   "extra": {
+    "venue": "Revista de Biología Tropical",
+    "section": "Journal",
+    "doi": "https://doi.org/10.15517/9bwywm66",
+    "gist": "Macroalgal and coral composition shifted during 2023–24 ENSO at a Mexican reef site. Documents how bleaching and substrate loss alter reef community structure during thermal events.",
+    "relevance": "0.80"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "ISME Communications",
+   "title": "Enhanced high-temperature tolerance of coral zoochlorella Symbiochlorum hainanensis by its associated Marinobacter salsuginis",
+   "url": "https://doi.org/10.1093/ismeco/ycag348",
+   "published_at": "2026-12-02T00:00:00Z",
+   "author": "He Wang et al.",
+   "raw_text": "Compared with extensively studied coral zooxanthellae, we rarely know coral zoochlorellae, particularly the interactions of zoochlorellae with bacteria under high temperature. S. hainanensis X1 is the first Zoochlorella isolated from corals and can survive at 38°C, which is the highest temperature tolerance known for coral symbiotic microalgae to date. Marinobacter salsuginis MA was isolated from Symbiochlorum hainanensis X1, its genome hosts functional genes involved in the synthesis of indole-3-acetic acid, vitamin B, spermidine and antioxidant enzymes. Using co-culture strategy of S. hainanensis X1 and M. salsuginis MA with pure-cultured S. hainanensis X1 as the control, it is found that M. salsuginis MA is able to improve the pigment content, enhance the expression of thermal response and anti-oxidization related genes, and increase the activities of antioxidant enzymes of S. hainanensis X1, consequently reduce the mortality rate and ROS level of S. hainanensis X1 at 38°C. In particular, riboflavin (VB2) and spermidine (Spd) produced by M. salsuginis MA is proved to increase the survival and antioxidative ability of S. hainanensis X1 at 38 °C, based on feeding VB2 and Spd in the medium of S. hainanensis X1 and the knockout of their biosynthesis genes ribE and speE in M. salsuginis MA. This study indicates the enhanced high-temperature tolerance of coral zoochlorella S. hainanensis X1 by its associated Marinobacter salsuginis MA, particularly by riboflavin (VB2) and spermidine (Spd) produced by M. salsuginis MA, underlying the response mechanisms of S. hainanensis X1 to high-temperature stress from the perspective of zoochlorellae-bacteria interactions.",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "venue": "ISME Communications",
+    "section": "Journal",
+    "doi": "https://doi.org/10.1093/ismeco/ycag348",
+    "gist": "A bacterial symbiont enhances temperature tolerance of heat-resistant zoochlorellae to 38°C, the highest known for coral symbionts. This discovery may guide selection of resilient coral lines for aquaculture and restoration.",
+    "relevance": "0.80"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Nature Communications",
+   "title": "Mesophotic refugia for reef corals under past climatic changes",
+   "url": "https://doi.org/10.1038/s41467-026-79769-y",
+   "published_at": "2026-12-01T00:00:00Z",
+   "author": "Lewis Alan Jones et al.",
+   "raw_text": "Increasingly frequent and intense marine heatwaves are driving widespread coral mortality within the euphotic zone. In contrast, mesophotic coral ecosystems (MCEs)—spanning turbid, low-light shallow reefs (‘brown’ MCEs) and clear, low-light deeper reefs (‘blue’ MCEs)—often show greater resilience, leading to the hypothesis that they may serve as refugia under accelerating climate change. Yet, whether MCEs can offer long-term refuge remains unclear, in part due to key temporal dynamics remaining unresolved. Here, we argue for the urgent integration of palaeontological data to address this knowledge gap. By bridging neontological and palaeontological perspectives, we aim to improve understanding of MCEs’ capacity to buffer coral biodiversity and inform conservation strategies in a warming ocean.",
+   "category_hint": "Wild Reefs",
+   "extra": {
+    "venue": "Nature Communications",
+    "section": "Journal",
+    "doi": "https://doi.org/10.1038/s41467-026-79769-y",
+    "gist": "Research examines whether mesophotic coral ecosystems can serve as climate-change refugia by integrating paleontological data into modern ecology. Understanding deep refugia is critical for predicting coral survival under warming.",
+    "relevance": "0.80"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Climanosco Research Articles",
+   "title": "Microplastics in the oceans: the many ways they can harm coral life",
+   "url": "https://doi.org/10.37207/cra.4.3",
+   "published_at": "2026-11-30T00:00:00Z",
+   "author": "Cinzia Corinaldesi et al.",
+   "raw_text": "Microplastics are one of the main threats to marine ecosystems, but the mechanisms determining their impact on marine life are still largely unknown. We investigated the impact of microplastics on the red coral, an emblematic and threatened species belonging to the Corallium genus, which is distributed at almost all latitudes and depths. We report here that microplastics are ingested and accumulated by corals (primarily polypropylene and polystyrene), either directly (as microplastics are confounded with the coral’s prey, plankton) or through the ingestion of zooplankton containing microplastic particles. Once ingested, microplastics cause multiple biological effects, spanning from feeding impairment and mucus release. Microplastics also cause DNA damage and a shift in the coral microbiome that together with their tissue abrasions, favour the proliferation of opportunistic/pathogenic bacteria. Since microplastic contamination is expected to double in all oceans from 2030-2060, we anticipate that their impact will likely increase in the future, with the potential of causing coral death. The effects reported on the red coral could be similar on many other habitat-forming species (species that transform the environment creating a new habitat) and may act in synergy with other stressors, potentially exacerbating the impacts of heat waves and other climate-driven events.",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "venue": "Climanosco Research Articles",
+    "section": "Journal",
+    "doi": "https://doi.org/10.37207/cra.4.3",
+    "gist": "Microplastics ingested by red coral (Corallium) accumulate and harm metabolism; mimics prey particles and zooplankton. Direct relevance to coral health and pollution-driven disease mechanics.",
+    "relevance": "0.80"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Ecology and Evolution",
+   "title": "Effects of Nutrient Enrichment on Coral–Algal Holobionts With Different Photophysiological Strategies",
+   "url": "https://doi.org/10.1002/ece3.74776",
+   "published_at": "2026-11-29T00:00:00Z",
+   "author": "Akira Iguchi et al.",
+   "raw_text": "To evaluate the effect of nutrient enrichment on reef-building corals and their algal symbionts, we performed nutrient manipulation experiments (using dissolved inorganic nitrogen and phosphorus) on two dominant coral species (Acropora digitifera and Montipora digitata) with contrasting photophysiological strategies in the Ryukyu Archipelago, Japan. We conducted the nutrient enrichment in a flow-through aquarium system. All coral nubbins remained alive and healthy during the experiment, with positive calcification rates observed throughout. Both of our study species showed an increase in photosymbionts density with nutrient enrichment, as has been reported in previous studies. However, the two species had contrasting responses in terms of calcification rate and chlorophyll content per symbiotic alga: both parameters increased with nutrient enrichment in A. digitifera and decreased in M. digitata. These differences can be attributed to the different symbiont genotypes associated with each coral species, and they could affect coral community responses to future changes in climate and nutrient conditions.",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "venue": "Ecology and Evolution",
+    "section": "Journal",
+    "doi": "https://doi.org/10.1002/ece3.74776",
+    "gist": "Nutrient enrichment experiments on Acropora and Montipora show differential photophysiological responses to nitrogen and phosphorus. Direct application to captive coral nutrition and symbiont dynamics.",
+    "relevance": "0.80"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Coastal Engineering",
+   "title": "Energy transfer pathways in wave–coral interactions: Insights from LES-based CFD simulations",
+   "url": "https://doi.org/10.1016/j.coastaleng.2026.105210",
+   "published_at": "2026-11-28T00:00:00Z",
+   "author": "Laura M. Flórez-Franco et al.",
+   "raw_text": "Coral morphology plays a fundamental role in wave-energy transformation by modulating turbulence generation, storage, and dissipation. Therefore, this study quantifies mean-flow energy (E mean ), turbulent kinetic energy (TKE), turbulence production (P), and turbulent dissipation (ε), under different wave forcing conditions, water depths, and morphologies of branched ( A. cervicornis , A.palmata ) and massive ( P. strigosa ) corals. Large Eddy Simulation (LES)-based Computational Fluid Dynamics (CFD) modeling was conducted using OpenFOAM® and validated against laboratory tests. In the vicinity of coral colonies, more than 93% of the quantified energy budget remained as TKE, indicating a turbulence-dominated regime regardless of coral morphology, water depth, or wave-forcing condition. However, energy transfer pathways through which wave energy was redistributed differed substantially among species, with water depth acting as a secondary control and wave height and period amplifying the energy response. The system may follow pathways dominated by dissipation, develop energy transfer back toward more organized motion, exhibit broadly distributed TKE or concentrate it within specific regions. Five energy pathways were identified: i) processing-dominated, ii) storage-dominated, iii) retention-dominated, iv) storage + backscatter, and v) retention + backscatter. A. cervicornis exhibited a processing-dominated response, with broadly distributed turbulence throughout its branched canopy, whereas A. palmata showed a storage-dominated response with persistent high-TKE regions extending into large wakes and recirculation zones. P. strigosa displayed a retention-dominated response, with TKE largely confined to the colony surface and immediate wake. This classification provides a framework for understanding energy partitioning and transfer in oscillatory flows interacting with complex coral morphologies.",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "venue": "Coastal Engineering",
+    "section": "Journal",
+    "doi": "https://doi.org/10.1016/j.coastaleng.2026.105210",
+    "gist": "CFD simulations quantify how branching and massive coral morphologies modulate wave energy, turbulence, and dissipation. The work clarifies the physical basis of coral form and may inform aquarium flow optimization and coral placement.",
+    "relevance": "0.78"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Animals",
+   "title": "Coral Visual Assessment Score (CVAS): A Geospatial Framework for Conservation Decision Support",
+   "url": "https://doi.org/10.3390/ani16233825",
+   "published_at": "2026-12-01T00:00:00Z",
+   "author": "Wiame W. M. Emam et al.",
+   "raw_text": "Live hard-coral cover is central to reef monitoring, yet similar cover values can conceal differences in visible colony condition, projected size-class breadth, observed assemblage breadth, and selected benthic context—differences that matter for deciding where attention is warranted. We developed the Coral Visual Assessment Score (CVAS), a photoquadrat-based framework that integrates these image-observable domains into a continuous score while retaining the complete component profile for interpretation. The formulation was locked at three development stations and applied without recalibration to eight geographic hold-out stations in the Egyptian Red Sea. Across 11 stations, 44 transects, and 220 photoquadrats, hold-out station means ranged from 29.4 to 63.6, with significant among-station variation (HC3 Wald F(7, 24) = 17.71; p = 0.00016). Hard-coral cover showed little evidence of a strong association with the combined colony-condition, projected size-class-breadth and observed assemblage-breadth profile (Spearman’s ρ = 0.144). The closest-cover hold-out pair differed by only 0.2 percentage points in cover yet by 8.6 CVAS points, a difference traceable to component contributions. Across 78 alternative formulations, hold-out station rank correlations ranged from 0.857 to 1.000. CVAS therefore complements hard-coral cover by linking spatial screening to component-resolved interpretation, identification of weighted shortfalls, between-unit decomposition, and targeted follow-up across surveyed reef units.",
+   "category_hint": "Wild Reefs",
+   "extra": {
+    "venue": "Animals",
+    "section": "Journal",
+    "doi": "https://doi.org/10.3390/ani16233825",
+    "gist": "A new photoquadrat-based scoring system assesses coral colony health beyond simple live-cover percentages. This improves reef-monitoring decision-making by revealing ecological condition variation beneath similar cover values.",
+    "relevance": "0.75"
+   }
+  },
+  {
+   "source_id": "yt-reefdudes",
+   "source_name": "ReefDudes",
+   "title": "The QUIETEST Return Pump Ever?! | Tunze FlowJet 5600 Review",
+   "url": "https://www.youtube.com/watch?v=TDkbF0dMMOY",
+   "published_at": "2026-11-30T14:00:31Z",
+   "author": "ReefDudes",
+   "raw_text": "Today we're checking out the new Tunze Turbelle FlowJet 5600! https://bulkreefsupply.sjv.io/tunzeflowjet Unlike traditional aquarium return pumps, Tunze has developed a completely axle-free magnetic bearing design engineered to minimize friction, vibration, and that annoying pump hum. Built in Germany and powered by the proven Turbelle Stream 3 motor, this pump takes a very different approach to quiet operation and long-term reliability. Key features: Magnetic bearing technology for ultra-quiet operation Completely axle-free design Up to 1,532 GPH (5,800 L/h) Maximum power consumption of 60W Maximum head height of 11.65 ft No metal parts in contact with water Tool-free maintenance TUNZE app control 360° adjustable outlet Designed and manufactured in Germany Could this be the ultimate return pump for a silent reef tank? Awesome Saltwater Aquarium Shirts!!! https://reefdudes.com/shop Join the Community https://www.facebook.com/groups/reefdudes Eyecandy https://www.instagram.com/reefdudes/ Ask a question http://reefdudes.com/ask Want to support the channel? Purchase your gear through my Amazon link https://amzn.to/2TQasec or become a Patreon https://www.patreon.com/reefdudes",
+   "category_hint": "Community",
+   "extra": {
+    "video_id": "TDkbF0dMMOY",
+    "duration_s": "482",
+    "gist": "Tunze FlowJet 5600 uses axle-free magnetic bearing design for quiet operation at 1,532 GPH. A meaningful engineering difference for keepers choosing return pumps.",
+    "relevance": "0.75",
+    "beat": "Product"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Restoration Ecology",
+   "title": "Enhanced reef structural complexity through three‐dimensional‐printed structures improves survival but not growth in the coral Acropora cervicornis",
+   "url": "https://doi.org/10.1111/rec.70607",
+   "published_at": "2026-11-30T00:00:00Z",
+   "author": "Neidibel Martínez et al.",
+   "raw_text": "Introduction Coral reef restoration increasingly seeks to enhance structural complexity to improve ecosystem resilience; however, its effects on coral demographic performance remain poorly understood, particularly under increasing disturbance regimes. Objectives This study evaluated the effects of enhanced reef structural complexity on survivorship, growth, and branching dynamics of the threatened Caribbean coral Acropora cervicornis. Methods Coral colonies were outplanted to sites with three‐dimensional‐printed reef structures and to control sites without structural enhancement. Demographic performance was monitored over 2 years during which multiple environmental disturbances occurred. Survival was analyzed using Kaplan–Meier methods and log‐rank tests, while growth and branching dynamics were assessed using permutational multivariate analysis of variance with treatment, site (nested within treatment), time, and colony size class as fixed factors. Results Survival was significantly higher in structurally enhanced sites. In contrast, growth and branching showed no significant response to treatment but varied with colony size and site‐specific conditions. Conclusions Enhancing reef structural complexity increases survival of outplanted A. cervicornis without affecting growth or branching, indicating a decoupling between survival and growth dynamics. Three‐dimensional‐printed structures may therefore reduce early mortality in restoration contexts under increasing ecological and climatic disturbances.",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "venue": "Restoration Ecology",
+    "section": "Journal",
+    "doi": "https://doi.org/10.1111/rec.70607",
+    "gist": "3D-printed reef structures improve Acropora cervicornis survival but not growth in restoration. Restoration technique relevant to captive coral propagation and rearing strategies.",
+    "relevance": "0.75"
+   }
+  },
+  {
+   "source_id": "openalex-reef-fish",
+   "source_name": "Global Ecology and Biogeography",
+   "title": "Reef Fish Community Structure Is Shaped by Biogeography and Spatial Scale",
+   "url": "https://doi.org/10.1111/geb.70344",
+   "published_at": "2026-11-29T00:00:00Z",
+   "author": "Mariana G. Bender et al.",
+   "raw_text": "Aim Investigating biodiversity dimensions across space can reveal the roles of evolutionary, historical, and ecological processes in community assembly, yet how these drivers vary across spatial scales remains largely unresolved. We combined abundance, traits, and phylogenetic data for 1855 reef fish species to assess the functional and phylogenetic structure of communities and their drivers across spatial scales (site, subprovince, and province). Location Tropical oceans. Time Period Current. Major Taxa Studied Reef fishes. Methods We quantified cross‐scale functional and phylogenetic structures of reef fish communities using the Net Relatedness Index (NRI) in three marine realms (Atlantic, Tropical Eastern Pacific (TEP), and Indo‐Pacific). We mapped NRI to identify clustering, overdispersion, and random assembly, and used ΔNRI to quantify coupling between functional and phylogenetic structures. We applied Generalized Additive Mixed Models to examine relationships between both dimensions of structure and species richness, and Bayesian hierarchical models to disentangle contributions of historical, ecological and anthropogenic drivers shaping community structure. Results Phylogenetic and functional clustering predominated in the Indo‐Pacific across the site, subprovince and province scales, whereas TEP and Atlantic communities, particularly outside the Caribbean, showed random structure. Phylogenetic and functional NRI increased with species richness only in the Indo‐Pacific; in other realms, however, associations were non‐significant, except for a negative relationship between phylogenetic NRI and richness in the TEP at both the subprovince and site scales. Approximately 50% of communities exhibited coupling between functional and phylogenetic structure, whereas decoupled communities showed stronger phylogenetic clustering. At the subprovince scale, primary productivity and reef area shaped functional and phylogenetic structure, respectively, only in the Indo‐Pacif",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "venue": "Global Ecology and Biogeography",
+    "section": "Journal",
+    "doi": "https://doi.org/10.1111/geb.70344",
+    "gist": "Analysis of 1,855 reef fish species reveals how evolutionary and ecological processes shape community structure across spatial scales. Understanding these drivers helps explain which species succeed together in different reef environments and system sizes.",
+    "relevance": "0.72"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Proceedings of the Royal Society B Biological Sciences",
+   "title": "Resistance to environmental disturbances in a sex-changing coral reef fish",
+   "url": "https://doi.org/10.1098/rspb.2026.1863",
+   "published_at": "2026-12-02T00:00:00Z",
+   "author": "Anthony Simeoni et al.",
+   "raw_text": "Corals and associated fish communities are threatened by natural environmental disturbances and human activities. To understand the drivers of resistance, the ability of a system, in this case reef fish communities, to endure a disturbance without undergoing significant change, we studied anemonefish, which live in social groups and are sequential hermaphrodites, and only the two highest ranking fish breed. While this type of mating system is common in habitat-specialist fishes, the influence of sex change on population resistance is rarely studied. Using stage-structured matrix models, we examined the resistance of anemonefish populations by analysing life-cycle sensitivity, demographic consequences derived from random environmental disturbances and benefits of sex change. Our results demonstrate that while top-ranked fishes have the highest reproductive value, the population growth rate is mostly influenced by the survival of both top- and lower-rank fishes. Disturbances affecting survival reduce resistance more than those affecting the fecundity. Finally, a two-sex model without sex change predicted a higher probability of extinction under environmental stochasticity than populations with sex change. Our results suggest that the evolution of sex change, sequential hermaphroditism, can be linked to the small population sizes that inhabit each anemone and their ability to persist despite environmental disturbances, buffering against extinction.",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "venue": "Proceedings of the Royal Society B Biological Sciences",
+    "section": "Journal",
+    "doi": "https://doi.org/10.1098/rspb.2026.1863",
+    "gist": "Sex-changing anemonefish communities resist disturbance better than theoretical predictions when modeled with hermaphrodite mating systems. Understanding social structure and reproduction informs how reef fish populations persist under stress.",
+    "relevance": "0.70"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Scientific Reports",
+   "title": "Coral reef protection against tsunamis weakens under climate change in North Male Atoll, Maldives",
+   "url": "https://doi.org/10.1038/s41598-026-82687-0",
+   "published_at": "2026-12-02T00:00:00Z",
+   "author": "Elisa Lahcene et al.",
+   "raw_text": "The Maldives face heightened exposure to tsunamis due to their low-lying topography, high population density, and open-ocean setting. While coral reefs provide critical coastal protection, their effectiveness in mitigating tsunami impacts under future climate change remains poorly understood. We extend our previously validated numerical modelling framework of the 2004 Indian Ocean Tsunami in the Maldives by incorporating future sea level rise and reef degradation scenarios. This provides the first quantitative assessment of how the tsunami buffering capacity of coral reefs may evolve under climate change in North Malé Atoll, the country’s socio-economic hub and home to nearly half of the archipelago’s population. Our analysis reveals that the reef attenuated tsunami energy flux by approximately 50% during the 2004 Indian Ocean Tsunami, but this protective effect declines to 35% under SSP1-2.6 and further to 30% under SSP5-8.5. Similarly, the influence of the reef on inundation extent diminishes substantially, with inundation nearly doubling under SSP1-2.6 (from 40 to 70%) and increasing to almost 95% under SSP5-8.5. In addition, the reef buffering capacity is heterogeneous across the eastern islands under climate change conditions. These findings demonstrate that the capacity of coral reefs to act as a first line of coastal defence against tsunamis is likely to weaken under climate change. It also highlights the importance of maintaining the long-term protective function of reefs alongside other coastal defence strategies.",
+   "category_hint": "Wild Reefs",
+   "extra": {
+    "venue": "Scientific Reports",
+    "section": "Journal",
+    "doi": "https://doi.org/10.1038/s41598-026-82687-0",
+    "gist": "Reef degradation under climate change reduces tsunami protection in the Maldives; modeling shows future sea level rise and coral loss will weaken coastal buffering. Reef collapse has cascading consequences beyond fisheries.",
+    "relevance": "0.70"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Comparative Biochemistry and Physiology Part D Genomics and Proteomics",
+   "title": "Integrated analysis of gut microbiota, metabolism, and digestive function in relation to growth heterogeneity in larval and juvenile leopard coral grouper (Plectropomus leopardus)",
+   "url": "https://doi.org/10.2139/ssrn.7488569",
+   "published_at": "2026-12-01T00:00:00Z",
+   "author": "Xin Zhang et al.",
+   "raw_text": null,
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "venue": "Comparative Biochemistry and Physiology Part D Genomics and Proteomics",
+    "section": "Journal",
+    "doi": "https://doi.org/10.1016/j.cbd.2026.102100",
+    "gist": "Researchers analyzed gut microbiota and metabolism in larval leopard coral grouper to understand growth variation. Understanding wild-collected species' physiology informs captive care and breeding potential.",
+    "relevance": "0.70"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "PeerJ",
+   "title": "Hidden diversity in mesophotic ecosystems: new insights into the coral genus Madracis (Scleractinia: Pocilloporidae) in the western central Atlantic, including a new species description",
+   "url": "https://doi.org/10.7717/peerj.21933",
+   "published_at": "2026-11-30T00:00:00Z",
+   "author": "Claudia F. Vaga et al.",
+   "raw_text": "Mesophotic coral ecosystems remain among the least explored marine habitats and are increasingly recognized as reservoirs of undocumented biodiversity. In this study, we investigate the diversity and relationships of mesophotic and deep-water colonial species of the coral genus Madracis in the western central Atlantic, with a particular focus on the widespread species Madracis myriaster. These species are known to be habitat forming, thus playing an important ecological role. Using an integrative approach that combines multiple genetic techniques—nuclear ultraconserved elements and exon loci, single nucleotide polymorphisms, complete mitochondrial genomes—and morphological analyses, we reveal the presence of a previously unrecognized cryptic lineage. Phylogenomic reconstructions and species delimitation analyses consistently recover two well-supported, genetically distinct lineages within M. myriaster, with one lineage representing a new species herein described as Madracis primalba sp. nov. We also characterize for the first time—both genetically and morphometrically—two additional mesophotic and deep Madracis species (Madracis asperula and Madracis brueggemanni) filling an important gap in the knowledge of the genus and geographic diversity. Our results highlight the power of integrative approaches in revealing overlooked diversity and provide a robust framework for future biodiversity assessments, conservation, and restoration of deep coral communities.",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "venue": "PeerJ",
+    "section": "Journal",
+    "doi": "https://doi.org/10.7717/peerj.21933",
+    "gist": "New genetic work reveals hidden Madracis diversity in mesophotic Atlantic reefs, including a new species. Taxonomy update for a habitat-forming coral group relevant to deep culture.",
+    "relevance": "0.70"
+   }
+  },
+  {
+   "source_id": "frontiers-marine",
+   "source_name": "Frontiers in Marine Science — Journal",
+   "title": "Establishing stable isotope trophic discrimination factors from a captive dugong",
+   "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.1988841",
+   "published_at": "2026-12-04T00:00:00Z",
+   "author": "Tracey L. Rogers",
+   "raw_text": "Stable isotope mixing models are used widely to infer animal diets, but their reliability depends on the accuracy of the trophic discrimination factors (TDFs) that account for the isotopic differences between the consumers’ tissues and the assimilated diet. There are no dugong-specific TDFs. We established the first dugong-specific stable isotope (Δ13C and Δ15N) TDFs for dorsal hair and whole blood, using samples collected from an adult male dugong housed at Sea Life Sydney Aquarium. Dugong hair and diet samples were collected fortnightly between 2024–2025 alongside a single opportunistic blood sample. Stable carbon and nitrogen isotope ratios were measured for all tissues and food sources. To align hair isotope values with the appropriate assimilation period, we quantified hair growth using a von Bertalanffy growth model. Mean dugong hair TDFs were 2.8 ± 0.9‰ for Δ13C and 2.7 ± 2.1‰ for Δ15N and the whole blood TDF was 2.3‰ for Δ13C and 4.8‰ for Δ15N. Compared with other marine mammals, dugong hair Δ15N values were higher than the reported manatee values but overlapped with the range reported for marine carnivores. We provide TDF baselines for dugong hair as a minimally invasive tissue for future stable isotope studies of dugong diet ecology.",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "section": "Journal",
+    "gist": "Researchers established the first dugong-specific stable isotope trophic discrimination factors using a captive animal at Sea Life Sydney Aquarium. This public-aquarium husbandry work informs how institutions feed difficult marine megafauna.",
+    "relevance": "0.65"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Limnology and Oceanography Methods",
+   "title": "Optimizing the coral host/symbiont density separation protocol with Diploria labyrinthiformis",
+   "url": "https://doi.org/10.1002/lom3.70110",
+   "published_at": "2026-12-01T00:00:00Z",
+   "author": "Moriah A. Kunes et al.",
+   "raw_text": "Understanding the relationship between scleractinian corals and their single‐celled symbiotic algae (Symbiodiniaceae) is essential for predicting the response of coral reefs to environmental change. To study this relationship, photosymbiont and coral host cells are often separated with a widely used protocol based on physical disruption and density separation. Here, we validate and optimize the density separation protocol by quantifying the efficiency of each step and the cross‐contamination in each fraction using visual microscopy, manual hemacytometer cell counts, carbon and nitrogen elemental analysis, and quantitative polymerase chain reaction. Microscopy inspection and cell counts confirmed that the electric homogenizer is more effective and reproducible than the manual glass tissue grinder. All six tested centrifugation spin speeds (350, 800, 1200, 2000, 3000, 3220 rcf) yielded essentially uncontaminated coral tissue, but a contaminated photosymbiont pellet. Most (> 98%) of the coral DNA pelleted with the photosymbionts, independent of spin speed, while the contamination of coral tissue biomass in the photosymbiont pellet increased linearly with spin speed from ~ 7% at the lowest speed to ~ 40% at the highest speed (~ 10% increase in contamination per 1000 rcf increase in speed). Thus, DNA is not a good indicator of coral biomass. Repeated centrifugation of the coral tissue fraction should be avoided because it increases tissue loss and is unnecessary to completely remove photosymbionts. We describe the approach for optimizing the general protocol specifically for Diploria labyrinthiformis, but the approach can be applied to most species and adapted to optimize different steps for many different downstream analyses.",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "venue": "Limnology and Oceanography Methods",
+    "section": "Journal",
+    "doi": "https://doi.org/10.1002/lom3.70110",
+    "gist": "Researchers optimized a standard protocol for separating coral host cells from symbiotic algae. Better separation efficiency enables clearer study of host-symbiont dynamics underlying bleaching resistance.",
+    "relevance": "0.65"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Marine Pollution Bulletin",
+   "title": "Sustained enrichment from guano or wastewater can ameliorate warming impacts on coral metabolism",
+   "url": "https://doi.org/10.2139/ssrn.6382439",
+   "published_at": "2026-11-30T00:00:00Z",
+   "author": "Shannon  KM Cranston et al.",
+   "raw_text": null,
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "venue": "Marine Pollution Bulletin",
+    "section": "Journal",
+    "doi": "https://doi.org/10.1016/j.marpolbul.2026.120569",
+    "gist": "Research shows guano or wastewater enrichment can offset warming effects on coral metabolism. Mechanistic understanding of coral stress tolerance under temperature rise.",
+    "relevance": "0.65"
+   }
+  },
+  {
+   "source_id": "reefs",
+   "source_name": "Reefs.com",
+   "title": "2026 Species Review: Cleaner Wrasses Get Cleaned Up",
+   "url": "https://reefs.com/2026-species-review-cleaner-wrasses-get-cleaned-up/",
+   "published_at": "2026-12-02T15:00:19Z",
+   "author": "xeniaforever",
+   "raw_text": "Cleaner wrasses are some of the most familiar fish on the reef. Every diver has watched a Bluestreak work the gills of a grouper three hundred times its size, and every reefkeeper has at least thought about one, for better or worse.&#8230; The post 2026 Species Review: Cleaner Wrasses Get Cleaned Up appeared first on Reefs.com .",
+   "category_hint": "Community",
+   "extra": {
+    "gist": "Annual species review examining cleaner wrasses in aquariums and reefs. Useful behavioral and husbandry discussion of a commonly kept, ecologically important fish.",
+    "relevance": "0.60"
+   }
+  },
+  {
+   "source_id": "frontiers-marine",
+   "source_name": "Frontiers in Marine Science — Journal",
+   "title": "Ammonium-nitrogen promotes the growth and can enhance the toxicity of US Atlantic Coast isolates of the obligate mixotroph Dinophysis acuminata",
+   "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.1975652",
+   "published_at": "2026-12-02T00:00:00Z",
+   "author": "Christopher J. Gobler",
+   "raw_text": "Dinophysis is a harmful algal bloom-forming dinoflagellate that produces diarrhetic shellfish toxins (DSTs) that cause diarrhetic shellfish poisoning (DSP) in human consumers across the globe. Dinophysis is an obligate mixotroph that utilizes kleptoplasty and specifically preys on the ciliate Mesodinium rubrum, to obtain functional plastids. D. acuminata blooms in estuarine waters of NY, USA, have been linked to eutrophication, specifically anthropogenic nitrogen (N) loading. The relative importance of exogenous nutrients, compared with prey availability, for the growth of this harmful alga remains unclear. Here, we grew four strains of D. acuminata isolated from New York (NY), Massachusetts (MA), and Virginia (VA), USA, to understand the extent to which the growth rates and intracellular toxin quotas were dependent on densities of M. rubrum and concentrations of ammonium, both independently and in combination. The addition of either M. rubrum or ammonium significantly (p < 0.05) increased the growth of all strains of D. acuminata compared to unamended controls, with cell densities in ammonium-amended cultures reaching up to two- to four-fold those of unamended controls. The co-addition of M. rubrum and ammonium yielded significantly higher biomass than the individual treatments in all but one experiment (p < 0.05 for 7 of 8 experiments). In contrast to the strong and consistent growth response, the response of intracellular toxin quotas (okadaic acid, dinophysistoxin-1, and pectenotoxin-2) was weaker and strain specific: toxin quotas increased significantly in response to ammonium, but not the addition of M. rubrum, in the two NY strains of Dinophysis, with the clearest and most consistent response observed in strain DANY2. Collectively, these findings demonstrate that ammonium promoted the growth of all four strains of D. acuminata from the US Atlantic Coast and suggest that excessive loading of nitrogen and resultant elevated ammonium concentrations can promote t",
+   "category_hint": "Wild Reefs",
+   "extra": {
+    "section": "Journal",
+    "gist": "Nitrogen enrichment promotes growth and toxin production in a harmful algal bloom dinoflagellate affecting US Atlantic shellfish. Eutrophication threatens wild reef health and can contaminate aquaculture systems.",
+    "relevance": "0.60"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Journal of Marine Science and Engineering",
+   "title": "Dense Benthic Maps of Mesophotic Coral Ecosystems from Legacy Point Counts Using DINO Vision Transformer Features",
+   "url": "https://doi.org/10.3390/jmse14232318",
+   "published_at": "2026-12-02T00:00:00Z",
+   "author": "Elvin Cordero et al.",
+   "raw_text": "Mesophotic coral ecosystems (MCEs) are among the least studied reefs, yet their photoquadrat archives already hold expert point count annotations. We tested whether these legacy annotations can train dense benthic maps, an approach that, to our knowledge, has not been applied to MCEs. A classifier trained on frozen DINO Vision Transformer features at 36,476 annotated points mapped every image token (about 1.6 mm) of 533 photoquadrats from 48–65 m off La Parguera, Puerto Rico, with three surveys withheld for testing. The maps matched 57.5% of expert labels at the test points. Coral cover agreed closely with point counts, partly because missed and false coral predictions offset each other, and agreement was weaker for algal and substrate classes that look alike. Confidence filtering raised the accuracy of retained predictions from 57% to 96% but nearly doubled apparent coral cover, from 12% to 23%, and more than doubled sponge cover, because coral and sponge pixels passed the threshold far more often than algal or sediment pixels. Used instead to order expert review, confidence brought cover closer to the point counts than random review. Legacy point count archives can yield dense maps of MCEs without new annotation, provided that cover is computed from unfiltered predictions.",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "venue": "Journal of Marine Science and Engineering",
+    "section": "Journal",
+    "doi": "https://doi.org/10.3390/jmse14232318",
+    "gist": "AI methods generated high-resolution benthic maps from legacy mesophotic coral ecosystem photoquadrats off Puerto Rico. Deeper reefs host corals outside home-aquarium reach, but their ecology informs resilience and evolution of shallow-reef species.",
+    "relevance": "0.60"
+   }
+  },
+  {
+   "source_id": "openalex-reef-fish",
+   "source_name": "Biological Invasions",
+   "title": "Native damselfish assemblage responses to the highly variable establishment of Neopomacentrus cyanomos in Flower Garden Banks National Marine Sanctuary",
+   "url": "https://doi.org/10.1007/s10530-026-03974-5",
+   "published_at": "2026-12-02T00:00:00Z",
+   "author": "Damien Olivier et al.",
+   "raw_text": "The Indo-Pacific, planktivorous damselfish Neopomacentrus cyanomos is now established throughout its introduced range, including within Flower Garden Banks National Marine Sanctuary off the coasts of Texas and Louisiana where it was first detected in 2018. To evaluate its population dynamics and potential association with native fish assemblages, we analyzed long-term NOAA monitoring data collected between 2011 and 2025 at three sites within the sanctuary: East Flower Garden Bank, West Flower Garden Bank, and Stetson Bank, with survey gaps in 2020–2021 due to COVID-19, and incomplete site coverage in some years. East Flower Garden Bank and West Flower Garden Bank are shelf-edge, coral-dominated reefs, characterized by stable coral cover. Stetson Bank is a mid-shelf reef with less stable oceanographic conditions and reef fish assemblages, high food (plankton) availability and with a rocky substrate dominated by hydrocorals and sponges with a long-term environmental change towards macroalgal dominance. Neopomacentrus cyanomos persisted at high but variable densities at Stetson Bank, whereas the species remained rare at East Flower Garden Bank and West Flower Garden Bank throughout the study period. Declines in two native planktivorous damselfishes at Stetson Bank were consistent with competitive displacement following the arrival of N. cyanomos . However, high interannual variability in abundance of all species and a concurrent decline in a benthic feeding damselfish preclude definitive attribution of these changes to direct competition. Overall, our findings indicate that habitat type, community stability, and oceanographic dynamics may influence the persistence of N. cyanomos populations. Where N. cyanomos occurs at high densities, declines in native fish species, including those without direct niche overlap, may indicate broader alterations to native fish assemblages and warrant continued monitoring and further investigation.",
+   "category_hint": "Wild Reefs",
+   "extra": {
+    "venue": "Biological Invasions",
+    "section": "Journal",
+    "doi": "https://doi.org/10.1007/s10530-026-03974-5",
+    "gist": "An invasive Indo-Pacific damselfish established in US marine sanctuaries shows variable density and potential native fish interactions. Invasion pathways and community effects inform biosecurity and wild reef management.",
+    "relevance": "0.60"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Frontiers in Ocean Sustainability",
+   "title": "Wave-driven sliding, ratcheting, and overturning of coral transplant units: an idealized nonsmooth contact model",
+   "url": "https://doi.org/10.3389/focsu.2026.2024393",
+   "published_at": "2026-12-01T00:00:00Z",
+   "author": "Sandy Herho et al.",
+   "raw_text": "Coral transplantation attaches fragments to a structure placed on the seabed, and that structure must stay put long enough for the fragments to fuse to it. We examine that requirement with an idealized model in which a transplant unit is a planar rigid body on a rigid bed under two unilateral frictional contacts, loaded through a Morison description of near-bed wave kinematics and integrated by a nonsmooth contact time-stepping scheme. No measurement enters the model and no coefficient is calibrated. Three closed-form results follow from the balance of forces at rest. In the drag-dominated limit, whether a unit slides or tips is decided by comparing the base half-width divided by the height at which the flow pushes hardest against the friction coefficient of the bed; lift cancels from that comparison, and no material or wave property enters. Material affects the thresholds only through the submerged weight, so changing it rescales every threshold by one factor and reorders nothing. A wave riding on a current drives a net drift per cycle rising as the square of the overshoot above threshold. Five reference structures carrying growing colonies are compared at four idealized Indonesian site classes. Every unit loses margin as its corals grow, so success in the biological sense erodes the margin that permitted it, and an internal solitary wave (ISW) at transplant depth triggers a sliding step rather than an overturning. Across samples varying every uncalibrated coefficient together, the ranking of the structures proves far firmer than the thresholds. The solver is verified against closed-form impact, sliding, and rocking results, and the predictions are compared qualitatively with what published restoration reviews report about the movement and loss of structures.",
+   "category_hint": "Wild Reefs",
+   "extra": {
+    "venue": "Frontiers in Ocean Sustainability",
+    "section": "Journal",
+    "doi": "https://doi.org/10.3389/focsu.2026.2024393",
+    "gist": "A mathematical model predicts how wave forces affect coral transplant stability on the seafloor. The findings could improve reef restoration survival rates by informing transplant-unit design.",
+    "relevance": "0.60"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Journal of Animal Ecology",
+   "title": "Body size defines assembly rules in coral reef fishes across an environmental gradient",
+   "url": "https://doi.org/10.1111/1365-2656.70422",
+   "published_at": "2026-11-30T00:00:00Z",
+   "author": "Lucía Pombo‐Ayora et al.",
+   "raw_text": "From mountain tops to low-lying valleys and coastal seas to the open ocean, environmental gradients are a crucial determinant of animal communities across both ecological and evolutionary timescales. Body size correlates with a wide range of biological traits that influence how species may respond to environmental gradients, but its role in shaping assembly rules in animal communities remains poorly understood. Coral reef fishes provide a powerful system to examine how species traits may interact with environmental gradients, as they range from large, mobile, long-lived species such as surgeonfishes and snappers to tiny (<5 cm), short-lived, and highly site-attached taxa such as cryptobenthic gobies and blennies. We examined the community structure of cryptobenthic and large mobile fishes across a distance-from-shore shelf gradient in the Belizean barrier reef system (inshore lagoon ~12 km, forereef ~20 km, atoll ~50 km), and quantified their morphological and phylogenetic diversity to test whether this environmental gradient primarily reshuffles species identities or reorganizes deeper evolutionary and functional dimensions of biodiversity. Both groups showed distinct shifts in community composition across the shelf, but cryptobenthic fish communities showed much sharper turnover than large mobile fishes. Specifically, morphological and evolutionary lineage diversity in cryptobenthic fishes were strongly reduced in inshore habitats, whereas large mobile fishes exhibited smoother transitions in morphological diversity and phylogenetic structure that largely remained within null expectations across shelf positions. These contrasting responses are consistent with body size and its biological correlates, particularly mobility and dispersal capacity, modulating how communities respond to environmental gradients. In cryptobenthic communities, stronger environmental filtering, potentially reinforced by limited movement among habitats and rapid generational turnover, may c",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "venue": "Journal of Animal Ecology",
+    "section": "Journal",
+    "doi": "https://doi.org/10.1111/1365-2656.70422",
+    "gist": "Body size structures assembly rules in coral-reef fish communities along environmental gradients. Foundational ecology for understanding reef fish niches and collection pressure.",
+    "relevance": "0.60"
+   }
+  },
+  {
+   "source_id": "yt-wwc",
+   "source_name": "World Wide Corals",
+   "title": "Mexico City’s Reef Scene Surprised Us! | 240-Gallon Custom Peninsula Tour",
+   "url": "https://www.youtube.com/watch?v=5iHntSvpo8s",
+   "published_at": "2026-12-03T21:00:08Z",
+   "author": "World Wide Corals",
+   "raw_text": "Vic is in Mexico City visiting a custom 240-gallon peninsula room-divider reef - a vibrant system that looks years older than its actual 10-month age! Presented by Arturo, built by local tank maker Mike from Reef School and started with pre-cured live rock, this reef features an eye-catching black sandbed, thriving corals, massive mushrooms hosting clownfish, and fast-growing Acropora. Plus, we dive into Mexico City’s booming reefing culture, why custom tanks cost less than off-the-shelf setups locally, and how this system runs with virtually zero routine water changes! In this video: • Arturo presents client’s custom 240-gallon peninsula room-divider reef in Mexico City. • How pre-cured live rock accelerated biological maturity and prevented new-tank syndrome in just 10 months. • Lighting & circulation breakdown: EcoTech Radion G6 Blues paired with AI Blade Glow bars, VorTech MP40/MP60 powerheads, and a Vectra L2 return. • Low-maintenance dosing strategy: Running Tropic Marin All-For-Reef, Triton trace elements, and daily ammonia/nitrate dosing to keep hungry corals fed. • Full sump and automation tour: Dual Neptune Tridents (ACM & NP), Apex controller, Maxspect protein skimmer, and ozone management. World Wide Corals: At World Wide Corals, traveling internationally lets us see how regional reefing communities adapt to local water, power, and equipment dynamics. Whether it’s accelerating tank maturity with properly cured rock or automating water chemistry with Apex and Trident testing, sharing real-world setups helps reef keepers everywhere build healthier, more stable systems. What stood out most to you on this custom peninsula reef - the bold black sandbed contrast, the pre-cured live rock start, or running a no-water-change system? Drop your thoughts in the comments below! If you enjoyed the video, like, subscribe, and turn on notifications so you don't miss our next video from World Wide Corals. Thanks for watching, and we'll see you in the next one! About This",
+   "category_hint": "Community",
+   "extra": {
+    "video_id": "5iHntSvpo8s",
+    "duration_s": "1162",
+    "gist": "World Wide Corals tours a thriving 10-month-old 240-gallon peninsula system in Mexico City built by a local tank maker, running zero routine water changes. The build log shows practical custom-system design but is primarily entertainment content.",
+    "relevance": "0.55"
+   }
+  },
+  {
+   "source_id": "frontiers-marine",
+   "source_name": "Frontiers in Marine Science — Journal",
+   "title": "Seasonal abundance and spatial distribution of blacktip sharks in southeast Florida",
+   "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.1938996",
+   "published_at": "2026-12-03T00:00:00Z",
+   "author": "Mary E. Bowers",
+   "raw_text": "Blacktip sharks (Carcharhinus limbatus) migrate along the United States eastern seaboard to the southern terminus of their migration located off Palm Beach County, Florida. During the overwintering phase of their annual migration these sharks form large aggregations within 200 m of the shore. Aerial surveys were conducted over an 11-year period to quantify the seasonal abundance and spatial distribution of blacktip sharks in the nearshore waters of southeast Florida. At the start of the study, peak shark abundance exceeded 12,000 individuals, whereas a decade later, the peak abundance was reduced to fewer than 1,200. Shark abundance reached a peak in mid-February and was strongly correlated with water temperature which peaked one week earlier. Largest numbers of sharks were found when water temperatures were less than 26 °C. Over the course of the study, the average winter water temperature increased by 1.2 °C in the study area and the peak shark abundance declined by up to 90%. By the end of the study period, shark aggregations had shifted to the higher latitude segment of the survey transect, presumably in response to warming temperatures. With their preferred water temperature being found at increasingly higher latitudes due to warming oceans, the sharks would terminate their southbound migration without reaching their previous southern limit. This distributional change could impact human beachgoers who may encounter sharks at higher latitudes than they have historically. In addition, turbid water is found more frequently at higher latitudes, which, coupled with greater numbers of sharks, increases the probability of negative interactions with beachgoers who may be bitten more often under low-visibility conditions. Warming oceans may shift the distribution of middle and upper trophic level predators, potentially leading to unexpected negative impacts.",
+   "category_hint": "Wild Reefs",
+   "extra": {
+    "section": "Journal",
+    "gist": "An 11-year aerial survey documented blacktip shark seasonal abundance and distribution off Florida, showing population decline from >12,000 to lower peaks. The data indicates ecosystem-level shark population changes but lacks mechanistic insight.",
+    "relevance": "0.50"
+   }
+  },
+  {
+   "source_id": "frontiers-marine",
+   "source_name": "Frontiers in Marine Science — Journal",
+   "title": "Underwater robotic navigation for offshore aquaculture net-cage inspection: advances, challenges, and future directions in localization, planning, and autonomous operation",
+   "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.1967709",
+   "published_at": "2026-12-02T00:00:00Z",
+   "author": "Zhong Tang",
+   "raw_text": "Offshore aquaculture net cages are increasingly important to marine fish production, yet their exposed, structure-dense, and continuously changing underwater environments remain difficult for reliable robotic inspection. Flexible net deformation, moving mooring components, fish activity, variable visibility, and combined wind–wave–current disturbances can degrade perception, weaken positioning references, and increase navigation risk near cage structures. This Review critically examines recent advances in underwater robotic navigation for offshore aquaculture net-cage inspection and evaluates how sensing, platform design, localization, planning, control, and system operation interact across the complete inspection mission. Vision, sonar, and water-quality sensing are considered together with the operational roles of remotely operated vehicles, autonomous underwater vehicles, and coordinated surface–underwater platforms. Particular attention is given to inertial and dead-reckoning navigation, acoustic positioning and ranging, vision- and sonar-based structure-relative localization, multisensor state estimation, coverage planning, task allocation, dynamic obstacle avoidance, trajectory tracking, and closed-loop planning–navigation–control integration. Across the literature, several recurring trade-offs emerge: absolute positioning accuracy versus structure-relative awareness; sensor redundancy versus observation-quality-aware fusion; shortest-path optimization versus information-effective coverage; and increasing autonomy versus recoverable, human-supervised operation. Current evidence indicates that robust inspection cannot rely on a single sensor, a fixed route, or isolated algorithmic performance. Instead, reliable operation requires continuous state propagation, intermittent external correction, local structural constraints, uncertainty-aware fusion, mission-oriented planning, and explicit management of sensing degradation and system faults. The principal research",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "section": "Journal",
+    "gist": "A review examines robotic inspection advances for offshore aquaculture net cages facing navigation and perception challenges. Aquaculture systems share disease and environmental monitoring problems with large home reef systems.",
+    "relevance": "0.50"
+   }
+  },
+  {
+   "source_id": "reefs",
+   "source_name": "Reefs.com",
+   "title": "Two New Gobies from Mauritius – Say Hello to Hazeus!",
+   "url": "https://reefs.com/two-new-gobies-from-mauritius-say-hello-to-hazeus/",
+   "published_at": "2026-11-30T16:47:08Z",
+   "author": "xeniaforever",
+   "raw_text": "Who else loves a good new-species announcement?! Say hello to Hazeus morisensis and Hazeus polygrammus – two brand new sand gobies described from Mauritius in the southwestern Indian Ocean.&#8230; The post Two New Gobies from Mauritius – Say Hello to Hazeus! appeared first on Reefs.com .",
+   "category_hint": "Community",
+   "extra": {
+    "gist": "Two new sand-goby species (Hazeus morisensis and H. polygrammus) described from Mauritius. New species taxonomy matters for understanding wild fauna, though these are sand goblies with limited aquarium prominence.",
+    "relevance": "0.50"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Revista de Biología Tropical",
+   "title": "Meiofauna associated with experimental carbonate plates in the coral reef of Xahuayxol, Quintana Roo, Mexico",
+   "url": "https://doi.org/10.15517/eny2bn78",
+   "published_at": "2026-11-30T00:00:00Z",
+   "author": "Ingrid Ortiz-López et al.",
+   "raw_text": "Introduction: Meiofauna primarily inhabit aquatic sediments but can also inhabit microhabitats on hard substrates. Along the coast of Quintana Roo, ecology and colonization of meiofaunal communities associated with hard substrates remain poorly understood. Objectives: To provide an initial assessment of colonization patterns of meiofauna in hard substrates using experimental carbonate plates in the reef lagoon at Xahuayxol, Quintana Roo, Mexico. The three-dimensional hard substrates available in the coral reef were simulated by organizing the plates in vertical and horizontal positions inside and outside of an plastic box. Methods: Twenty-one carbonate recruitment plates (10 × 10 × 1 cm) were deployed in the coral reef lagoon at Xahuayxol from December 2021 to December 2023. Diversity and community structure were analyzed by plate position using ANOVA and GLM. Additionally, an nMDS was applied to examine associations with sediment (type and dry weight) and biogenic benthic cover. Results: 36 664 organisms were estimated across all samples, representing 17 taxa. Nematoda (48%) dominated the community, followed by Copepoda (39%) and Polychaeta (10%). Diversity indices reflected this dominance pattern observed in all plates. No significant differences in abundance, richness, or diversity were detected across the five positions inside and outside the plastic box. Only amphipods varied in abundance according to plate position. Plates were covered by sediment and biogenic benthic cover composed of different invertebrates and algae, with turf algae being the dominant component. Conclusion: Plate positions within the plastic box and sediment accumulation on plates had a limited influence on overall community meiofauna patterns. In general, biogenic benthic cover, especially turf algae, together with the habitat complexity generated by structures built by benthic invertebrates, may help shape meiofaunal communities on hard substrates in Caribbean reef environments.",
+   "category_hint": "Wild Reefs",
+   "extra": {
+    "venue": "Revista de Biología Tropical",
+    "section": "Journal",
+    "doi": "https://doi.org/10.15517/eny2bn78",
+    "gist": "Study documents meiofauna colonization of hard substrates in Mexican coral reef. Descriptive ecology of reef microhabitat communities.",
+    "relevance": "0.50"
+   }
+  }
+ ]
+}
