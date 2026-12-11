@@ -6,7 +6,14 @@
     <description>A weekly digest of saltwater and reef aquarium news. Every item links to its source.</description>
     <language>en</language>
     <atom:link href="https://www.theloneaquarist.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Weekly Dive — 2026-12-11</title>
+      <link>https://www.theloneaquarist.com/issues/2026-12-11.html</link>
+      <guid isPermaLink="true">https://www.theloneaquarist.com/issues/2026-12-11.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Lead: Top 10 of 2026 #1: Red Sea ReefControl. 23 stories from 12 outlets</description>
+    </item>
     <item>
       <title>Weekly Dive — 2026-12-04</title>
       <link>https://www.theloneaquarist.com/issues/2026-12-04.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://www.theloneaquarist.com/issues/2026-08-16.html</guid>
       <pubDate>Sun, 16 Aug 2026 00:00:00 GMT</pubDate>
       <description>Lead: I Learned Why So Many Reefers Turn to AI for Answers. 6 stories from 6 outlets</description>
-    </item>
-    <item>
-      <title>Weekly Dive — 2026-08-15</title>
-      <link>https://www.theloneaquarist.com/issues/2026-08-15.html</link>
-      <guid isPermaLink="true">https://www.theloneaquarist.com/issues/2026-08-15.html</guid>
-      <pubDate>Sat, 15 Aug 2026 00:00:00 GMT</pubDate>
-      <description>Lead: Altered Coral‐Turf Algae Competition Leads to the Passive Dissolution of Coral Skeletons Under Ocean Acidification. 24 stories from 17 outlets</description>
     </item>
   </channel>
 </rss>
