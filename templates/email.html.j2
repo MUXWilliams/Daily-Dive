@@ -146,7 +146,7 @@
               {% if item.extra.duration_s %}{{ item.extra.duration_s | runtime }} · {% endif %}
               <span style="color:{{ hue }}; font-weight:bold;">{{ item.source_name }}</span>
               {% if item.author and item.author != item.source_name %} · {{ item.author }}{% endif %}
-              · {{ item.published_at | datefmt('short') }}
+              · {% if item.extra.discovered_via %}Shared {% endif %}{{ item.published_at | datefmt('short') }}
               · {{ item.url | host }}
             </div>
           </td></tr>
