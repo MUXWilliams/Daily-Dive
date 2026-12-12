@@ -334,7 +334,7 @@
                the source name — printing both gave "ReefDudes · ReefDudes". A
                byline that repeats the outlet credits nobody new. #}
             {% if item.author and item.author != item.source_name %}<span>· {{ item.author }}</span>{% endif %}
-            <span>· {{ item.published_at | datefmt('short') }}</span>
+            <span>· {% if item.extra.discovered_via %}Shared {% endif %}{{ item.published_at | datefmt('short') }}</span>
             <span>· {{ item.url | host }}</span>
           </p>
         </li>

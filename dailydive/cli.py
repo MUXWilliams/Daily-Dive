@@ -18,7 +18,7 @@ from pathlib import Path
 
 import httpx
 
-from . import archive, brand, config, ingest, mailbox, normalize, picks, render, thumbs, youtube
+from . import archive, bluesky, brand, config, ingest, mailbox, normalize, picks, render, thumbs, youtube
 from . import score as score_mod
 from . import store
 from .models import Issue, Item, Source, SourceType
@@ -142,6 +142,26 @@ def _collect_live(
         pending = list(fetcher.pending_cache)
         log.info("%d items (%d new to the archive)", len(items), len(fresh))
     return items, fresh, pending
+
+
+def _resolve_discoveries(items: list[Item], fetched: list[Item], db: Path) -> list[Item]:
+    """Prefer direct coverage. Stage both identities for the usual success-only commit."""
+    items = bluesky.enrich(items)
+    # Keep the RSS identity too. A later API outage must not resurrect
+    # an already consumed post, or a repost resurrect its destination.
+    articles = [i for i in items if "discovered_via" in i.extra]
+    if articles:
+        with store.connect(db) as conn:
+            seen = store.known_uids(conn, [i.uid for i in articles])
+            seen.update(store.published_uids(conn))
+        direct = {i.uid for i in items if "discovered_via" not in i.extra}
+        items = normalize.dedupe([
+            i for i in items if "discovered_via" not in i.extra
+            or (i.uid not in seen and i.uid not in direct)
+        ])
+        fetched.extend(articles)
+        log.info("Resolved %d Bluesky posts to external sources", len(articles))
+    return items
 
 
 def _drop_shorts(items: list[Item]) -> list[Item]:
@@ -779,6 +799,9 @@ def main(argv: list[str] | None = None) -> int:
     if args.limit:
         items = items[: args.limit]
 
+    if not args.offline:
+        items = _resolve_discoveries(items, fetched, args.db)
+
     spend = RunSpend()
     if args.score:
         try:
@@ -847,7 +870,8 @@ def main(argv: list[str] | None = None) -> int:
     bucket_items: list[Item] = []
     if not args.offline and not args.no_picks:
         bucket_items, rejected = _collect_picks(args.db)
-        items = bucket_items + items
+        picked = {i.uid for i in bucket_items}
+        items = bucket_items + [i for i in items if i.uid not in picked]
         if args.score or bucket_items:
             deduped = normalize.collapse_similar(items)
             if len(deduped) < len(items):

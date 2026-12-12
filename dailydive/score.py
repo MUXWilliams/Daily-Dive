@@ -24,6 +24,7 @@ from __future__ import annotations
 import hashlib
 import json
 import logging
+import re
 from pathlib import Path
 
 from pydantic import BaseModel, Field
@@ -67,6 +68,7 @@ class ItemScore(BaseModel):
     # highest-scoring industry stories came back with no summary, because an
     # omitted field was legal. Requiring it makes the schema do the asking.
     gist: str
+    headline: str | None = None
     beat: IndustryBeat | None = None
 
 
@@ -108,6 +110,10 @@ def _item_payload(item: Item) -> dict[str, object]:
         "text": (item.raw_text or "")[:600],
         "published": item.published_at.date().isoformat(),
     }
+    if "evidence" in item.extra:
+        payload["evidence"] = item.extra["evidence"]
+        payload["text"] = (item.raw_text or "")[:2000]
+        payload["discovery_date"] = payload.pop("published")
     try:
         entities = load_entities().find(item.title, item.raw_text)
     except (OSError, ValueError) as exc:  # missing or malformed industry.toml
@@ -215,6 +221,22 @@ def score_items(
     return results
 
 
+def editorial_title(item: Item, suggestion: str | None) -> str:
+    """Keep the feed title unless a short, plain replacement passes validation."""
+    title = (suggestion or "").strip()
+    if not 4 <= len(title.split()) <= 18 or len(title) > 115:
+        return item.title
+    if re.search(r"[<>#@\r\n]|https?://|www\.|…|\.{3}|[!]{2}|[\U0001F000-\U0001FAFF]", title, re.I):
+        return item.title
+    if title.isupper() or title.lower().split()[-1] in {"a", "of", "and", "the", "on", "to"}:
+        return item.title
+    evidence = (item.title + " " + (item.raw_text or "")).lower()
+    numbers = r"\d+(?:\.\d+)?%?"
+    if set(re.findall(numbers, title)) - set(re.findall(numbers, evidence)):
+        return item.title
+    return title
+
+
 def apply_scores(
     items: list[Item],
     scores: dict[str, ItemScore],
@@ -263,6 +285,7 @@ def apply_scores(
             item.model_copy(
                 update={
                     "category_hint": category,
+                    "title": editorial_title(item, score.headline),
                     "extra": {
                         **item.extra,
                         **({"gist": gist} if gist else {}),

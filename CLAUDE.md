@@ -43,7 +43,7 @@ Repo: `MUXWilliams/Daily-Dive` (the name predates the rename; leave it).
 
 ## The pipeline
 
-`ingest → normalize → dedupe/archive → shorts filter → recency → score →
+`ingest → normalize → dedupe/archive → shorts filter → recency → Bluesky links → score →
 picks → collapse → resource → render → commit → deploy → send`
 
 - **Newsletter sources are three steps, not one.** Sign up with
@@ -55,9 +55,16 @@ picks → collapse → resource → render → commit → deploy → send`
 - **`sources.toml`** is the file edited most. 29 live sources: 10 Bluesky accounts,
   8 YouTube channels via the Data API, 4 IMAP newsletters, 3 WordPress feeds,
   2 OpenAlex journal queries, 2 others.
+- **`bluesky.py`** looks up public post records after the age and limit filters.
+  Use one unambiguous external target, retaining the post in `extra.discovered_via`.
+  The date is when it was shared. Only query Bluesky and Crossref APIs and
+  HEAD known shorteners without following redirects to arbitrary publishers.
+  Evidence can be a Crossref record, link preview or just the post. No page
+  scraping. Keep the RSS post on failure. Stage both identities for the normal
+  successful archive write. Offline runs never do these lookups.
 - **`score.py` + `prompts/score.system.md`** — one Haiku pass over every item,
   batched. Assigns a category, a 0–1 relevance, a promo flag and a ≤40-word
-  gist. Below `DEFAULT_THRESHOLD` (0.45) is dropped. Costs about 3c a run; total
+  gist, with an optional headline repair. Below `DEFAULT_THRESHOLD` (0.45) is dropped. Costs about 3c a run; total
   spend to date is well under a dollar. Every verdict is stored in `scores`,
   including the drops — that is the only place a false negative is visible.
 - **`picks.py`** — the editor files stories the crawler cannot reach as GitHub
