@@ -1,0 +1,18 @@
+{# One drawing per format. Email uses 3x transparent PNG exports of these paths. #}
+{% set paths = {
+  'Video': 'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0ZM10 8l6 4-6 4Z',
+  'Article': 'M5 3h14v16a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8h2m0-5v15M9 7h6M9 11h6M9 15h4',
+  'Podcast': 'M8.5 6a3.5 3.5 0 0 1 7 0v5a3.5 3.5 0 0 1-7 0ZM5 10v1a7 7 0 0 0 14 0v-1M12 18v3M9 21h6',
+  'Research': 'M9 3h6m-5 0v6L3.8 18.3Q2.3 21 5.5 21h13q3.2 0 1.7-2.7L14 9V3M7 14q2-1 5 0t5 0M10 17.5h.1',
+  'Discussion': 'M17 13a3 3 0 0 1-3 3H9l-5 4v-5a3 3 0 0 1-2-3V7a3 3 0 0 1 3-3h9a3 3 0 0 1 3 3ZM6 9h7M6 12h4M20 8q2 0 2 3v10l-4-3h-4',
+  'Guide': 'M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5Q17 3 12 6v14M5 9l4 1m6 0 4-1',
+} %}
+{% macro icon(label) -%}
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="{{ paths[label] }}"/></svg>
+{%- endmacro %}
+{% macro web(label) -%}
+<span class="format">{{ icon(label) }}{{ label }}</span>
+{%- endmacro %}
+{% macro email(label, site) -%}
+<span style="white-space:nowrap;color:#245365;font-weight:bold;"><img src="{{ site }}/assets/formats/{{ label|lower }}.png" width="16" height="16" alt="" style="vertical-align:middle;border:0;">&nbsp;{{ label }}</span> ·
+{%- endmacro %}

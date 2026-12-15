@@ -1,3 +1,4 @@
+{% from "_format.html.j2" import email as format_label %}
 {#-
   The issue, as email.
 
@@ -142,8 +143,8 @@
             {% if item.extra.gist %}
             <div style="margin:5px 0 0; font-size:14px; line-height:1.48; color:{{ SOFT }};">{{ item.extra.gist }}</div>
             {% endif %}
-            <div style="margin:6px 0 0; font-size:12px; line-height:1.5; color:{{ FAINT }};">
-              {% if item.extra.duration_s %}{{ item.extra.duration_s | runtime }} · {% endif %}
+            <div style="margin:6px 0 0; word-break:break-word; font-size:12px; line-height:1.5; color:{{ FAINT }};">
+              {{ format_label(item | content_type, brand.SITE_URL) }} {% if item.extra.duration_s %}{{ item.extra.duration_s | runtime }} · {% endif %}
               <span style="color:{{ hue }}; font-weight:bold;">{{ item.source_name }}</span>
               {% if item.author and item.author != item.source_name %} · {{ item.author }}{% endif %}
               · {% if item.extra.discovered_via %}Shared {% endif %}{{ item.published_at | datefmt('short') }}
@@ -177,8 +178,8 @@
         {% if resource.extra.gist %}
         <div style="margin:5px 0 0; font-size:14px; line-height:1.48; color:{{ SOFT }};">{{ resource.extra.gist }}</div>
         {% endif %}
-        <div style="margin:6px 0 0; font-size:12px; line-height:1.5; color:{{ FAINT }};">
-          {% if resource.extra.duration_s %}{{ resource.extra.duration_s | runtime }} · {% endif %}
+        <div style="margin:6px 0 0; word-break:break-word; font-size:12px; line-height:1.5; color:{{ FAINT }};">
+          {{ format_label(resource | content_type, brand.SITE_URL) }} {% if resource.extra.duration_s %}{{ resource.extra.duration_s | runtime }} · {% endif %}
           <span style="color:{{ hue }}; font-weight:bold;">{{ resource.source_name }}</span>
           · {{ resource.published_at | datefmt('short') }}
           · {{ resource.url | host }}

@@ -1,3 +1,4 @@
+{% from "_format.html.j2" import web as format_label %}
 <!doctype html>
 <html lang="en">
 <head>
@@ -179,6 +180,11 @@
     margin: .3rem 0 0; font-size: .755rem; color: var(--ink-faint);
     display: flex; flex-wrap: wrap; gap: .3rem; align-items: center;
   }
+  .credit .format {
+    display: inline-flex; align-items: center; gap: .25rem;
+    color: #245365; font-weight: 700; padding-right: .45rem;
+    border-right: 1px solid #24536545; margin-right: .12rem; line-height: 1.2;
+  }
   .credit .source { color: var(--hue); font-weight: 700; }
   /* Medium, not section: a duration says "this is a video, and how long" in
      the one place a reader is deciding whether to click. */
@@ -326,7 +332,7 @@
           <p class="gist">{{ item.extra.gist }}</p>
           {% endif %}
           <p class="credit">
-            {% if item.extra.beat %}<span class="beat">{{ item.extra.beat }}</span>{% endif %}
+            {{ format_label(item | content_type) }} {% if item.extra.beat %}<span class="beat">{{ item.extra.beat }}</span>{% endif %}
             {% if item.extra.duration_s %}<span class="runtime">{{ item.extra.duration_s | runtime }}</span>{% endif %}
             {% if item.extra.similar %}<span class="alsoran">+{{ item.extra.similar }} similar</span>{% endif %}
             <span class="source">{{ item.source_name }}</span>
@@ -364,7 +370,7 @@
         <p class="gist">{{ resource.extra.gist }}</p>
         {% endif %}
         <p class="credit">
-          {% if resource.extra.duration_s %}<span class="runtime">{{ resource.extra.duration_s | runtime }}</span>{% endif %}
+          {{ format_label(resource | content_type) }} {% if resource.extra.duration_s %}<span class="runtime">{{ resource.extra.duration_s | runtime }}</span>{% endif %}
           <span class="source">{{ resource.source_name }}</span>
           {% if resource.author and resource.author != resource.source_name %}<span>· {{ resource.author }}</span>{% endif %}
           <span>· {{ resource.published_at | datefmt('short') }}</span>
