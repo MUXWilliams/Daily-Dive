@@ -15,6 +15,7 @@ from pathlib import Path
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 from . import brand
+from .formats import content_type
 from .models import Category, Issue, assert_attributable
 
 TEMPLATE_DIR = Path(__file__).resolve().parent.parent / "templates"
@@ -335,6 +336,7 @@ def render_issue(
     env.filters["host"] = _host
     env.filters["datefmt"] = _datefmt
     env.filters["runtime"] = _runtime
+    env.filters["content_type"] = content_type
     template = env.get_template("issue.html.j2")
     bullets, plus = highlights(issue)
     resource = pick_resource(issue)
@@ -448,6 +450,7 @@ def render_email(
     env.filters["host"] = _host
     env.filters["datefmt"] = _datefmt
     env.filters["runtime"] = _runtime
+    env.filters["content_type"] = content_type
     bullets, plus = highlights(issue)
     resource = pick_resource(issue)
     return env.get_template("email.html.j2").render(
