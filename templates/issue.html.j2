@@ -100,7 +100,7 @@
   }
 
   .dateline {
-    margin: .6rem 0 0; font-size: .79rem; color: var(--ink-faint);
+    margin: .6rem 0 0; font-size: .79rem; color: #657580;
     font-variant-numeric: tabular-nums; padding-bottom: .7rem;
     border-bottom: 1px solid var(--rule);
   }
@@ -112,18 +112,11 @@
   .intro { margin: 1.3rem 0 1.5rem; font-size: .97rem; line-height: 1.6; }
   .intro p { margin: 0 0 .85rem; }
   .intro p:last-child { margin-bottom: 0; }
-  .intro .lead-in { font-weight: 700; color: var(--ink); margin-bottom: .5rem; }
-  /* The week's tempo. Italic and slightly soft so it reads as an aside in the
-     editor's voice rather than another statement of fact — it sits between the
-     fixed greeting and the headline bullets, and should not compete with
-     either. Absent entirely on an ordinary week. */
+  .intro > p:first-child { margin-bottom: 4px; }
   .intro .tempo { font-style: italic; color: var(--ink-soft); }
-  .intro ul {
-    margin: 0 0 .95rem; padding-left: 1.15rem;
-    display: grid; gap: .3rem;
-  }
-  .intro li { color: var(--ink); }
-  .intro li.plus { color: var(--ink-soft); }
+  .opening { margin: 18px 0; line-height: 1.3; }
+  .opening a:hover { color: #0a3549 !important; text-decoration-color: currentColor !important; }
+  @media (max-width: 400px) { .wrap { padding-top: 16px; } }
 
   /* -------------------------------- sections ------------------------------- */
   /* Scannability. The old heading was 11px tracked-out monospace in the
@@ -299,22 +292,14 @@
 
   {% if issue.items %}
   <section class="intro">
-    <p>Howdy, it's {{ brand.EDITOR }} again.</p>
-    <p>Happy {{ issue.date | datefmt('weekday') }}, {{ brand.AUDIENCE }}, and welcome back to my {{ brand.PUBLICATION }}.</p>
+    <p>Howdy, it’s {{ brand.EDITOR }} again.</p>
+    <p>Happy {{ issue.date | datefmt('weekday') }}, {{ brand.AUDIENCE }}, and welcome back to my {{ brand.PUBLICATION }}!</p>
     {#- Only on an unusually light or heavy week. An ordinary week gets the
         greeting above and nothing else: a line that appeared every issue would
         become a slot the reader learns to skip. See render.tempo. #}
     {% if tempo %}<p class="tempo">{{ tempo }}</p>{% endif %}
-    <p class="lead-in">Here are the biggest things worth knowing:</p>
-    <ul>
-      {% for line in highlights %}
-      <li>{{ line }}</li>
-      {% endfor %}
-      {% if highlights_plus %}
-      <li class="plus">{{ highlights_plus }}</li>
-      {% endif %}
-    </ul>
-    <p>Let's <em>dive</em> into the news touching our hobby&hellip;</p>
+    {% include "_opening.html.j2" %}
+    <p>Let’s dive into the rest of this week’s news.</p>
   </section>
   {% else %}
     <p class="empty">Nothing new in the feeds this {{ brand.CADENCE_NOUN }}.</p>

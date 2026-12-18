@@ -44,7 +44,9 @@ def test_formats_render_once_including_resource():
     ]
     issue = Issue(date=items[0].published_at, items=items)
     web, mail = render.render_issue(issue), render.render_email(issue)
-    assert web.count('class="format"') == mail.count('/assets/formats/') == len(items)
+    assert web.count('class="format"') == len(items)
+    assert mail.split("Let’s dive")[1].count('/assets/formats/') == len(items)
+    assert mail.split("Let’s dive")[0].count('/assets/formats/') == 3
     assert "<svg" not in mail
     assert "4 min" in web and "4 min" in mail
     icons = set()

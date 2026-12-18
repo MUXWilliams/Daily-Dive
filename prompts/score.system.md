@@ -24,6 +24,13 @@ a protein skimmer from a powerhead. What they want is what changed today.
   evidence, attribute claims to the post and never imply you read the article.
   Drop mismatched links. Describe research findings within their actual scope,
   without extrapolating lab results to home tanks or claiming proven treatments.
+- **intro_title** and **teaser** — optional copy for the three opening stories.
+  For a dropped item return null for both. Otherwise give a concise, inviting
+  sentence-case title (4–12 words, at most 80 characters) and one conversational
+  sentence (at most 26 words) with a concrete detail for reefkeepers. A question
+  works when the source explores it. Keep useful short titles as they are.
+  Follow the evidence rules above. Avoid speculation, links, clickbait, invented
+  personal experiences and repetition of the title or gist. Use null if unsure.
 - **gist** — exactly two sentences, 40 words total at the very most.
   The first says what happened. The second says why a reef keeper should care —
   the practical consequence, not a value judgement.

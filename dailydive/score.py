@@ -69,6 +69,8 @@ class ItemScore(BaseModel):
     # omitted field was legal. Requiring it makes the schema do the asking.
     gist: str
     headline: str | None = None
+    intro_title: str | None = None
+    teaser: str | None = None
     beat: IndustryBeat | None = None
 
 
@@ -237,6 +239,23 @@ def editorial_title(item: Item, suggestion: str | None) -> str:
     return title
 
 
+def opening_copy(item: Item, score: ItemScore) -> dict[str, str]:
+    """Optional plain text only. The source URL always comes from the item."""
+    copy = {}
+    if score.intro_title and len(score.intro_title) <= 80:
+        title = editorial_title(item, score.intro_title)
+        if title != item.title:
+            copy["intro_title"] = title
+    teaser = (score.teaser or "").strip()
+    if (teaser.endswith((".", "!", "?")) and 4 <= len(teaser.split()) <= 26
+            and not re.search(r"[<>\r\n]|https?://|www\.|…|\.{3}", teaser, re.I)):
+        numbers = r"\d+(?:\.\d+)?%?"
+        evidence = item.title + " " + (item.raw_text or "")
+        if set(re.findall(numbers, teaser)) <= set(re.findall(numbers, evidence)):
+            copy["teaser"] = teaser
+    return copy
+
+
 def apply_scores(
     items: list[Item],
     scores: dict[str, ItemScore],
@@ -288,6 +307,7 @@ def apply_scores(
                     "title": editorial_title(item, score.headline),
                     "extra": {
                         **item.extra,
+                        **opening_copy(item, score),
                         **({"gist": gist} if gist else {}),
                         "relevance": f"{score.relevance:.2f}",
                         **({"beat": score.beat.value} if score.beat else {}),
