@@ -1,0 +1,575 @@
+{
+ "date": "2026-12-18T15:03:50.667566Z",
+ "items": [
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Nature Communications",
+   "title": "Repeated marine heatwaves reorganize coral reefs for thermal resilience at the cost of diversity",
+   "url": "https://doi.org/10.1038/s41467-026-81180-6",
+   "published_at": "2026-12-17T00:00:00Z",
+   "author": "Andrew S. Walker et al.",
+   "raw_text": null,
+   "category_hint": "Wild Reefs",
+   "extra": {
+    "venue": "Nature Communications",
+    "section": "Journal",
+    "doi": "https://doi.org/10.1038/s41467-026-81180-6",
+    "intro_title": "Heatwaves reshape reefs toward resilience",
+    "teaser": "New research finds thermal stress culls less-tolerant species, leaving reefs less diverse and more uniform.",
+    "gist": "Repeated marine heatwaves shift coral reef species composition toward heat-tolerant corals while reducing diversity. This reorganization may enhance short-term thermal survival but narrows the genetic and functional resources reefs depend on long-term.",
+    "relevance": "0.90"
+   }
+  },
+  {
+   "source_id": "reefs",
+   "source_name": "Reefs.com",
+   "title": "Top 10 of 2026 #10: Quality Marine Labs Captive-Bred Gem Tang",
+   "url": "https://reefs.com/top-10-2026-captive-bred-gem-tang/",
+   "published_at": "2026-12-16T15:00:00Z",
+   "author": "Josh Saul",
+   "raw_text": "We end our list with something that doesn&#8217;t plug in. On February 5, 2026, Quality Marine Labs announced the world&#8217;s first aquacultured Gem Tang ( Zebrasoma gemmatum ). Of everything that came to market this year, it may matter most for the long-term future of the hobby.&#8230; The post Top 10 of 2026 #10: Quality Marine Labs Captive-Bred Gem Tang appeared first on Reefs.com .",
+   "category_hint": "Community",
+   "extra": {
+    "intro_title": "First captive-bred Gem Tang reaches market",
+    "teaser": "Quality Marine Labs achieved aquaculture breakthrough with the first captive-bred Zebrasoma gemmatum, reducing wild collection.",
+    "gist": "Quality Marine Labs announced the world's first aquacultured Gem Tang in February 2026. Captive-bred availability of this previously wild-only species addresses collection pressure and may reshape long-term trade sustainability.",
+    "relevance": "0.90",
+    "similar": "3"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Communications Biology",
+   "title": "Environmental variability drives carbon and nitrogen allocation in a coral–algal symbiosis",
+   "url": "https://doi.org/10.1038/s42003-026-11637-3",
+   "published_at": "2026-12-17T00:00:00Z",
+   "author": "Arjen Tilstra et al.",
+   "raw_text": "The bidirectional exchange of carbon and nitrogen between the coral host and its algal symbionts underpins coral functioning and sustains reef productivity in nutrient-poor tropical and subtropical waters. Yet how environmental variability shapes nutrient allocation between both symbiotic partners remains poorly understood. During a year-long field study of the coral Pocillopora verrucosa in the Red Sea, we quantified carbon and nitrogen contents in host tissue and algal symbionts. Here, we show that symbiont densities correlate positively with seawater dissolved inorganic nitrogen concentrations, while their carbon-to-nitrogen ratios remain relatively stable. By contrast, host tissue carbon-to-nitrogen ratios correlate positively with light availability, consistent with greater photosynthate availability to the host under high-light and comparatively low-nitrogen conditions. Together, these findings suggest that seasonal shifts in nutrient partitioning are linked to dynamic changes in symbiont populations, with associated consequences for carbon and nitrogen allocation between partners. Such feedbacks may help stabilize nutrient exchange under variable environmental conditions.",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "venue": "Communications Biology",
+    "section": "Journal",
+    "doi": "https://doi.org/10.1038/s42003-026-11637-3",
+    "intro_title": "Nutrient shifts reshape coral-algae partnership",
+    "teaser": "Coral symbiosis adjusts nutrient allocation in response to seawater chemistry, suggesting plasticity in productivity.",
+    "gist": "Year-long study of Pocillopora verrucosa shows nutrient availability drives how corals and zooxanthellae allocate carbon and nitrogen between partners. This reveals the physiological flexibility underlying coral performance across environmental gradients.",
+    "relevance": "0.80"
+   }
+  },
+  {
+   "source_id": "scripps-bsky",
+   "source_name": "scientificamerican.com",
+   "title": "The ocean off California is boiling",
+   "url": "https://www.scientificamerican.com/article/californias-ocean-is-turning-tropical-amid-a-devastating-heat-wave/",
+   "published_at": "2026-12-16T18:58:00Z",
+   "author": null,
+   "raw_text": "The massive spike in water temperatures is already warping local ecosystems and could get worse\nPost: 🌡️ It's getting hot in here — actually, scratch that, it's BEEN hot in here (and by here, we mean in the ocean). Record-high ocean temperatures are stressing out scientists like Scripps Oceanography's Ben @frable.bsky.social. Here's what he had to say for @sciam.bsky.social. ⤵️",
+   "category_hint": "Wild Reefs",
+   "extra": {
+    "discovered_via": "https://bsky.app/profile/scrippsocean.bsky.social/post/3n4snj32ywx2f",
+    "discovery_source": "Scripps Institution of Oceanography — Bluesky",
+    "evidence": "link preview",
+    "intro_title": "California waters hit record temperatures",
+    "teaser": "Unusually warm ocean off California stresses local marine life and raises questions about ecosystem-wide impacts.",
+    "gist": "Record-high ocean temperatures off California are warping local marine ecosystems, with concerns they may worsen. The conditions stress both wild populations and have direct implications for understanding thermal limits of marine species.",
+    "relevance": "0.80"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Nature Communications",
+   "title": "Alternative splicing in a coral during heat stress acclimation and recovery",
+   "url": "https://doi.org/10.1038/s41467-026-80515-7",
+   "published_at": "2026-12-16T00:00:00Z",
+   "author": "Kathryn H. Stankiewicz et al.",
+   "raw_text": "Climate change has caused drastic declines in corals. As sessile organisms, corals acclimate to environmental shifts through genome-wide changes in gene expression, epigenetic modifications, and alterations in microbiome composition. However, alternative splicing (AS), a conserved mechanism of stress response in many organisms, has been under-explored in corals. Here, we use short-term acute thermal stress assays to investigate patterns of AS in the scleractinian coral Acropora cervicornis during response to Low (33 °C), Medium (35 °C), and High (37 °C) heat stress and subsequent overnight recovery. Our findings demonstrate reproducible dynamic shifts in AS of at least 40 percent of all genes during response to heat treatment and the recovery phase. The relative proportion of AS increases in response to heat stress and is primarily dominated by intron retention in specific classes of transcripts, including those related to splicing regulation itself. While AS returns to baseline levels post-exposure to low heat, AS persists even after reprieve from higher levels of heat stress, which associates with irreversible loss of photosynthetic efficiency of the symbiont. These findings demonstrate that, although animals, corals are more plant-like in their likely usage of AS for regulating thermal stress response and recovery.",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "venue": "Nature Communications",
+    "section": "Journal",
+    "doi": "https://doi.org/10.1038/s41467-026-80515-7",
+    "intro_title": "Coral gene splicing responds to heat stress",
+    "teaser": "New research identifies alternative splicing as a rapid-response mechanism in heat-stressed Acropora—a pathway that may guide breeding efforts.",
+    "gist": "Alternative splicing in Acropora cervicornis responds to acute heat stress across multiple temperature thresholds. This reveals a previously under-explored stress-response mechanism that may explain how corals acclimate to warming.",
+    "relevance": "0.80"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Marine Biology",
+   "title": "Climate-proofing reef restoration: Is coral thermal tolerance preserved across common reef restoration stages?",
+   "url": "https://doi.org/10.1007/s00227-026-05006-1",
+   "published_at": "2026-12-16T00:00:00Z",
+   "author": "Viktoria Sturm et al.",
+   "raw_text": "Coral gardening may counter coral loss, especially if tissue sourcing can be guided by screening the thermotolerance of donor corals. Whether donor corals retain their thermotolerance thresholds at nurseries and following outplanting remains unclear. Here, we set out to quantify the extent to which Acropora irregularis, Acropora muricata, Pocillopora grandis, and Pocillopora verrucosa retain their in-situ donor-stage thermotolerance within an underwater nursery, and two months following outplanting in the Seychelles. We screened fragments of each genotype and restoration stage via acute thermal stress assays to derive standardised ED50 thermal tolerance thresholds based on photosynthetic efficiency. Thermotolerance patterns across restoration stages differed both inter- and intraspecifically. However, our ability to resolve which species and restoration stages drive this pattern was limited due to the loss of donor corals and constrained statistical power. While all species retained their thermal tolerance from the nursery to the outplanting site, several genotypes deviated from the average species pattern. Eight out of 33 genotypes (two of each for A. muricata, P. grandis, and P. verrucosa and one of A. irregularis) experienced minimal change (Δ < 0.3 °C) in thermal tolerance between the nursery and outplanting sites. The remaining 25 either lost (n = 10) or gained (n = 15) thermotolerance across the two stages (Δ 0.5–3.0 °C). Our findings support intraspecific response diversity. Importantly, nursery-stage thermotolerance was not always indicative of the thermotolerance of outplanted genotypes implying that pre-screening alone will be insufficient to guide tissue sourcing. Identifying both intrinsic and extrinsic factors driving short- and long-term thermotolerance dynamics remains critical to aid climate-proofing coral restoration efforts.",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "venue": "Marine Biology",
+    "section": "Journal",
+    "doi": "https://doi.org/10.1007/s00227-026-05006-1",
+    "intro_title": "Coral thermotolerance survives restoration stages",
+    "teaser": "Corals retain their heat tolerance through nursery and outplanting phases—supporting genetic selection strategies for climate-resilient restoration.",
+    "gist": "Coral thermotolerance persists through nursery propagation and outplanting in Acropora and Pocillopora species. This validates using donor-screening to source heat-tolerant colonies for restoration and suggests implications for home aquarium selection.",
+    "relevance": "0.80"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "iMetaOmics",
+   "title": "Vibrio quorum sensing signals induce coral microbiome dysbiosis and disease",
+   "url": "https://doi.org/10.1002/imo2.70165",
+   "published_at": "2026-12-15T00:00:00Z",
+   "author": "Keke Cheng et al.",
+   "raw_text": "Coral reefs face growing threats from disease, wherein Vibrio coralliilyticus acts as a key pathogenic agent. We generated quorum-sensing (QS) mutants of coral-isolated V. coralliilyticus BH52 to disentangle three QS pathways. AI-1 signaling disrupts coral symbiotic homeostasis and initiates disease, whereas AI-2 and CAI-1 modulate interspecies metabolic interactions. Targeting these QS pathways provides a potential strategy to mitigate coral disease.",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "venue": "iMetaOmics",
+    "section": "Journal",
+    "doi": "https://doi.org/10.1002/imo2.70165",
+    "intro_title": "Vibrio bacteria's chemical signals trigger coral disease",
+    "teaser": "Quorum sensing disrupts the coral microbiome and initiates infection by a key pathogen.",
+    "gist": "Researchers identified how Vibrio quorum-sensing pathways disrupt coral symbiotic health and trigger disease. Understanding coral disease mechanisms at the molecular level offers potential avenues for prevention in wild and captive reefs.",
+    "relevance": "0.78"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Environmental Pollution",
+   "title": "Trophic Transfer Increases Microplastic Ingestion and Retention in Two Tropical Reef-Building Corals",
+   "url": "https://doi.org/10.1016/j.envpol.2026.129758",
+   "published_at": "2026-12-14T00:00:00Z",
+   "author": "Paula Masiá et al.",
+   "raw_text": "Microplastic pollution has become one of the most widespread types of pollution, reaching every ecosystem on Earth, including coral reefs. Although impacts of microplastics on corals are starting to be studied, the processes of ingestion and egestion of this pollutant, and the potential for trophic transfer, remain poorly quantified in corals. The current article examines how the route of exposure, directly from the water column vs. through the food web, can affect the amount of microplastics ingested by two reef-building corals, and their subsequent egestion patterns. The study addresses this question by exposing corals for 3 h to i) microplastics alone, ii) microplastics and Artemia nauplii, and iii) contaminated Artemia nauplii previously fed with microplastics; followed by 24 h of depuration. Our results showed that microplastic ingestion from contaminated prey was significantly higher than in the other treatment groups. In addition, when corals ingested microplastics through contaminated prey, a large proportion of the ingested microplastics remained within the coral after 24 h of depuration. In contrast, attachment represented only a small fraction of the total incorporated microplastics. These findings indicate that trophic transfer can be an important pathway for microplastic ingestion in corals, suggesting that adhesion may be a secondary pathway of incorporation. On the basis of these results, further research is needed to understand if the impact of microplastics on corals through trophic transfer pathways could be greater than waterborne exposure, which is rarely considered in coral ecotoxicology.",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "venue": "Environmental Pollution",
+    "section": "Journal",
+    "doi": "https://doi.org/10.1016/j.envpol.2026.129758",
+    "intro_title": "Corals accumulate more microplastics through food chain",
+    "teaser": "Prey organisms laden with plastics expose corals to higher contamination than water alone.",
+    "gist": "Researchers showed that two reef-building corals ingest more microplastics through the food web than directly from seawater, and retain them longer when acquired trophically. Trophic transfer amplifies microplastic bioaccumulation in reef systems.",
+    "relevance": "0.77"
+   }
+  },
+  {
+   "source_id": "frontiers-marine",
+   "source_name": "Frontiers in Marine Science — Journal",
+   "title": "Surface design of 3D-printed calcium carbonate substrates is associated with differences in coral growth morphology",
+   "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.1914191",
+   "published_at": "2026-12-18T00:00:00Z",
+   "author": "Tadd T. Truscott",
+   "raw_text": "Coral reef degradation is accelerating globally, increasing the need for scalable restoration strategies. Artificial substrates are widely used to support coral propagation and reef recovery, yet their design remains largely empirical, with limited quantitative understanding of how surface properties influence coral growth. Here, we evaluate the performance of 3D-printed calcium carbonate photoinitiated ink (CCP) substrates with systematically varied surface textures and porosities. Four substrate designs were fabricated and tested using fragments of the Red Sea coral Acropora hemprichii over a 282-day period. Coral growth was assessed as projected surface coverage from segmented images and as volume from 3D photogrammetry, and physiological performance was assessed using Imaging-PAM fluorometry and metabolic incubations. All fragments survived, and projected coral surface coverage increased by 32–51% across designs. The smooth design showed a significantly greater coverage gain than the coarse porous design, which in turn showed more algal fouling and a non-significant tendency toward greater volume gain. Physiological performance did not differ significantly among substrate types. These preliminary results suggest that substrate surface design may influence coral growth form, pointing to a potential tradeoff between rapid surface coverage and vertical development that requires verification with greater replication. The ability to systematically vary surface design through 3D printing offers a route toward optimizing substrates for coral restoration.",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "section": "Journal",
+    "intro_title": "3D-printed substrate texture shapes coral growth",
+    "teaser": "Researchers tested how surface design of printed calcium carbonate affects coral form, with implications for coral farming and restoration.",
+    "gist": "Three-dimensional printed calcium carbonate substrates with varied surface textures influence coral growth morphology in Acropora hemprichii. The findings directly apply to coral propagation and restoration, both topics that reef keepers studying aquaculture methods follow closely.",
+    "relevance": "0.75"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Frontiers in Microbiology",
+   "title": "Bioeroding Ostreobium algae promote metamorphosis and recruitment of scleractinian coral larvae",
+   "url": "https://doi.org/10.3389/fmicb.2026.1981671",
+   "published_at": "2026-12-17T00:00:00Z",
+   "author": "A. Massé et al.",
+   "raw_text": "Introduction Carbonates colonized by microborers are dominant benthic substrates for coral larvae recruitment. Yet the impacts of microbioeroding Ostreobineae filaments (Bryopsidale algae) on scleractinian larval settlement and recruit fitness are unknown. Methods Here, reef-collected Stylophora pistillata larvae were exposed in vivo to natural microboring assemblages colonizing dead coral skeletons. In addition, aquarium-collected Pocillopora acuta larvae were exposed in vitro to four monoalgal (non-axenic) microbioeroding Ostreobium strain representatives of the (reef-detected, aquarium-persistent) rbc L P1 lineage, or crude organic extracts of three of these strains. Metamorphosed larvae, settlement profiles, and post-settlement clonal polyp budding were recorded across short (3–5 days) to long-term (20–77 days) periods. Results and discussion Besides time’s main influence on larval metamorphosis, we showed a positive in vivo influence of Ostreobium natural communities, which was also demonstrated in vitro with monoalgal endolithic Ostreobium (3/4 strains) and a single dose of the active strain’s organic extracts. Additionally, we found that clonal budding was accelerated in settled coral recruits exposed to Ostreobium and was also strain-dependent. These findings reveal that beneficial interactions between non-axenic microbioeroding Ostreobium spp. and Pocilloporid coral larvae facilitate coral larval settlement and suggest chemical communication. This novel functional role of microbioeroding Ostreobium in a key life cycle transition of scleractinian corals opens perspectives for Ostreobium microbiome manipulation of carbonate reef substrates as nature-based solutions to promote coral recruitment.",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "venue": "Frontiers in Microbiology",
+    "section": "Journal",
+    "doi": "https://doi.org/10.3389/fmicb.2026.1981671",
+    "intro_title": "Algae boost coral larval recruitment",
+    "teaser": "Microboring organisms colonizing dead coral actively promote settlement and fitness of coral larvae in experiments.",
+    "gist": "Microboring Ostreobium algae enhance scleractinian coral larval settlement and recruitment in laboratory and field experiments. This finding clarifies how bioeroded substrates support early coral life stages and reef recovery.",
+    "relevance": "0.75"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "ISME Communications",
+   "title": "Corals select and structure distinct and diverse fungal communities across tissues and skeletons",
+   "url": "https://doi.org/10.1093/ismeco/ycag366",
+   "published_at": "2026-12-15T00:00:00Z",
+   "author": "Ming Sheng Ng et al.",
+   "raw_text": "Corals harbour one of the world’s most diverse holobiont systems, with symbiotic partners spanning all kingdoms that contribute to essential functions. Yet, research has disproportionately focused on Symbiodiniaceae and bacterial communities, leaving the diversity, assembly, and compartmentalisation of coral-associated fungi largely unexplored. Here, we characterised the fungal communities associated with the tissues and skeletons of three scleractinian coral species: Diploastrea heliopora, Pachyseris speciosa, and Pocillopora acuta, and compared them with those in the surrounding seawater and sediments. All coral individuals hosted remarkably diverse fungal assemblages, many lacking even order-level assignments. This diversity was lower than that of seawater and sediment and markedly distinct in compositions, with most coral-associated fungi not attributable to either environment, suggesting a host-filtering effect. Neutral models and differential abundance analyses reveal the enrichment of several yeast genera, including Meyerozyma, Cystobasidium, and Saccharomyces, within coral holobionts, particularly in coral tissues. Given their reported antimicrobial activities, these genera may contribute to microbial community regulation and holobiont defence. In contrast, fungal taxa previously reported as pathogens in other systems were selectively depleted in coral-associated communities. Fungal communities demonstrated distinct compartmentalisation, where ~87% of coral-associated taxa were unique to either tissue or skeleton. Overall, fungal assembly across both compartments was dominated by homogeneous selection, producing phylogenetically similar communities across individuals despite high variability and a small core mycobiome. Collectively, our findings establish fungi as integral components of the coral holobiont, underscoring the necessity of routinely incorporating the mycobiome in coral holobiont research and reef management strategies.",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "venue": "ISME Communications",
+    "section": "Journal",
+    "doi": "https://doi.org/10.1093/ismeco/ycag366",
+    "intro_title": "Corals host diverse fungal communities researchers hadn't quantified",
+    "teaser": "Fungi colonize coral tissues and skeletons; their role in symbiosis remains largely unexplored.",
+    "gist": "Researchers characterized fungal communities in coral tissues, skeletons, and surrounding seawater across three scleractinian species. Fungi are vastly understudied partners in the coral holobiont; this work establishes their diversity and compartmentalization.",
+    "relevance": "0.75"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "PeerJ",
+   "title": "The detrimental effects behind pruning in coral restoration practices: lessons from the morpho-functional properties of Acropora palmata",
+   "url": "https://doi.org/10.7717/peerj.22029",
+   "published_at": "2026-12-14T00:00:00Z",
+   "author": "Sergio D. Guendulain-García et al.",
+   "raw_text": "Acropora palmata is a foundation coral species in the Caribbean region due to its high growth rate and three-dimensional (3D) complexity, which are key for maintaining the functionality of coral reefs. Since the 1970s, A. palmata populations have experienced a precipitous decline, prompting the establishment of restoration and conservation programs in the Caribbean. The pruning of donor colonies has become the predominant restoration practice across the region. However, there is a paucity of research on the impact of this method on the loss of complexity and functionality of the donor colonies. In this study, 3D models of A. palmata colonies were used to formulate a range of pruning scenarios, including the removal of one, two, and three branches with fragments measuring 5, 10, 15, and 20 cm per branch, respectively. To this end, 3D models of A. palmata were employed to estimate the changes in the morphological and physical function properties of the colonies before and after pruning. Specifically, the morphological variables employed included sphericity, packing, complement of convexity (1-convexity), rugosity, the first moments of surface area and volume, as well as shelter capacity, and accumulated calcium carbonate (CaCO 3) in the colonies as physical function variables. The findings of this study indicated that pruning exerts a direct influence on the morphological and physical properties of A. palmata. The data demonstrated a direct relationship between the increase in the size or number of fragmented branches and the subsequent decrease in the shelter capacity of the donor colonies. This phenomenon exerts a substantial effect on A. palmata colonies that are smaller than 40 cm in diameter. Furthermore, the loss of CaCO 3 has been demonstrated to be associated with colony size, as well as the dimensions of fragmented branches. The most substantial loss (up to 1 kg of CaCO 3) occurred during the extraction of three fragments, each measuring 20 cm. Coral restorat",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "venue": "PeerJ",
+    "section": "Journal",
+    "doi": "https://doi.org/10.7717/peerj.22029",
+    "intro_title": "Pruning harms structural complexity in staghorn corals",
+    "teaser": "Restoration through colony clipping may damage donor corals' reef-building function.",
+    "gist": "Research on Caribbean staghorn coral restoration reveals that pruning donor colonies degrades their morpho-functional properties and three-dimensional complexity. Restoration practices risk harming the very colonies being harvested.",
+    "relevance": "0.73"
+   }
+  },
+  {
+   "source_id": "reefs",
+   "source_name": "Reefs.com",
+   "title": "Top 10 of 2026 #9: JBJ Nano Arctica E-Chiller",
+   "url": "https://reefs.com/top-10-2026-jbj-nano-arctica-e-chiller/",
+   "published_at": "2026-12-15T15:00:00Z",
+   "author": "Josh Saul",
+   "raw_text": "Nano reefs heat up fast. A small volume of water, a strong light and a warm room can push a 10-gallon tank into dangerous temperatures on a summer afternoon, and full-size chillers are too big, too loud and too expensive for a tank that small.&#8230; The post Top 10 of 2026 #9: JBJ Nano Arctica E-Chiller appeared first on Reefs.com .",
+   "category_hint": "Community",
+   "extra": {
+    "intro_title": "JBJ Nano Arctica E-Chiller tackles small-tank cooling",
+    "teaser": "Nano reefs heat fast in summer; this compact chiller fits where full-size units don't.",
+    "gist": "JBJ released a compact chiller designed for small reef tanks where traditional units are impractical. Nano tanks experience rapid temperature swings; a small-footprint solution addresses a real keeper pain point.",
+    "relevance": "0.72",
+    "beat": "Product"
+   }
+  },
+  {
+   "source_id": "scripps-bsky",
+   "source_name": "sfgate.com",
+   "title": "An 'outrageous' change is afoot in California's waters right now",
+   "url": "https://www.sfgate.com/news/article/el-nino-calif-ocean-temperature-22563193.php",
+   "published_at": "2026-12-17T18:27:00Z",
+   "author": null,
+   "raw_text": "\"Our minds are blown.\"\nPost: 🌡️ Scripps scientists have taken daily temperature readings of the water off #ScrippsPier for more than 110 years. But readings from this year have been alarming thanks to the strong #ElNiño and marine heat wave. Melissa Carter shares more for @sfgate.com. ⤵️ bit.ly/4BJwK61",
+   "category_hint": "Wild Reefs",
+   "extra": {
+    "discovered_via": "https://bsky.app/profile/scrippsocean.bsky.social/post/3n4v46zjh2k2b",
+    "discovery_source": "Scripps Institution of Oceanography — Bluesky",
+    "evidence": "link preview",
+    "intro_title": "California waters show alarming heat driven by El Niño",
+    "teaser": "Scripps Institution's 110-year temperature record reveals unusual warming off the coast as El Niño and marine heatwaves intensify.",
+    "relevance": "0.70"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Ecological Indicators",
+   "title": "Changes in environmental predictors of crown-of-thorns starfish across population states in offshore coral reefs",
+   "url": "https://doi.org/10.1016/j.ecolind.2026.116035",
+   "published_at": "2026-12-17T00:00:00Z",
+   "author": "Zhenyu Zhang et al.",
+   "raw_text": "Understanding the spatiotemporal dynamics and environmental factors associated with crown-of-thorns starfish (CoTS) outbreaks is important for the effective management of offshore coral reef ecosystems. In this study, we combined environmental DNA (eDNA), MaxEnt, random forest-SHAP and partial least squares structural equation modelling (PLS-SEM) to investigate the spatial and temporal dynamics of CoTS in the Xisha and Zhongsha Islands. The results showed that CoTS distribution varied substantially across space and among seasons with high-risk areas mainly concentrated in the northeastern and central parts of the Xisha Islands. The model achieved a test AUC of 0.975. Suitable habitats were mainly located around Yongle Atoll, Yongxing Island and Dongdao Island, and predicted outbreak risk was higher in spring and winter. The environmental factors most strongly associated with CoTS distribution differed between population states. Fish density, ammonia and habitat suitability showed high importance under normal conditions whereas ammonia, nitrate, and dissolved oxygen contributed more strongly to model predictions under outbreak conditions. PLS-SEM further indicated that the strength and direction of several hypothesized relationships involving ammonium nitrogen, fish density, and dissolved oxygen varied across CoTS population states. These results suggest that CoTS outbreaks are associated with changing interactions among environmental conditions, nutrient availability, and ecosystem structure, rather than with a single nutrient-related factor.",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "venue": "Ecological Indicators",
+    "section": "Journal",
+    "doi": "https://doi.org/10.1016/j.ecolind.2026.116035",
+    "intro_title": "Environmental DNA maps crown-of-thorns outbreaks",
+    "teaser": "Researchers used eDNA to track starfish dynamics across space and seasons, identifying high-risk zones for reef management.",
+    "gist": "Environmental DNA tracking reveals crown-of-thorns starfish distribution shifts across seasons and locations, with northeastern and central areas showing highest risk. Understanding these patterns helps inform targeted outbreak management on offshore reefs.",
+    "relevance": "0.70"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Conservation Genetics",
+   "title": "High relatedness in sexually produced restoration cohorts of the endangered elkhorn coral, Acropora palmata",
+   "url": "https://doi.org/10.1007/s10592-026-01865-9",
+   "published_at": "2026-12-16T00:00:00Z",
+   "author": "Carly D. Kenkel et al.",
+   "raw_text": "Climate change is driving the decline of coral populations around the world such that many are unlikely to recover without human intervention. Assisted sexual reproduction is one intervention proposed to enhance genetic diversity and support population recovery, yet its genetic outcomes remain poorly quantified. We evaluated genome-wide relatedness and genetic diversity in 168 restoration genets of the endangered Caribbean coral Acropora palmata, including 153 sexually produced offspring derived from multi-parent batch and biparental crosses. We detected high relatedness within multi-parent batch-cross cohorts, with many cohorts comprising only one or a few full-sibling groups, indicating highly unequal parental contributions. Nucleotide diversity was lower in one batch-cross cohort relative to founder populations, but the absolute difference was small and runs of homozygosity were relatively short indicating that inbreeding depression is not yet a concern. These patterns suggest that common larval propagation approaches can successfully generate large numbers of new genets but underscore the need to manage inbreeding risk, especially in small breeding stocks such as the Caribbean Acropora spp. Specifically, our results highlight the need for comprehensive genetic management to integrate assisted sexual reproduction into coral restoration, including parentage tracking, broodstock rotation, and relatedness-informed outplanting designs.",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "venue": "Conservation Genetics",
+    "section": "Journal",
+    "doi": "https://doi.org/10.1007/s10592-026-01865-9",
+    "intro_title": "Elkhorn coral restoration crosses show kinship concerns",
+    "teaser": "Genetic analysis of restored Acropora palmata offspring reveals high intra-cross relatedness—a finding that could reshape restoration breeding protocols.",
+    "gist": "Assisted sexual reproduction of Acropora palmata produced genetically diverse offspring, but high relatedness within multi-parent crosses suggests potential risk. This matters for designing restoration breeding strategies.",
+    "relevance": "0.70"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Marine and Freshwater Research",
+   "title": "Assessment of summer temperature dynamics to enhance prediction of coral bleaching",
+   "url": "https://doi.org/10.1071/mf25158",
+   "published_at": "2026-12-16T00:00:00Z",
+   "author": "Valerie J. Cornet et al.",
+   "raw_text": "Context Coral bleaching is driven by heat stress, yet predicting bleaching prevalence remains challenging because current predictions rely primarily on accumulated heat stress and overlook other aspects of summer temperature dynamics. Aims To determine whether complementary thermal metrics improve predictions of coral bleaching prevalence beyond degree heating weeks (DHW). Methods Five thermal metrics describing summer temperature variability, warming rates, cooling dynamics and protective periods were evaluated alongside DHW, using bleaching observations from the 2016 to 2017 Great Barrier Reef bleaching events. Key results Model performance improved when complementary metrics were incorporated with DHW. Post-stress sublethal accumulation (temperature anomalies above the maximum monthly mean (MMM) but below the bleaching threshold (MMM + 1.0°C) following peak stress) and Minimum (greatest negative) rate (the steepest post-peak temperature decline) were associated with reduced bleaching prevalence, whereas rapid warming increased bleaching prevalence. Models incorporating both heating and cooling dynamics achieved the highest predictive performance. Conclusions Coral bleaching predictions were improved by considering characteristics of summer temperature dynamics rather than cumulative heat stress alone. Implications Incorporating complementary thermal metrics into satellite-based bleaching prediction tools could improve predictions of bleaching risk and provide reef managers with more realistic assessments to support monitoring and management under climate change.",
+   "category_hint": "Wild Reefs",
+   "extra": {
+    "venue": "Marine and Freshwater Research",
+    "section": "Journal",
+    "doi": "https://doi.org/10.1071/mf25158",
+    "intro_title": "Temperature dynamics sharpen bleaching forecasts",
+    "teaser": "Beyond heat stress accumulation, cooling patterns and warming rates predict coral bleaching more accurately on the Great Barrier Reef.",
+    "gist": "Summer temperature variability, warming rates, and cooling dynamics improve bleaching predictions beyond accumulated heat stress alone. These metrics refine forecasts of bleaching prevalence in natural reefs.",
+    "relevance": "0.70"
+   }
+  },
+  {
+   "source_id": "yt-saltwateraquarium",
+   "source_name": "SaltwaterAquarium.com",
+   "title": "Fish Food Myth Busters with Tom from Vitalis - Euro Reefing Roadtrip",
+   "url": "https://www.youtube.com/watch?v=m83baNpV704",
+   "published_at": "2026-12-15T13:30:17Z",
+   "author": "SaltwaterAquarium",
+   "raw_text": "12-15-2026 Join Jimmy at World Feeds, the makers of Vitalis Aquatic Nutrition, as he sits down with fish nutrition expert Tom to bust the most common aquarium fish food myths. From understanding what \"ash\" actually means on an ingredient label to why higher protein percentages aren't always better for your tank's water quality, this deep dive covers everything aquarium hobbyists need to know about feeding freshwater and saltwater fish. You'll also learn the truth about sustainable fish meal, natural color enhancers like carotenoids versus artificial hormones, and why dietary copper is actually essential for shrimp and invertebrates. Whether you keep reef tanks or freshwater aquariums, discover how choosing high-quality, digestible fish food can transform your fish's health and keep your aquarium thriving! ______________________________________________ ⚠️ Products In This Video ► Vitalis Marine Flakes (40g - 1.41 oz) - https://www.saltwateraquarium.com/marine-flakes-40g-1-41-oz-vitalis/ ► Vitalis Algae Pellets (1mm, 140g) - https://www.saltwateraquarium.com/algae-pellets-1mm-140g-vitalis/ ► Vitalis Marine Anemone Pellets 4mm (60g - 3.52 oz) - https://www.saltwateraquarium.com/marine-anemone-pellets-4mm-60g-3-52-oz-vitalis/ ► Vitalis LPS Coral Pellets 60g - https://www.saltwateraquarium.com/lps-coral-pellets-60g-vitalis-aquatic-nutrition/ ► Vitalis Marine Grazing Pellet Station - https://www.saltwateraquarium.com/marine-grazing-pellet-station-vitalis/ ► Vitalis Freshwater Tropical Flakes 40g (1.41oz) - https://www.saltwateraquarium.com/vitalis-freshwater-tropical-flakes-40g-1-41oz-vitalis/ ► Vitalis Tropical Freshwater Pellets 1mm (140g - 4.94 oz) - https://www.saltwateraquarium.com/tropical-freshwater-pellets-1mm-140g-4-94-oz-vitalis/ ► Vitalis Plec Pellets (8mm, 160g) - https://www.saltwateraquarium.com/plec-pellets-8mm-160g-vitalis/ ______________________________________________ Website - https://www.saltwateraquarium.com Follow us on Facebook - https://www.faceboo",
+   "category_hint": "Community",
+   "extra": {
+    "video_id": "m83baNpV704",
+    "duration_s": "767",
+    "intro_title": "Fish nutrition expert debunks common feeding myths",
+    "teaser": "Learn what 'ash' really means on labels and why high protein isn't always better.",
+    "gist": "Vitalis Aquatic Nutrition's expert discusses fish food myths, including ingredient label interpretation and protein ratios' water-quality impact. Hobbyists often misread feed labels; clarifying these points improves tank maintenance.",
+    "relevance": "0.68"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Biology",
+   "title": "Contrasting Larval Phenotypes in the Reef-Building Coral Stylophora pistillata: A Potential Basis for Diversified Bet-Hedging",
+   "url": "https://doi.org/10.3390/biology15242354",
+   "published_at": "2026-12-14T00:00:00Z",
+   "author": "Liel Uziahu et al.",
+   "raw_text": "Environmental variability may favor offspring with contrasting phenotypes, yet its role in coral persistence is poorly understood. We compared planulae at the high- and low-fluorescence extremes of the phenotypic range in Stylophora pistillata. High-fluorescence (HF) and non-fluorescent (NF) planulae showed no significant differences in Symbiodiniaceae read-mapping proportions, symbiont density, or host protein concentration, but differed in size, tissue organization, and gene expression. HF planulae were larger and had higher suprathreshold green fluorescent protein (GFP) coverage, whereas volume-specific baseline dark respiration did not differ significantly between phenotypes. NF planulae had a thicker ectoderm and a higher fraction of large gastrodermal vacuoles. HF larvae showed higher expression of fluorescent protein-like and biomineralization-associated genes, whereas NF larvae were associated with environmental sensing and cellular stress regulation. Across separate single-aquarium stresses of temperature, pH, and light, larval settlement did not differ consistently between phenotypes, and no within-aquarium comparisons were significant. Because each condition was housed in a single unreplicated aquarium and individual recruits were not tracked to their settlement chambers, post-settlement physiological analyses (Mediterranean natural seawater for temperature and light; artificial seawater for pH; all physiologically valid observations retained) represent exploratory, descriptive comparisons of within-tank variation rather than generalizable environmental treatment effects. No post-settlement phenotype × condition interaction remained significant after family-wise Holm correction or log-transformation. In exploratory within-tank comparisons with Benjamini–Hochberg-adjusted p values, HF-derived recruits had higher dark respiration in the Mediterranean ambient aquarium, whereas NF-derived recruits showed higher maximum chlorophyll fluorescence yield (Fm) in t",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "venue": "Biology",
+    "section": "Journal",
+    "doi": "https://doi.org/10.3390/biology15242354",
+    "intro_title": "Coral larvae show contrasting fluorescence phenotypes",
+    "teaser": "High-fluorescence and non-fluorescent planulae differ in size and development patterns.",
+    "gist": "Scientists compared high- and low-fluorescence Stylophora pistillata planulae and found differences in size, tissue organization, and gene expression despite similar symbiont loads. Phenotypic bet-hedging in coral larvae may enhance population resilience.",
+    "relevance": "0.68"
+   }
+  },
+  {
+   "source_id": "yt-reefdudes",
+   "source_name": "ReefDudes",
+   "title": "Why Every Reefer Needs a Microscope ft. Tidal Gardens",
+   "url": "https://www.youtube.com/watch?v=QNggO3E4XUw",
+   "published_at": "2026-12-17T13:34:36Z",
+   "author": "ReefDudes",
+   "raw_text": "Why should every reefer own a microscope? There's an entire hidden world living inside your reef tank that most of us never get to see! Join Than from Tidal Gardens and me as we dive into the fascinating world of reef tank microscopy. From identifying dinoflagellates, cyanobacteria and coral pests to discovering beneficial microorganisms and the incredible biodiversity living in our saltwater aquariums. We'll discuss: Why microscopes are such an underrated reefing tool Identifying dinos, algae and coral pests Choosing your first microscope for reefing What magnification do you actually need? Brightfield vs. darkfield microscopy Capturing incredible microscopic photos and videos Exploring the hidden life inside our reef tanks Whether you're troubleshooting a reef tank issue or simply curious about what's living in your aquarium, a microscope can completely change the way you look at your reef. Budget Microscope https://link.amazon/B0dMEBy8v Mid Tier Microscope https://link.amazon/B0bG77tOK Some links may be affiliate links, which help support ReefDudes at no additional cost to you. #ReefDudes #ReefTank #SaltwaterAquarium #Reefing #ChristmasGiftIdeas Join the Community https://www.facebook.com/groups/reefdudes Eyecandy https://www.instagram.com/reefdudes/ Ask a question http://reefdudes.com/ask Want to support the channel? Purchase your gear through my Amazon link TG-7 https://amzn.to/4dHqOyi BRS https://bulkreefsupply.sjv.io/avidaqua or become a Patreon https://www.patreon.com/reefdudes",
+   "category_hint": "Community",
+   "extra": {
+    "video_id": "QNggO3E4XUw",
+    "duration_s": "4848",
+    "intro_title": "Microscope guide for detecting reef tank organisms",
+    "teaser": "Learn why microscopy matters for identifying algae blooms, coral parasites, and hidden biodiversity in your aquarium.",
+    "gist": "A video with Tidal Gardens covers microscopy as a tool for identifying dinoflagellates, cyanobacteria, coral pests, and beneficial microorganisms in reef tanks. Microscopy technique is practical and husbandry-relevant, though the presentation is promotional.",
+    "relevance": "0.65"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Jurnal Teknologi Perikanan dan Kelautan",
+   "title": "MICROPLASTICS IN CORAL REEF ECOSYSTEM SEDIMENTS IN THE WEH ISLAND EAST COAST MARINE CONSERVATION AREA, SABANG",
+   "url": "https://doi.org/10.24319/jtpk.17.547-559",
+   "published_at": "2026-12-15T00:00:00Z",
+   "author": "Maria Ulfah et al.",
+   "raw_text": "Sampah plastik yang memasuki wilayah perairan cenderung mengalami akumulasi dan terfragmentasi menjadi partikel mikroplastik. Fenomena ini juga teridentifikasi di Pesisir Timur Pulau Weh Kawasan Konservasi Perairan (PTPW KKP), Sabang. Penelitian ini bertujuan untuk mengidentifikasi jenis dan kelimpahan mikroplastik dalam ekosistem terumbu karang, menilai kondisi terumbu karang, serta menganalisis keterkaitan antara kelimpahan mikroplastik dengan persentase tutupan karang hidup dan sejumlah parameter lingkungan di wilayah tersebut. Pengambilan data dilakukan pada periode Juli hingga September 2023, mencakup empat stasiun penelitian. Tiga stasiun di antaranya berada dalam kawasan konservasi, yaitu perairan Sumur Tiga, perairan Ujung Karang, dan perairan Anoe Itam, sementara satu stasiun kontrol berada di luar kawasan konservasi, yakni di perairan Pulau Klah. Identifikasi mikroplastik dilakukan menggunakan mikroskop binokular dengan metode pengamatan pola zigzag. Hasil analisis menunjukkan tiga jenis mikroplastik yang terdeteksi di kawasan konservasi, yaitu fiber, fragmen, dan film. Kelimpahan mikroplastik berkisar antara 34 hingga 134 partikel per kilogram, dengan konsentrasi tertinggi ditemukan di perairan Anoe Itam dan terendah di perairan Sumur Tiga dan Ujung Karang. Fiber merupakan jenis yang paling dominan, sedangkan film tercatat sebagai yang paling jarang ditemukan. Analisis komponen utama (PCA) eksploratif mengungkapkan variasi di antara stasiun pengambilan sampel dalam pola gabungan kelimpahan mikroplastik, tutupan karang hidup, dan karakteristik lingkungan.",
+   "category_hint": "Wild Reefs",
+   "extra": {
+    "venue": "Jurnal Teknologi Perikanan dan Kelautan",
+    "section": "Journal",
+    "doi": "https://doi.org/10.24319/jtpk.17.547-559",
+    "intro_title": "Microplastics found in reef sediments off Indonesian coast",
+    "teaser": "Plastic fragments are accumulating in coral ecosystem sediments and pose an emerging threat.",
+    "gist": "Researchers documented microplastic accumulation in coral reef sediments at an Indonesian marine conservation area. Microplastics degrade reef health and may enter the food chain in wild and captive systems alike.",
+    "relevance": "0.65"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Sustainable Microbiology",
+   "title": "In vitro Functional Screening of Urban Coral-Associated Bacteria Identifies Candidate Strains for Coral Probiotic Development",
+   "url": "https://doi.org/10.1093/sumbio/qvag063",
+   "published_at": "2026-12-16T00:00:00Z",
+   "author": "Diana Lorena Gutiérrez-Samacá et al.",
+   "raw_text": "Urban coral reefs persist under challenging environmental conditions supported by adaptive mechanisms, including beneficial microbial associations. However, the functional potential of their associated bacteria as sources of beneficial microorganisms remains poorly understood. We conducted an in vitro functional screening of bacteria associated with the coral Madracis auretenra from a highly impacted reef in the Colombian Caribbean. Twenty-two bacterial strains obtained from a previous study were selected for quantitative assessment of traits potentially relevant to coral health, including oxidative stress mitigation through enzymatic activity and pigment production, and host defense through biofilm reduction, and growth inhibition. All strains exhibited extracellular catalase activity, indicating potential hydrogen peroxide-degrading capacity, while several produced pigments with spectral characteristics suggestive of carotenoid-like compounds. Many strains reduced biofilm-associated biomass of target bacteria, whereas growth inhibition of the coral pathogen Vibrio coralliilyticus was limited. Growth kinetics also varied among a subset of functionally active strains. Multivariate analyses revealed distinct functional profiles, highlighting isolates with different combinations of in vitro activities. Promising candidates included members of Bacillus, Exiguobacterium, Fictibacillus, Priestia and Vibrio. These findings highlight urban reef microbiomes as potential reservoirs of bacteria with traits relevant to coral stress mitigation and provide a foundation for future coral probiotic development.",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "venue": "Sustainable Microbiology",
+    "section": "Journal",
+    "doi": "https://doi.org/10.1093/sumbio/qvag063",
+    "intro_title": "Urban coral bacteria show probiotic promise",
+    "teaser": "Screening of reef bacteria from challenged corals identifies strains with antioxidant and other health-supporting properties.",
+    "gist": "In vitro screening of bacteria from an urban Caribbean coral identified candidate strains with traits potentially beneficial to coral health. The work supports probiotic development for corals but requires validation in living systems.",
+    "relevance": "0.60"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Ocean & Coastal Management",
+   "title": "Diverse social and ecological factors explain differences in coral reef ecosystem service values across the world",
+   "url": "https://doi.org/10.1016/j.ocecoaman.2026.108476",
+   "published_at": "2026-12-13T00:00:00Z",
+   "author": "Namgay Pem Dorji et al.",
+   "raw_text": "Coral reefs provide ecosystem services (ES) that contribute to human wellbeing, but these services are at risk from widespread degradation. A substantive body of literature has identified regions where reef degradation is likely to be greatest, and recent research has sought to predict ecological impacts of restoration. However, we know comparatively little about how either degradation or restoration is likely to affect coral reef ES across different locations. There are numerous publicly available estimates of ES values at specific locations, and researchers have blended insights from these studies to identify correlates of difference. However, these analyses have been done using studies that have generated value estimates using different methodological approaches, so are not strictly comparable. We focus on 61 studies that have generated multiple empirical estimates of ES values using a single (and thus directly comparable) method across locations and/or at different times. We collate information about the direction, and statistical significance of 260 statistical tests of the relationship between ES values and their correlates, finding that both biophysical context (e.g., reef condition and water quality) and socioeconomic context (e.g., income, social attitudes and institutional arrangements) matter. This highlights the necessity of accounting for both ecological and socioeconomic contexts, which vary markedly across the globe, when seeking to predict the likely impact of either the degradation or restoration of coral reefs on ES and wellbeing.",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "venue": "Ocean & Coastal Management",
+    "section": "Journal",
+    "doi": "https://doi.org/10.1016/j.ocecoaman.2026.108476",
+    "intro_title": "Coral reef ecosystem values vary by region",
+    "teaser": "A global study shows how local ecology and human factors shape what reefs provide and what that provision is worth.",
+    "gist": "Research compares how coral reef ecosystem services and their values differ across locations worldwide. The findings inform restoration priorities where degradation is most damaging.",
+    "relevance": "0.60"
+   }
+  },
+  {
+   "source_id": "reefs",
+   "source_name": "Reefs.com",
+   "title": "What is a Collector Urchin? Meet the Reef’s Tiny Hat Enthusiast!",
+   "url": "https://reefs.com/what-is-a-collector-urchin-meet-the-reefs-tiny-hat-enthusiast/",
+   "published_at": "2026-12-14T20:00:39Z",
+   "author": "xeniaforever",
+   "raw_text": "Have you ever watched an urchin get dressed? Because that is genuinely a thing you can watch! Tripneustes gratilla – the Hairy Pincushion Urchin, Collector Urchin, Sea Egg, it answers to a lot of names – gathers up bits of shell, rubble, algae and seagrass with its tube feet and wears them over its body like the most gloriously over-the-top Victorian hat.&#8230; The post What is a Collector Urchin? Meet the Reef&#8217;s Tiny Hat Enthusiast! appeared first on Reefs.com .",
+   "category_hint": "Community",
+   "extra": {
+    "intro_title": "Collector urchins: reef's debris-wearing cleanup crew",
+    "teaser": "These urchins gather shell bits and algae to wear as protective covering.",
+    "gist": "Reefs.com profiles Tripneustes gratilla, the collector urchin, which covers itself with shells and debris using its tube feet. Collector urchins are commonly stocked in reef tanks; understanding their behavior enriches keeper knowledge.",
+    "relevance": "0.56"
+   }
+  },
+  {
+   "source_id": "yt-wwc",
+   "source_name": "World Wide Corals",
+   "title": "Two Young Brothers Built Mexico’s Best Acropora Reef! | 330-Gallon SPS Tour",
+   "url": "https://www.youtube.com/watch?v=CG8LxB_s1KQ",
+   "published_at": "2026-12-17T21:00:32Z",
+   "author": "World Wide Corals",
+   "raw_text": "Vic is still in Mexico City visiting Saúl and his brother at the coral Brotherss Reef Tank. What started seven years ago when two young brothers jumped straight into Acropora with zero prior coral experience has become one of the standout SPS-dominant systems in all of Mexico! Running up to 1,100 PAR under a custom-widened Radion and ATI T5 hybrid, elevated pH at 8.5, and hourly automated zooplankton dosing, these colonies went from frags to showpieces in just 10 months! (Turn on English captions or auto-translate in your YouTube settings.) In this video: • Inside the Brotherss Reef Tank 330-gallon custom SPS-dominant aquarium in Mexico City. • Pushing 950–1,100 PAR without bleaching: Pairing 6 EcoTech Radion XR-30s with 4 ATI T5 bulbs and heavy hourly plankton dosing. • Rapid coral growth secrets: Why maintaining an 8.5 pH with a calcium reactor and kalkwasser supercharges Acropora calcification. • Zero water changes & Triton Method discipline: Running daily amino acid dosing, regular ICP testing, and a dry-food/nori-only fish diet. • Custom metal fabrication & sump tour: Custom steel stand, widened hybrid light rack, Neptune Apex/ORP ozone control, and EcoTech Versa dosing. World Wide Corals: At World Wide Corals, seeing young, dedicated reefers master demanding Acropora systems through discipline, daily observation, and relentless research is what this hobby is all about. Whether it’s dialing in intense hybrid lighting or balancing heavy coral nutrition with ultra-low nutrient levels, sharing these real-world setups helps reef keepers everywhere push their systems to the next level. What impressed you most about the Brotherss Reef Tank - running 1,100 PAR with zero bleaching, growing colonies from frags in 10 months, or their no-water-change Triton routine? Let us know in the comments below! If you enjoyed the video, like, subscribe, and turn on notifications so you don't miss our next video from World Wide Corals. Thanks for watching, and we'll see you in the ne",
+   "category_hint": "Community",
+   "extra": {
+    "video_id": "CG8LxB_s1KQ",
+    "duration_s": "1335",
+    "intro_title": "Young reefers build standout Acropora system in Mexico",
+    "teaser": "A 330-gallon SPS-dominant tank achieves rapid coral growth through high light, pH management, and targeted feeding protocols.",
+    "gist": "A video documents two young hobbyists growing Acropora from frags to colonies in ten months using high PAR, elevated pH, and automated zooplankton dosing. Detailed reef-system builds show practical technique but are limited to one operator's specific approach.",
+    "relevance": "0.55"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Molecules",
+   "title": "Two New 1,10-Seco-Germacrane-Type Sesquiterpenes and One New α-Pyrone Derivative from the Beibu Gulf Coral-Associated Fungus Fusarium sp. GXIMD 02520",
+   "url": "https://doi.org/10.3390/molecules31244626",
+   "published_at": "2026-12-15T00:00:00Z",
+   "author": "Hui Shi et al.",
+   "raw_text": "Chemical investigation of the coral-associated fungus Fusarium sp. GXIMD 02520 led to the isolation of 15 compounds, including two new linear 1,10-seco-germacrane-type sesquiterpenes (1 and 2), one new α-pyrone derivative (3), and 12 known compounds (4–15). Their structures were elucidated by comprehensive spectroscopic analyses, including NMR and HR-ESIMS data. The absolute configurations (ACs) of C-7 and C-13 chiral centers in 1 and 2, along with the AC of 3, were preliminarily assigned by comparison of experimental and calculated electronic circular dichroism (ECD) spectra. All the isolated compounds were evaluated for their antibacterial, anti-inflammatory, antioxidant, and enzyme inhibitory activities. Among them, compound 13 exhibited antibacterial activity against Bacillus subtilis, with a minimum inhibitory concentration (MIC) value of 62.5 μg/mL. This study would enrich the chemical diversity of Fusarium sp.",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "venue": "Molecules",
+    "section": "Journal",
+    "doi": "https://doi.org/10.3390/molecules31244626",
+    "intro_title": "Coral-associated fungus yields new bioactive compounds",
+    "teaser": "New sesquiterpenes from a Fusarium species isolated from corals show promise.",
+    "gist": "Researchers isolated bioactive compounds from a coral-associated fungus collected from the Beibu Gulf. Coral holobiont chemistry may yield compounds with biological activity relevant to understanding symbiosis.",
+    "relevance": "0.52"
+   }
+  },
+  {
+   "source_id": "frontiers-marine",
+   "source_name": "Frontiers in Marine Science — Journal",
+   "title": "Seasonal and spatial variation of fish community composition in a tropical mangrove ecosystem revealed by environmental DNA metabarcoding",
+   "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.1968611",
+   "published_at": "2026-12-16T00:00:00Z",
+   "author": "Xiaoping Diao",
+   "raw_text": "IntroductionMangrove ecosystems provide essential nursery habitats for coastal fishes, yet how fish biodiversity varies across management zones and seasons remains poorly understood.MethodsUsing environmental DNA (eDNA) metabarcoding, we investigated fish communities across three mangrove management zones in the Dongzhai Harbor, China.ResultsA total of 146 fish species belonging to 15 orders, 49 families, and 104 genera were detected. Fish diversity was significantly higher during the rainy season than during the dry season, while spatial patterns of fish community composition varied among management zones and between seasons. Mugilidae was among the most abundant families across zones, although the relative contributions of other families differed across zones and seasons. Ecological functional characteristics also exhibited distinct spatial and seasonal patterns, particularly in trophic composition, vertical distribution, and spawning strategies. Four alien fish species and three conservation-important species were detected across different management zones, highlighting the importance of coordinated conservation and monitoring. Water temperature (T), dissolved oxygen (DO), electrical conductivity (EC), and total phosphorus (TP) were identified as the major environmental factors associated with fish community variation.DiscussionOverall, our results characterize the spatial and seasonal variation in fish biodiversity and community composition across management zones in a tropical mangrove ecosystem.",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "section": "Journal",
+    "intro_title": "eDNA reveals mangrove fish diversity patterns",
+    "teaser": "Seasonal and spatial analysis found 146 fish species using mangroves, with diversity highest in the rainy season.",
+    "gist": "Environmental DNA metabarcoding of a tropical mangrove ecosystem detected 146 fish species across three management zones and two seasons. Fish diversity peaked during rainy season, revealing how environmental drivers and management shape nursery habitat productivity.",
+    "relevance": "0.50"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Marine Ecology Progress Series",
+   "title": "Area-based estimates reveal distinct habitat associations across life-stages in three coral reef damselfish",
+   "url": "https://doi.org/10.64898/2026.03.26.714170",
+   "published_at": "2026-12-16T00:00:00Z",
+   "author": "Gabriele Sciamma et al.",
+   "raw_text": "Habitat associations arise from the interplay of different ecological needs (i.e. growth, survival, reproduction). As the relative importance of these needs vary with body size, habitat associations may change with life-stage. The habitat associations of damselfishes are generally classified into broad categories based on habitat use of individuals. However, it is unclear if this classification adequately reflects habitat associations across different life-stages. We quantified fine-scale habitat associations through ontogeny of 3 common coral reef damselfish species with different adult habitat associations on 2 reefs surrounding Lizard Island, Great Barrier Reef. We additionally compared 2 different approaches to estimate habitat selection; one that quantified the benthic composition versus a more widely used approach of recording a single point underneath the focal individual. All 3 species showed distinct habitat selection at settlement; however, subsequent ontogenetic patterns were species-specific. The ‘facultative coral-dweller’ Pomacentrus amboinensis associated with areas with high sand cover throughout all life-stages. The ‘rubble-dweller’ P. chrysurus selected sand and rubble at settlement, yet displayed no clear habitat preferences as juveniles or adults. P. moluccensis , an ‘obligate coral-dweller’, selected fine branching corals at settlement, but not as adults. The area-based method provided greater insights into the broader habitat composition used than the single-point method. The results of this study highlight that the broad habitat associations often applied to coral reef damselfish overlook critical habitat associations of early life-stages. Applying a combination of the 2 methods may reveal greater resolution of benthic habitat preferences at settlement.",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "venue": "Marine Ecology Progress Series",
+    "section": "Journal",
+    "doi": "https://doi.org/10.3354/meps15403",
+    "intro_title": "Damselfish habitat preferences shift with life stage",
+    "teaser": "Fine-scale analysis reveals that reef damselfish occupy different microhabitats as they grow, suggesting dynamic ecological needs.",
+    "gist": "Damselfish habitat associations change across life-stages, challenging broad habitat classifications. This refines understanding of reef-fish ecology but offers limited direct application to aquarium husbandry.",
+    "relevance": "0.50"
+   }
+  },
+  {
+   "source_id": "reefs",
+   "source_name": "Reefs.com",
+   "title": "Inside CIPS 2026: New Reef Tech, Record Fish Contests and Live Aquascaping (Video)",
+   "url": "https://reefs.com/inside-cips-2026-new-reef-tech-fish-contests-live-aquascaping/",
+   "published_at": "2026-12-15T20:00:52Z",
+   "author": "danireef",
+   "raw_text": "The future of fishkeeping doesn’t wait for you: you have to go out and find it. For the second year in a row we flew to Guangzhou, China, for CIPS 2026 (China International Pet Show), which celebrated its 30th edition this year.&#8230; The post Inside CIPS 2026: New Reef Tech, Record Fish Contests and Live Aquascaping (Video) appeared first on Reefs.com .",
+   "category_hint": "Community",
+   "extra": {
+    "intro_title": "CIPS 2026 showcases new reef technology and aquascaping",
+    "teaser": "China's annual pet show featured new aquarium tech, fish competitions, and live tank builds worth watching for emerging hobby trends.",
+    "gist": "Reefs.com attended CIPS 2026 in Guangzhou and covered new aquarium technology, fish contests, and live aquascaping demonstrations. The show featured product launches and hobby trends relevant to serious keepers.",
+    "relevance": "0.50",
+    "beat": "Product"
+   }
+  },
+  {
+   "source_id": "oarc-bsky",
+   "source_name": "Ocean Acidification Research Center — Bluesky",
+   "title": "“A concern is increasing acidity in the Bering Sea, notably Norton Sound and the Yukon River area… low pH…",
+   "url": "https://bsky.app/profile/uaf-oarc-alaska.bsky.social/post/3n4gmkhfnik2j",
+   "published_at": "2026-12-12T00:09:00Z",
+   "author": null,
+   "raw_text": "“A concern is increasing acidity in the Bering Sea, notably Norton Sound and the Yukon River area… low pH could spell trouble for crab populations… levels are starting to reach those sort of critical thresholds for shell forming and survival” #BeringSea Ecosystem Status Report 🧪🌊🦑🦀 #AlaskaSky [contains quote post or other embedded content]",
+   "category_hint": "Wild Reefs",
+   "extra": {
+    "section": "Bluesky",
+    "intro_title": "Bering Sea acidification threatens crustacean survival",
+    "teaser": "Rising acidity in Alaska waters is pushing pH toward levels where crabs and other shell-formers struggle to survive.",
+    "gist": "Ocean acidification in the Bering Sea, particularly Norton Sound and the Yukon River area, has reached critical thresholds threatening shell-forming calcification in crab populations. Acidification research informs broader reef conservation and marine biology.",
+    "relevance": "0.50"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "International Journal of Molecular Sciences",
+   "title": "Soft Coral-Associated Trichoderma harzianum AUMC 15476 as a Source of Bioactive Metabolites: Antioxidant, Anti-Inflammatory, and Wound-Healing Evaluation",
+   "url": "https://doi.org/10.3390/ijms272411394",
+   "published_at": "2026-12-15T00:00:00Z",
+   "author": "Mohammed Alaidarous et al.",
+   "raw_text": "Soft coral-associated fungi, particularly Trichoderma species, represent promising sources of bioactive metabolites, although their anticancer and wound-healing potential remains insufficiently explored. The study aimed to characterize Trichoderma harzianum AUMC 15476 isolated from Sinularia polydactyla and evaluate its metabolite profile and biological activities. Fungal identification employed morphological and molecular techniques. The ethyl acetate (EtOAc) extract was chemically profiled using gas chromatography–mass spectrometry (GC–MS) and liquid chromatography–tandem mass spectrometry (LC–MS/MS) and evaluated for antioxidant, cytotoxic, anti-inflammatory, and wound-healing activities. GC–MS tentatively identified seven fatty acid methyl esters, while LC–MS/MS detected six phenolic compounds, including gallic, homogentisic, gentisic, iso-vanillic, and sinapic acids, alongside pyrocatechol. The EtOAc extract exhibited assay-dependent antioxidant properties (ABTS IC50 = 105.00 ± 1.06 µg/mL; FRAP = 356.15 ± 33.52 µmol TE/g dry extract; ORAC = 10,810.26 ± 863.92 µmol TE/g dry extract) and selective cytotoxicity against T-24 bladder cancer cells (IC50 = 27.52 µg/mL), with a selectivity index of 3.63 relative to Vero cells and 1.88 relative to RAW264.7 cells. Nitric oxide inhibition was limited (16%) at 10 µg/mL. Conversely, non-cytotoxic concentrations significantly enhanced cell migration and achieved complete wound closure during the observation period. Coral-associated T. harzianum AUMC 15476 demonstrated concentration-dependent cytotoxic and wound-closure activities, highlighting its potential as a source of bioactive metabolites warranting further mechanistic investigation.",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "venue": "International Journal of Molecular Sciences",
+    "section": "Journal",
+    "doi": "https://doi.org/10.3390/ijms272411394",
+    "intro_title": "Soft coral fungus shows bioactive potential",
+    "teaser": "A Trichoderma species from soft corals produced compounds with antioxidant activity.",
+    "gist": "Scientists isolated bioactive compounds from a soft coral-associated fungus and tested them for antioxidant and wound-healing properties. Coral-associated microbes may produce compounds useful in understanding coral biology.",
+    "relevance": "0.48"
+   }
+  }
+ ]
+}

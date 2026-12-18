@@ -1,0 +1,646 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weekly Dive — December 18, 2026 · The Lone Aquarist</title>
+<meta name="description" content="A weekly digest of saltwater and reef aquarium news. Every item links to its source."><link rel="canonical" href="https://www.theloneaquarist.com/issues/2026-12-18.html">
+<link rel="alternate" type="application/rss+xml" title="Weekly Dive · The Lone Aquarist" href="https://www.theloneaquarist.com/feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Lone Aquarist">
+<meta property="og:title" content="Weekly Dive — December 18, 2026">
+<meta property="og:description" content="31 items from 26 outlets, led by “Repeated marine heatwaves reorganize coral reefs for thermal resilience at the cost of di…”">
+<meta property="og:url" content="https://www.theloneaquarist.com/issues/2026-12-18.html"><meta property="og:image" content="https://www.theloneaquarist.com/assets/masthead.png"><meta property="og:image:width" content="1908"><meta property="og:image:height" content="404"><meta name="twitter:card" content="summary_large_image"><style>
+  /* Single-theme by choice: white ground, the conventional register for a news
+     aggregator. There is deliberately no dark variant — a digest read at 6am on
+     a phone should look the same as one read at noon on a desktop. Every colour
+     is stated explicitly so the page holds its look on any host background. */
+  :root {
+    --page:      #ffffff;
+    --ground:    #f6f7f8;
+    --ink:       #16191d;
+    --ink-soft:  #545e69;
+    --ink-faint: #8b959f;
+    --rule:      #e4e8eb;
+    --link:      #0b5fbe;
+    --flare:     #b8501f;   /* beat tags only — the one warm note on the page */
+
+    /* One hue per category, matched in weight so the set reads as a system
+       rather than a rainbow. Each clears 4.5:1 on white. */
+    --c-industry:       #0a6360;  --c-industry-tint:   #ecf4f3;
+    --c-husbandry:      #2a6234;  --c-husbandry-tint:  #edf3ee;
+    --c-community:      #364a8f;  --c-community-tint:  #ecEEF7;
+    --c-livestock:      #8a5512;  --c-livestock-tint:  #f6f1e8;
+    --c-wild-reefs:     #1a5182;  --c-wild-reefs-tint: #eaeff5;
+    --c-events:         #4b4a6e;  --c-events-tint:     #eeedf4;
+    --c-elsewhere:      #545e69;  --c-elsewhere-tint:  #f2f3f5;
+    /* Resource is a placement, not a category — but it is a section on the
+       page, so it needs a hue to belong to the set. */
+    --c-resource:       #1f5f6d;  --c-resource-tint:   #eaf2f4;
+  }
+
+  /* Each section sets --hue and --tint once; everything inside reads from them. */
+  .sec-industry   { --hue: var(--c-industry);   --tint: var(--c-industry-tint); }
+  .sec-husbandry  { --hue: var(--c-husbandry);  --tint: var(--c-husbandry-tint); }
+  .sec-community  { --hue: var(--c-community);  --tint: var(--c-community-tint); }
+  .sec-livestock  { --hue: var(--c-livestock);  --tint: var(--c-livestock-tint); }
+  .sec-wild-reefs { --hue: var(--c-wild-reefs); --tint: var(--c-wild-reefs-tint); }
+  .sec-events     { --hue: var(--c-events);     --tint: var(--c-events-tint); }
+  .sec-elsewhere  { --hue: var(--c-elsewhere);  --tint: var(--c-elsewhere-tint); }
+  .sec-resource   { --hue: var(--c-resource);   --tint: var(--c-resource-tint); }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--page); color: var(--ink);
+    font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 42rem; margin: 0 auto; padding: 2.25rem 1.15rem 4rem; }
+
+  /* -------------------------------- masthead -------------------------------
+     The banner carries the wordmark and tagline, so the h1 wraps the image and
+     the alt text is the heading — no duplicated text on the page, and screen
+     readers still get a real <h1>. */
+  header.masthead { margin: 0 0 1.1rem; }
+  h1.wordmark { margin: 0; font-size: 0; line-height: 0; }
+  h1.wordmark img { display: block; width: 100%; height: auto; border-radius: 8px; }
+
+  /* Drawn stand-in, used only when no banner file is present. Same palette, so
+     a missing asset degrades rather than breaks. */
+  .banner-fallback {
+    border-radius: 8px; padding: 1.5rem 1.4rem 1.6rem;
+    background: linear-gradient(155deg, #3585b8 0%, #1d5f92 45%, #102a3f 100%);
+    color: #fff;
+  }
+  .banner-fallback .kicker {
+    margin: 0 0 .15rem; font-size: .84rem; font-weight: 700; letter-spacing: -.005em;
+  }
+  .banner-fallback .name {
+    margin: 0; font-size: clamp(2rem, 7vw, 3rem); font-weight: 700;
+    letter-spacing: -.035em; line-height: 1;
+  }
+  .banner-fallback .tagline {
+    margin: .5rem 0 0; font-size: .85rem; font-weight: 700; color: rgba(255,255,255,.9);
+  }
+
+  .dateline {
+    margin: .6rem 0 0; font-size: .79rem; color: #657580;
+    font-variant-numeric: tabular-nums; padding-bottom: .7rem;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  /* ---------------------------------- intro --------------------------------
+     The one place on the page written to a person rather than assembled from
+     a feed. Slightly larger than the story text, so the voice lands before
+     the density starts. */
+  .intro { margin: 1.3rem 0 1.5rem; font-size: .97rem; line-height: 1.6; }
+  .intro p { margin: 0 0 .85rem; }
+  .intro p:last-child { margin-bottom: 0; }
+  .intro > p:first-child { margin-bottom: 4px; }
+  .intro .tempo { font-style: italic; color: var(--ink-soft); }
+  .opening { margin: 18px 0; line-height: 1.3; }
+  .opening a:hover { color: #0a3549 !important; text-decoration-color: currentColor !important; }
+  @media (max-width: 400px) { .wrap { padding-top: 16px; } }
+
+  /* -------------------------------- sections ------------------------------- */
+  /* Scannability. The old heading was 11px tracked-out monospace in the
+     category hue — a caption, competing with 15px bold headlines directly
+     beneath it. Thumbing the page, you read headlines and never saw the
+     sections at all.
+     
+     Three changes, in order of how much each does. The header is now a solid
+     bar in the category colour, so a section boundary is a block of colour
+     rather than a line of small text — that is what the eye catches while
+     scrolling. It is set in the body face at readable size instead of tracked
+     monospace. And the gap between cards is wider than the gap inside one, so
+     the grouping is legible before any text is read at all. */
+  .sections { display: grid; gap: 1.6rem; margin-top: 1.6rem; }
+  /* No overflow:hidden here, however tempting for clipping the header bar to
+     the rounded corners. It makes this card the sticky header's scroll
+     container, and a sticky element can only stick inside its container — so
+     the header would sit still in a box it already fills, and the effect dies
+     silently. The h2 rounds its own top corners instead. */
+  section.card { background: var(--tint); border-radius: 10px; }
+  section.card > h2 {
+    display: flex; align-items: baseline; justify-content: space-between; gap: .6rem;
+    margin: 0; padding: .6rem .95rem .62rem;
+    background: var(--hue); color: #fff; border-radius: 10px 10px 0 0;
+    font-size: .95rem; font-weight: 800; letter-spacing: -.008em; line-height: 1.2;
+  }
+  section.card > h2 .count {
+    font-size: .78rem; font-weight: 700; letter-spacing: 0;
+    color: #fff; opacity: .72; font-variant-numeric: tabular-nums;
+  }
+  /* The item list keeps the old inset; only the header runs full width. */
+  section.card > ul.items { padding: .1rem .95rem .95rem; }
+
+  /* The header sticks while its own section scrolls past, so the answer to
+     "what am I looking at" is always on screen. Ends at the card boundary.
+     
+     Deliberately NOT behind prefers-reduced-motion. Sticky positioning is not
+     animation — nothing accelerates or parallaxes, the header simply stays put
+     — and gating it there quietly switched the feature off for everyone with
+     Reduce Motion enabled, which on iOS is a great many people. */
+  section.card > h2 { position: sticky; top: 0; z-index: 1; }
+
+  ul.items { list-style: none; margin: 0; padding: 0; }
+  li.item { padding: .62rem 0; border-bottom: 1px solid color-mix(in srgb, var(--hue) 13%, transparent); }
+  li.item:last-child { border-bottom: none; padding-bottom: 0; }
+
+  a.headline {
+    display: block; font-size: .96rem; font-weight: 700; letter-spacing: -.011em;
+    line-height: 1.32; color: var(--ink); text-decoration: none; text-wrap: balance;
+  }
+  a.headline:hover { color: var(--hue); text-decoration: underline; }
+  .gist { margin: .26rem 0 0; font-size: .89rem; line-height: 1.48; color: var(--ink-soft); }
+  .credit {
+    margin: .3rem 0 0; font-size: .755rem; color: var(--ink-faint);
+    display: flex; flex-wrap: wrap; gap: .3rem; align-items: center;
+  }
+  .credit .format {
+    display: inline-flex; align-items: center; gap: .25rem;
+    color: #245365; font-weight: 700; padding-right: .45rem;
+    border-right: 1px solid #24536545; margin-right: .12rem; line-height: 1.2;
+  }
+  .credit .source { color: var(--hue); font-weight: 700; }
+  /* Medium, not section: a duration says "this is a video, and how long" in
+     the one place a reader is deciding whether to click. */
+  .runtime {
+    border: 1px solid color-mix(in srgb, var(--hue) 35%, transparent);
+    color: var(--hue); font-size: .6rem; font-weight: 700;
+    letter-spacing: .06em; text-transform: uppercase;
+    padding: .1rem .32rem; border-radius: 2px;
+  }
+  /* How many other posts said the same thing. A crude stand-in for the
+     clustered "More:" line, and a signal that a story is being widely
+     covered rather than mentioned once. */
+  .alsoran { color: var(--ink-faint); font-size: .72rem; }
+  .beat {
+    background: var(--flare); color: #fff; font-size: .6rem; font-weight: 700;
+    letter-spacing: .07em; text-transform: uppercase; padding: .1rem .32rem; border-radius: 2px;
+  }
+
+  /* -------------------------------- resource -------------------------------
+     One video, pulled out of its category and given the foot of the page. The
+     only picture on the page besides the masthead, so it carries the section
+     on its own — no list, no count. */
+  section.resource { margin-top: .85rem; }
+  section.resource > div.body { padding: .8rem .95rem .95rem; }
+  a.thumb { display: block; }
+  a.thumb img {
+    display: block; width: 100%; height: auto;
+    /* The box is reserved by the width/height attributes, but hqdefault is 4:3
+       with letterbox bars baked in and maxresdefault is 16:9. Cropping to 16:9
+       makes both render the same shape — and on the 4:3 fallback the part it
+       trims is the black bar. */
+    aspect-ratio: 16 / 9; object-fit: cover;
+    background: color-mix(in srgb, var(--hue) 12%, #fff);
+  }
+  section.resource a.headline { margin-top: .6rem; font-size: 1.02rem; }
+
+  /* -------------------------------- subscribe ------------------------------
+     Placed after the last section rather than above the items: someone who
+     read to the bottom has just demonstrated they want this, and the page is
+     built to be read in two minutes without an ask in the middle of it. */
+  .subscribe {
+    margin-top: 1.8rem; padding: 1.15rem 1.15rem 1.2rem;
+    background: var(--ground); border: 1px solid var(--rule); border-radius: 10px;
+  }
+  .subscribe h2 {
+    margin: 0; font-size: 1rem; font-weight: 800; letter-spacing: -.015em; color: var(--ink);
+  }
+  .subscribe .pitch { margin: .3rem 0 .8rem; font-size: .88rem; color: var(--ink-soft); }
+  .subscribe .row { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .subscribe input[type="email"] {
+    flex: 1 1 14rem; min-width: 0; font: inherit; font-size: .95rem;
+    padding: .6rem .7rem; color: var(--ink); background: var(--page);
+    border: 1px solid var(--rule); border-radius: 8px;
+    /* 16px on iOS or Safari zooms the page on focus. .95rem of 15px is 14.25,
+       so the min-height carries the tap target instead of the font size. */
+    min-height: 44px;
+  }
+  .subscribe input[type="email"]:focus-visible {
+    outline: 2px solid var(--link); outline-offset: 1px; border-color: var(--link);
+  }
+  .subscribe button {
+    font: inherit; font-size: .95rem; font-weight: 700; min-height: 44px;
+    padding: .6rem 1.1rem; color: #fff; background: var(--link);
+    border: 0; border-radius: 8px; cursor: pointer;
+  }
+  .subscribe button:hover { background: #094a95; }
+  .subscribe .note { margin: .6rem 0 0; font-size: .75rem; color: var(--ink-faint); }
+  .subscribe .note a { color: var(--ink-faint); }
+  .subscribe .rss { margin: 1rem 0 0; font-size: .9rem; color: var(--ink-faint); }
+  .subscribe .rss a { color: var(--link); }
+
+  /* Present for screen readers and keyboard users, absent visually — the
+     heading above already carries the same words. */
+  .visually-hidden {
+    position: absolute; width: 1px; height: 1px; margin: -1px;
+    padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+  }
+
+  /* --------------------------------- footer -------------------------------- */
+  .empty { color: var(--ink-soft); font-style: italic; padding: 2rem 0; }
+  footer {
+    margin-top: 2.25rem; padding-top: 1rem; border-top: 1px solid var(--rule);
+    font-size: .78rem; color: var(--ink-faint); line-height: 1.6;
+  }
+  footer p { margin: 0 0 .6rem; }
+  footer p:last-child { margin-bottom: 0; }
+  footer a { color: var(--link); }
+
+  a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="masthead">
+    <h1 class="wordmark">
+      <img src="../assets/masthead.png" width="1908" height="404"           alt="Weekly Dive — The Lone Aquarist. Saltwater and reef news for the marine aquarist.">
+    </h1>
+    <p class="dateline">Friday, December 18, 2026 · 31 items · <a href="../archive.html">back issues</a></p>
+  </header>
+
+  <section class="intro">
+    <p>Howdy, it’s Isaac again.</p>
+    <p>Happy Friday, reefing family, and welcome back to my Weekly Dive!</p><p class="tempo">Busy week — plenty to get through.</p><div class="opening" style="border-radius:10px;background:#eaf6f8;padding:17px 18px 14px;font-family:'Segoe UI',Helvetica,Arial,sans-serif;word-break:break-word;">
+  <h2 style="color:#103c51;font-size:22px;letter-spacing:-.55px;line-height:1.2;margin:0 0 3px;">Before We Dive In</h2>
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;text-align:left;">
+    <tr>
+      <td width="32" valign="top" style="padding:15px 0 12px;color:#245365;">
+        <span role="img" aria-label="Research"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3.8 18.3Q2.3 21 5.5 21h13q3.2 0 1.7-2.7L14 9V3M7 14q2-1 5 0t5 0M10 17.5h.1"/></svg></span>
+      </td>
+      <td valign="top" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;padding:13px 0 14px;">
+        <a href="https://doi.org/10.1038/s41467-026-81180-6" rel="noopener nofollow external" style="font-size:16px;line-height:1.32;font-weight:700;color:#10577c;text-decoration:underline;text-decoration-color:#8abac8;text-underline-offset:3px;">Heatwaves reshape reefs toward resilience</a>
+        <div style="margin-top:5px;line-height:1.45;font-size:14px;color:#334f5c;">New research finds thermal stress culls less-tolerant species, leaving reefs less diverse and more uniform.</div>
+      </td>
+    </tr>
+    <tr>
+      <td width="32" valign="top" style="border-top:1px solid #c7e1e6;padding:15px 0 12px;color:#245365;">
+        <span role="img" aria-label="Article"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14v16a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8h2m0-5v15M9 7h6M9 11h6M9 15h4"/></svg></span>
+      </td>
+      <td valign="top" style="border-top:1px solid #c7e1e6;font-family:'Segoe UI',Helvetica,Arial,sans-serif;padding:13px 0 14px;">
+        <a href="https://reefs.com/top-10-2026-captive-bred-gem-tang/" rel="noopener nofollow external" style="font-size:16px;line-height:1.32;font-weight:700;color:#10577c;text-decoration:underline;text-decoration-color:#8abac8;text-underline-offset:3px;">First captive-bred Gem Tang reaches market</a>
+        <div style="margin-top:5px;line-height:1.45;font-size:14px;color:#334f5c;">Quality Marine Labs achieved aquaculture breakthrough with the first captive-bred Zebrasoma gemmatum, reducing wild collection.</div>
+      </td>
+    </tr>
+    <tr>
+      <td width="32" valign="top" style="border-top:1px solid #c7e1e6;padding:15px 0 12px;color:#245365;">
+        <span role="img" aria-label="Research"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3.8 18.3Q2.3 21 5.5 21h13q3.2 0 1.7-2.7L14 9V3M7 14q2-1 5 0t5 0M10 17.5h.1"/></svg></span>
+      </td>
+      <td valign="top" style="border-top:1px solid #c7e1e6;font-family:'Segoe UI',Helvetica,Arial,sans-serif;padding:13px 0 14px;">
+        <a href="https://doi.org/10.1038/s42003-026-11637-3" rel="noopener nofollow external" style="font-size:16px;line-height:1.32;font-weight:700;color:#10577c;text-decoration:underline;text-decoration-color:#8abac8;text-underline-offset:3px;">Nutrient shifts reshape coral-algae partnership</a>
+        <div style="margin-top:5px;line-height:1.45;font-size:14px;color:#334f5c;">Coral symbiosis adjusts nutrient allocation in response to seawater chemistry, suggesting plasticity in productivity.</div>
+      </td>
+    </tr>
+  </table>
+  <div style="border-top:1px solid #c7e1e6;padding-top:11px;font-size:13px;line-height:1.45;color:#385866;"><strong style="color:#10475d;">Plus 28 more stories</strong> on reefkeeping, science and wild reefs.</div>
+</div>    <p>Let’s dive into the rest of this week’s news.</p>
+  </section>
+
+  <div class="sections">
+    <section class="card sec-community">
+      <h2><span>Community</span><span class="count">6</span></h2>
+      <ul class="items">
+        <li class="item">
+          <a class="headline" href="https://reefs.com/top-10-2026-captive-bred-gem-tang/" rel="noopener nofollow external">Top 10 of 2026 #10: Quality Marine Labs Captive-Bred Gem Tang</a>
+          <p class="gist">Quality Marine Labs announced the world&#39;s first aquacultured Gem Tang in February 2026. Captive-bred availability of this previously wild-only species addresses collection pressure and may reshape long-term trade sustainability.</p>
+          <p class="credit">
+            <span class="format"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14v16a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8h2m0-5v15M9 7h6M9 11h6M9 15h4"/></svg>Article</span> <span class="alsoran">+3 similar</span>            <span class="source">Reefs.com</span>
+<span>· Josh Saul</span>            <span>· Dec 16</span>
+            <span>· reefs.com</span>
+          </p>
+        </li>
+        <li class="item">
+          <a class="headline" href="https://reefs.com/top-10-2026-jbj-nano-arctica-e-chiller/" rel="noopener nofollow external">Top 10 of 2026 #9: JBJ Nano Arctica E-Chiller</a>
+          <p class="gist">JBJ released a compact chiller designed for small reef tanks where traditional units are impractical. Nano tanks experience rapid temperature swings; a small-footprint solution addresses a real keeper pain point.</p>
+          <p class="credit">
+            <span class="format"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14v16a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8h2m0-5v15M9 7h6M9 11h6M9 15h4"/></svg>Article</span> <span class="beat">Product</span>            <span class="source">Reefs.com</span>
+<span>· Josh Saul</span>            <span>· Dec 15</span>
+            <span>· reefs.com</span>
+          </p>
+        </li>
+        <li class="item">
+          <a class="headline" href="https://www.youtube.com/watch?v=QNggO3E4XUw" rel="noopener nofollow external">Why Every Reefer Needs a Microscope ft. Tidal Gardens</a>
+          <p class="gist">A video with Tidal Gardens covers microscopy as a tool for identifying dinoflagellates, cyanobacteria, coral pests, and beneficial microorganisms in reef tanks. Microscopy technique is practical and husbandry-relevant, though the presentation is promotional.</p>
+          <p class="credit">
+            <span class="format"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0ZM10 8l6 4-6 4Z"/></svg>Video</span> <span class="runtime">1h 21m</span>            <span class="source">ReefDudes</span>
+            <span>· Dec 17</span>
+            <span>· youtube.com</span>
+          </p>
+        </li>
+        <li class="item">
+          <a class="headline" href="https://reefs.com/what-is-a-collector-urchin-meet-the-reefs-tiny-hat-enthusiast/" rel="noopener nofollow external">What is a Collector Urchin? Meet the Reef’s Tiny Hat Enthusiast!</a>
+          <p class="gist">Reefs.com profiles Tripneustes gratilla, the collector urchin, which covers itself with shells and debris using its tube feet. Collector urchins are commonly stocked in reef tanks; understanding their behavior enriches keeper knowledge.</p>
+          <p class="credit">
+            <span class="format"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14v16a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8h2m0-5v15M9 7h6M9 11h6M9 15h4"/></svg>Article</span>             <span class="source">Reefs.com</span>
+<span>· xeniaforever</span>            <span>· Dec 14</span>
+            <span>· reefs.com</span>
+          </p>
+        </li>
+        <li class="item">
+          <a class="headline" href="https://www.youtube.com/watch?v=CG8LxB_s1KQ" rel="noopener nofollow external">Two Young Brothers Built Mexico’s Best Acropora Reef! | 330-Gallon SPS Tour</a>
+          <p class="gist">A video documents two young hobbyists growing Acropora from frags to colonies in ten months using high PAR, elevated pH, and automated zooplankton dosing. Detailed reef-system builds show practical technique but are limited to one operator&#39;s specific approach.</p>
+          <p class="credit">
+            <span class="format"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0ZM10 8l6 4-6 4Z"/></svg>Video</span> <span class="runtime">22 min</span>            <span class="source">World Wide Corals</span>
+            <span>· Dec 17</span>
+            <span>· youtube.com</span>
+          </p>
+        </li>
+        <li class="item">
+          <a class="headline" href="https://reefs.com/inside-cips-2026-new-reef-tech-fish-contests-live-aquascaping/" rel="noopener nofollow external">Inside CIPS 2026: New Reef Tech, Record Fish Contests and Live Aquascaping (Video)</a>
+          <p class="gist">Reefs.com attended CIPS 2026 in Guangzhou and covered new aquarium technology, fish contests, and live aquascaping demonstrations. The show featured product launches and hobby trends relevant to serious keepers.</p>
+          <p class="credit">
+            <span class="format"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14v16a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8h2m0-5v15M9 7h6M9 11h6M9 15h4"/></svg>Article</span> <span class="beat">Product</span>            <span class="source">Reefs.com</span>
+<span>· danireef</span>            <span>· Dec 15</span>
+            <span>· reefs.com</span>
+          </p>
+        </li>
+      </ul>
+    </section>
+    <section class="card sec-husbandry">
+      <h2><span>Husbandry &amp; Science</span><span class="count">18</span></h2>
+      <ul class="items">
+        <li class="item">
+          <a class="headline" href="https://doi.org/10.1038/s42003-026-11637-3" rel="noopener nofollow external">Environmental variability drives carbon and nitrogen allocation in a coral–algal symbiosis</a>
+          <p class="gist">Year-long study of Pocillopora verrucosa shows nutrient availability drives how corals and zooxanthellae allocate carbon and nitrogen between partners. This reveals the physiological flexibility underlying coral performance across environmental gradients.</p>
+          <p class="credit">
+            <span class="format"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3.8 18.3Q2.3 21 5.5 21h13q3.2 0 1.7-2.7L14 9V3M7 14q2-1 5 0t5 0M10 17.5h.1"/></svg>Research</span>             <span class="source">Communications Biology</span>
+<span>· Arjen Tilstra et al.</span>            <span>· Dec 17</span>
+            <span>· doi.org</span>
+          </p>
+        </li>
+        <li class="item">
+          <a class="headline" href="https://doi.org/10.1038/s41467-026-80515-7" rel="noopener nofollow external">Alternative splicing in a coral during heat stress acclimation and recovery</a>
+          <p class="gist">Alternative splicing in Acropora cervicornis responds to acute heat stress across multiple temperature thresholds. This reveals a previously under-explored stress-response mechanism that may explain how corals acclimate to warming.</p>
+          <p class="credit">
+            <span class="format"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3.8 18.3Q2.3 21 5.5 21h13q3.2 0 1.7-2.7L14 9V3M7 14q2-1 5 0t5 0M10 17.5h.1"/></svg>Research</span>             <span class="source">Nature Communications</span>
+<span>· Kathryn H. Stankiewicz et al.</span>            <span>· Dec 16</span>
+            <span>· doi.org</span>
+          </p>
+        </li>
+        <li class="item">
+          <a class="headline" href="https://doi.org/10.1007/s00227-026-05006-1" rel="noopener nofollow external">Climate-proofing reef restoration: Is coral thermal tolerance preserved across common reef restoration stages?</a>
+          <p class="gist">Coral thermotolerance persists through nursery propagation and outplanting in Acropora and Pocillopora species. This validates using donor-screening to source heat-tolerant colonies for restoration and suggests implications for home aquarium selection.</p>
+          <p class="credit">
+            <span class="format"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3.8 18.3Q2.3 21 5.5 21h13q3.2 0 1.7-2.7L14 9V3M7 14q2-1 5 0t5 0M10 17.5h.1"/></svg>Research</span>             <span class="source">Marine Biology</span>
+<span>· Viktoria Sturm et al.</span>            <span>· Dec 16</span>
+            <span>· doi.org</span>
+          </p>
+        </li>
+        <li class="item">
+          <a class="headline" href="https://doi.org/10.1002/imo2.70165" rel="noopener nofollow external">Vibrio quorum sensing signals induce coral microbiome dysbiosis and disease</a>
+          <p class="gist">Researchers identified how Vibrio quorum-sensing pathways disrupt coral symbiotic health and trigger disease. Understanding coral disease mechanisms at the molecular level offers potential avenues for prevention in wild and captive reefs.</p>
+          <p class="credit">
+            <span class="format"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3.8 18.3Q2.3 21 5.5 21h13q3.2 0 1.7-2.7L14 9V3M7 14q2-1 5 0t5 0M10 17.5h.1"/></svg>Research</span>             <span class="source">iMetaOmics</span>
+<span>· Keke Cheng et al.</span>            <span>· Dec 15</span>
+            <span>· doi.org</span>
+          </p>
+        </li>
+        <li class="item">
+          <a class="headline" href="https://doi.org/10.1016/j.envpol.2026.129758" rel="noopener nofollow external">Trophic Transfer Increases Microplastic Ingestion and Retention in Two Tropical Reef-Building Corals</a>
+          <p class="gist">Researchers showed that two reef-building corals ingest more microplastics through the food web than directly from seawater, and retain them longer when acquired trophically. Trophic transfer amplifies microplastic bioaccumulation in reef systems.</p>
+          <p class="credit">
+            <span class="format"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3.8 18.3Q2.3 21 5.5 21h13q3.2 0 1.7-2.7L14 9V3M7 14q2-1 5 0t5 0M10 17.5h.1"/></svg>Research</span>             <span class="source">Environmental Pollution</span>
+<span>· Paula Masiá et al.</span>            <span>· Dec 14</span>
+            <span>· doi.org</span>
+          </p>
+        </li>
+        <li class="item">
+          <a class="headline" href="https://www.frontiersin.org/articles/10.3389/fmars.2026.1914191" rel="noopener nofollow external">Surface design of 3D-printed calcium carbonate substrates is associated with differences in coral growth morphology</a>
+          <p class="gist">Three-dimensional printed calcium carbonate substrates with varied surface textures influence coral growth morphology in Acropora hemprichii. The findings directly apply to coral propagation and restoration, both topics that reef keepers studying aquaculture methods follow closely.</p>
+          <p class="credit">
+            <span class="format"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3.8 18.3Q2.3 21 5.5 21h13q3.2 0 1.7-2.7L14 9V3M7 14q2-1 5 0t5 0M10 17.5h.1"/></svg>Research</span>             <span class="source">Frontiers in Marine Science — Journal</span>
+<span>· Tadd T. Truscott</span>            <span>· Dec 18</span>
+            <span>· frontiersin.org</span>
+          </p>
+        </li>
+        <li class="item">
+          <a class="headline" href="https://doi.org/10.3389/fmicb.2026.1981671" rel="noopener nofollow external">Bioeroding Ostreobium algae promote metamorphosis and recruitment of scleractinian coral larvae</a>
+          <p class="gist">Microboring Ostreobium algae enhance scleractinian coral larval settlement and recruitment in laboratory and field experiments. This finding clarifies how bioeroded substrates support early coral life stages and reef recovery.</p>
+          <p class="credit">
+            <span class="format"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3.8 18.3Q2.3 21 5.5 21h13q3.2 0 1.7-2.7L14 9V3M7 14q2-1 5 0t5 0M10 17.5h.1"/></svg>Research</span>             <span class="source">Frontiers in Microbiology</span>
+<span>· A. Massé et al.</span>            <span>· Dec 17</span>
+            <span>· doi.org</span>
+          </p>
+        </li>
+        <li class="item">
+          <a class="headline" href="https://doi.org/10.1093/ismeco/ycag366" rel="noopener nofollow external">Corals select and structure distinct and diverse fungal communities across tissues and skeletons</a>
+          <p class="gist">Researchers characterized fungal communities in coral tissues, skeletons, and surrounding seawater across three scleractinian species. Fungi are vastly understudied partners in the coral holobiont; this work establishes their diversity and compartmentalization.</p>
+          <p class="credit">
+            <span class="format"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3.8 18.3Q2.3 21 5.5 21h13q3.2 0 1.7-2.7L14 9V3M7 14q2-1 5 0t5 0M10 17.5h.1"/></svg>Research</span>             <span class="source">ISME Communications</span>
+<span>· Ming Sheng Ng et al.</span>            <span>· Dec 15</span>
+            <span>· doi.org</span>
+          </p>
+        </li>
+        <li class="item">
+          <a class="headline" href="https://doi.org/10.7717/peerj.22029" rel="noopener nofollow external">The detrimental effects behind pruning in coral restoration practices: lessons from the morpho-functional properties of Acropora palmata</a>
+          <p class="gist">Research on Caribbean staghorn coral restoration reveals that pruning donor colonies degrades their morpho-functional properties and three-dimensional complexity. Restoration practices risk harming the very colonies being harvested.</p>
+          <p class="credit">
+            <span class="format"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3.8 18.3Q2.3 21 5.5 21h13q3.2 0 1.7-2.7L14 9V3M7 14q2-1 5 0t5 0M10 17.5h.1"/></svg>Research</span>             <span class="source">PeerJ</span>
+<span>· Sergio D. Guendulain-García et al.</span>            <span>· Dec 14</span>
+            <span>· doi.org</span>
+          </p>
+        </li>
+        <li class="item">
+          <a class="headline" href="https://doi.org/10.1016/j.ecolind.2026.116035" rel="noopener nofollow external">Changes in environmental predictors of crown-of-thorns starfish across population states in offshore coral reefs</a>
+          <p class="gist">Environmental DNA tracking reveals crown-of-thorns starfish distribution shifts across seasons and locations, with northeastern and central areas showing highest risk. Understanding these patterns helps inform targeted outbreak management on offshore reefs.</p>
+          <p class="credit">
+            <span class="format"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3.8 18.3Q2.3 21 5.5 21h13q3.2 0 1.7-2.7L14 9V3M7 14q2-1 5 0t5 0M10 17.5h.1"/></svg>Research</span>             <span class="source">Ecological Indicators</span>
+<span>· Zhenyu Zhang et al.</span>            <span>· Dec 17</span>
+            <span>· doi.org</span>
+          </p>
+        </li>
+        <li class="item">
+          <a class="headline" href="https://doi.org/10.1007/s10592-026-01865-9" rel="noopener nofollow external">High relatedness in sexually produced restoration cohorts of the endangered elkhorn coral, Acropora palmata</a>
+          <p class="gist">Assisted sexual reproduction of Acropora palmata produced genetically diverse offspring, but high relatedness within multi-parent crosses suggests potential risk. This matters for designing restoration breeding strategies.</p>
+          <p class="credit">
+            <span class="format"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3.8 18.3Q2.3 21 5.5 21h13q3.2 0 1.7-2.7L14 9V3M7 14q2-1 5 0t5 0M10 17.5h.1"/></svg>Research</span>             <span class="source">Conservation Genetics</span>
+<span>· Carly D. Kenkel et al.</span>            <span>· Dec 16</span>
+            <span>· doi.org</span>
+          </p>
+        </li>
+        <li class="item">
+          <a class="headline" href="https://doi.org/10.3390/biology15242354" rel="noopener nofollow external">Contrasting Larval Phenotypes in the Reef-Building Coral Stylophora pistillata: A Potential Basis for Diversified Bet-Hedging</a>
+          <p class="gist">Scientists compared high- and low-fluorescence Stylophora pistillata planulae and found differences in size, tissue organization, and gene expression despite similar symbiont loads. Phenotypic bet-hedging in coral larvae may enhance population resilience.</p>
+          <p class="credit">
+            <span class="format"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3.8 18.3Q2.3 21 5.5 21h13q3.2 0 1.7-2.7L14 9V3M7 14q2-1 5 0t5 0M10 17.5h.1"/></svg>Research</span>             <span class="source">Biology</span>
+<span>· Liel Uziahu et al.</span>            <span>· Dec 14</span>
+            <span>· doi.org</span>
+          </p>
+        </li>
+        <li class="item">
+          <a class="headline" href="https://doi.org/10.1093/sumbio/qvag063" rel="noopener nofollow external">In vitro Functional Screening of Urban Coral-Associated Bacteria Identifies Candidate Strains for Coral Probiotic Development</a>
+          <p class="gist">In vitro screening of bacteria from an urban Caribbean coral identified candidate strains with traits potentially beneficial to coral health. The work supports probiotic development for corals but requires validation in living systems.</p>
+          <p class="credit">
+            <span class="format"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3.8 18.3Q2.3 21 5.5 21h13q3.2 0 1.7-2.7L14 9V3M7 14q2-1 5 0t5 0M10 17.5h.1"/></svg>Research</span>             <span class="source">Sustainable Microbiology</span>
+<span>· Diana Lorena Gutiérrez-Samacá et al.</span>            <span>· Dec 16</span>
+            <span>· doi.org</span>
+          </p>
+        </li>
+        <li class="item">
+          <a class="headline" href="https://doi.org/10.1016/j.ocecoaman.2026.108476" rel="noopener nofollow external">Diverse social and ecological factors explain differences in coral reef ecosystem service values across the world</a>
+          <p class="gist">Research compares how coral reef ecosystem services and their values differ across locations worldwide. The findings inform restoration priorities where degradation is most damaging.</p>
+          <p class="credit">
+            <span class="format"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3.8 18.3Q2.3 21 5.5 21h13q3.2 0 1.7-2.7L14 9V3M7 14q2-1 5 0t5 0M10 17.5h.1"/></svg>Research</span>             <span class="source">Ocean &amp; Coastal Management</span>
+<span>· Namgay Pem Dorji et al.</span>            <span>· Dec 13</span>
+            <span>· doi.org</span>
+          </p>
+        </li>
+        <li class="item">
+          <a class="headline" href="https://doi.org/10.3390/molecules31244626" rel="noopener nofollow external">Two New 1,10-Seco-Germacrane-Type Sesquiterpenes and One New α-Pyrone Derivative from the Beibu Gulf Coral-Associated Fungus Fusarium sp. GXIMD 02520</a>
+          <p class="gist">Researchers isolated bioactive compounds from a coral-associated fungus collected from the Beibu Gulf. Coral holobiont chemistry may yield compounds with biological activity relevant to understanding symbiosis.</p>
+          <p class="credit">
+            <span class="format"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3.8 18.3Q2.3 21 5.5 21h13q3.2 0 1.7-2.7L14 9V3M7 14q2-1 5 0t5 0M10 17.5h.1"/></svg>Research</span>             <span class="source">Molecules</span>
+<span>· Hui Shi et al.</span>            <span>· Dec 15</span>
+            <span>· doi.org</span>
+          </p>
+        </li>
+        <li class="item">
+          <a class="headline" href="https://www.frontiersin.org/articles/10.3389/fmars.2026.1968611" rel="noopener nofollow external">Seasonal and spatial variation of fish community composition in a tropical mangrove ecosystem revealed by environmental DNA metabarcoding</a>
+          <p class="gist">Environmental DNA metabarcoding of a tropical mangrove ecosystem detected 146 fish species across three management zones and two seasons. Fish diversity peaked during rainy season, revealing how environmental drivers and management shape nursery habitat productivity.</p>
+          <p class="credit">
+            <span class="format"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3.8 18.3Q2.3 21 5.5 21h13q3.2 0 1.7-2.7L14 9V3M7 14q2-1 5 0t5 0M10 17.5h.1"/></svg>Research</span>             <span class="source">Frontiers in Marine Science — Journal</span>
+<span>· Xiaoping Diao</span>            <span>· Dec 16</span>
+            <span>· frontiersin.org</span>
+          </p>
+        </li>
+        <li class="item">
+          <a class="headline" href="https://doi.org/10.64898/2026.03.26.714170" rel="noopener nofollow external">Area-based estimates reveal distinct habitat associations across life-stages in three coral reef damselfish</a>
+          <p class="gist">Damselfish habitat associations change across life-stages, challenging broad habitat classifications. This refines understanding of reef-fish ecology but offers limited direct application to aquarium husbandry.</p>
+          <p class="credit">
+            <span class="format"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3.8 18.3Q2.3 21 5.5 21h13q3.2 0 1.7-2.7L14 9V3M7 14q2-1 5 0t5 0M10 17.5h.1"/></svg>Research</span>             <span class="source">Marine Ecology Progress Series</span>
+<span>· Gabriele Sciamma et al.</span>            <span>· Dec 16</span>
+            <span>· doi.org</span>
+          </p>
+        </li>
+        <li class="item">
+          <a class="headline" href="https://doi.org/10.3390/ijms272411394" rel="noopener nofollow external">Soft Coral-Associated Trichoderma harzianum AUMC 15476 as a Source of Bioactive Metabolites: Antioxidant, Anti-Inflammatory, and Wound-Healing Evaluation</a>
+          <p class="gist">Scientists isolated bioactive compounds from a soft coral-associated fungus and tested them for antioxidant and wound-healing properties. Coral-associated microbes may produce compounds useful in understanding coral biology.</p>
+          <p class="credit">
+            <span class="format"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3.8 18.3Q2.3 21 5.5 21h13q3.2 0 1.7-2.7L14 9V3M7 14q2-1 5 0t5 0M10 17.5h.1"/></svg>Research</span>             <span class="source">International Journal of Molecular Sciences</span>
+<span>· Mohammed Alaidarous et al.</span>            <span>· Dec 15</span>
+            <span>· doi.org</span>
+          </p>
+        </li>
+      </ul>
+    </section>
+    <section class="card sec-wild-reefs">
+      <h2><span>Wild Reefs</span><span class="count">6</span></h2>
+      <ul class="items">
+        <li class="item">
+          <a class="headline" href="https://doi.org/10.1038/s41467-026-81180-6" rel="noopener nofollow external">Repeated marine heatwaves reorganize coral reefs for thermal resilience at the cost of diversity</a>
+          <p class="gist">Repeated marine heatwaves shift coral reef species composition toward heat-tolerant corals while reducing diversity. This reorganization may enhance short-term thermal survival but narrows the genetic and functional resources reefs depend on long-term.</p>
+          <p class="credit">
+            <span class="format"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3.8 18.3Q2.3 21 5.5 21h13q3.2 0 1.7-2.7L14 9V3M7 14q2-1 5 0t5 0M10 17.5h.1"/></svg>Research</span>             <span class="source">Nature Communications</span>
+<span>· Andrew S. Walker et al.</span>            <span>· Dec 17</span>
+            <span>· doi.org</span>
+          </p>
+        </li>
+        <li class="item">
+          <a class="headline" href="https://www.scientificamerican.com/article/californias-ocean-is-turning-tropical-amid-a-devastating-heat-wave/" rel="noopener nofollow external">The ocean off California is boiling</a>
+          <p class="gist">Record-high ocean temperatures off California are warping local marine ecosystems, with concerns they may worsen. The conditions stress both wild populations and have direct implications for understanding thermal limits of marine species.</p>
+          <p class="credit">
+            <span class="format"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14v16a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8h2m0-5v15M9 7h6M9 11h6M9 15h4"/></svg>Article</span>             <span class="source">scientificamerican.com</span>
+            <span>· Shared Dec 16</span>
+            <span>· scientificamerican.com</span>
+          </p>
+        </li>
+        <li class="item">
+          <a class="headline" href="https://www.sfgate.com/news/article/el-nino-calif-ocean-temperature-22563193.php" rel="noopener nofollow external">An &#39;outrageous&#39; change is afoot in California&#39;s waters right now</a>
+          <p class="credit">
+            <span class="format"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14v16a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8h2m0-5v15M9 7h6M9 11h6M9 15h4"/></svg>Article</span>             <span class="source">sfgate.com</span>
+            <span>· Shared Dec 17</span>
+            <span>· sfgate.com</span>
+          </p>
+        </li>
+        <li class="item">
+          <a class="headline" href="https://doi.org/10.1071/mf25158" rel="noopener nofollow external">Assessment of summer temperature dynamics to enhance prediction of coral bleaching</a>
+          <p class="gist">Summer temperature variability, warming rates, and cooling dynamics improve bleaching predictions beyond accumulated heat stress alone. These metrics refine forecasts of bleaching prevalence in natural reefs.</p>
+          <p class="credit">
+            <span class="format"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3.8 18.3Q2.3 21 5.5 21h13q3.2 0 1.7-2.7L14 9V3M7 14q2-1 5 0t5 0M10 17.5h.1"/></svg>Research</span>             <span class="source">Marine and Freshwater Research</span>
+<span>· Valerie J. Cornet et al.</span>            <span>· Dec 16</span>
+            <span>· doi.org</span>
+          </p>
+        </li>
+        <li class="item">
+          <a class="headline" href="https://doi.org/10.24319/jtpk.17.547-559" rel="noopener nofollow external">MICROPLASTICS IN CORAL REEF ECOSYSTEM SEDIMENTS IN THE WEH ISLAND EAST COAST MARINE CONSERVATION AREA, SABANG</a>
+          <p class="gist">Researchers documented microplastic accumulation in coral reef sediments at an Indonesian marine conservation area. Microplastics degrade reef health and may enter the food chain in wild and captive systems alike.</p>
+          <p class="credit">
+            <span class="format"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3.8 18.3Q2.3 21 5.5 21h13q3.2 0 1.7-2.7L14 9V3M7 14q2-1 5 0t5 0M10 17.5h.1"/></svg>Research</span>             <span class="source">Jurnal Teknologi Perikanan dan Kelautan</span>
+<span>· Maria Ulfah et al.</span>            <span>· Dec 15</span>
+            <span>· doi.org</span>
+          </p>
+        </li>
+        <li class="item">
+          <a class="headline" href="https://bsky.app/profile/uaf-oarc-alaska.bsky.social/post/3n4gmkhfnik2j" rel="noopener nofollow external">“A concern is increasing acidity in the Bering Sea, notably Norton Sound and the Yukon River area… low pH…</a>
+          <p class="gist">Ocean acidification in the Bering Sea, particularly Norton Sound and the Yukon River area, has reached critical thresholds threatening shell-forming calcification in crab populations. Acidification research informs broader reef conservation and marine biology.</p>
+          <p class="credit">
+            <span class="format"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M17 13a3 3 0 0 1-3 3H9l-5 4v-5a3 3 0 0 1-2-3V7a3 3 0 0 1 3-3h9a3 3 0 0 1 3 3ZM6 9h7M6 12h4M20 8q2 0 2 3v10l-4-3h-4"/></svg>Discussion</span>             <span class="source">Ocean Acidification Research Center — Bluesky</span>
+            <span>· Dec 12</span>
+            <span>· bsky.app</span>
+          </p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="card sec-resource resource">
+      <h2><span>Resource</span></h2>
+      <div class="body">
+        <a class="thumb" href="https://www.youtube.com/watch?v=m83baNpV704" rel="noopener nofollow external">
+          <img src="../assets/thumbs/m83baNpV704.jpg" width="1280" height="720"            alt="Fish Food Myth Busters with Tom from Vitalis - Euro Reefing Roadtrip — SaltwaterAquarium.com" loading="lazy">
+        </a>
+        <a class="headline" href="https://www.youtube.com/watch?v=m83baNpV704" rel="noopener nofollow external">Fish Food Myth Busters with Tom from Vitalis - Euro Reefing Roadtrip</a>
+        <p class="gist">Vitalis Aquatic Nutrition&#39;s expert discusses fish food myths, including ingredient label interpretation and protein ratios&#39; water-quality impact. Hobbyists often misread feed labels; clarifying these points improves tank maintenance.</p>
+        <p class="credit">
+          <span class="format"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0ZM10 8l6 4-6 4Z"/></svg>Video</span> <span class="runtime">13 min</span>          <span class="source">SaltwaterAquarium.com</span>
+<span>· SaltwaterAquarium</span>          <span>· Dec 15</span>
+          <span>· youtube.com</span>
+        </p>
+      </div>
+    </section>
+  </div>
+
+<section class="subscribe" aria-labelledby="subscribe-heading">
+  <h2 id="subscribe-heading">Get it in your inbox</h2>
+  <p class="pitch">
+    One email a week, free. Every item links to its source.
+  </p>
+  <form action="https://buttondown.com/api/emails/embed-subscribe/the_lone_aquarist" method="post" class="embeddable-buttondown-form"><label for="bd-email" class="visually-hidden">Your email address</label>
+    <div class="row">
+      <input id="bd-email" type="email" name="email" required
+             autocomplete="email" placeholder="you@example.com"
+             aria-describedby="subscribe-note">
+      <button type="submit">Subscribe</button>
+    </div>
+    <p class="note" id="subscribe-note">
+      No spam, and unsubscribe in one click.
+      <a href="https://buttondown.com/refer/the_lone_aquarist" target="_blank" rel="noopener">Powered by Buttondown</a>.
+    </p>
+  </form>
+  <p class="rss">
+    Prefer a feed reader? Follow along by
+    <a href="https://www.theloneaquarist.com/feed.xml">RSS</a>.
+  </p>
+</section>
+  <footer>
+    <p>
+      Every item above links to its source. This week's reporting comes from
+Biology, Communications Biology, Conservation Genetics, Ecological Indicators, Environmental Pollution, Frontiers in Marine Science — Journal, Frontiers in Microbiology, ISME Communications, International Journal of Molecular Sciences, Jurnal Teknologi Perikanan dan Kelautan, Marine Biology, Marine Ecology Progress Series, Marine and Freshwater Research, Molecules, Nature Communications, Ocean &amp; Coastal Management, Ocean Acidification Research Center — Bluesky, PeerJ, ReefDudes, Reefs.com, SaltwaterAquarium.com, Sustainable Microbiology, World Wide Corals, iMetaOmics, scientificamerican.com, sfgate.com.
+      Headlines and links belong to them; go read the originals.
+    </p>
+    <p>
+      <a href="/subscribe.html">Subscribe by email</a> ·
+      <a href="../archive.html">Back issues</a>.
+      <em>Weekly Dive</em> is an automated digest that links to reporting it does not own.
+      See <a href="/about.html">about &amp; sourcing policy</a> for how sources are selected
+      and how to request removal.
+    </p>
+    <p>Generated 2026-12-18 15:03 UTC.</p>
+  </footer>
+
+</div>
+</body>
+</html>

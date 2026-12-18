@@ -6,7 +6,14 @@
     <description>A weekly digest of saltwater and reef aquarium news. Every item links to its source.</description>
     <language>en</language>
     <atom:link href="https://www.theloneaquarist.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Weekly Dive — 2026-12-18</title>
+      <link>https://www.theloneaquarist.com/issues/2026-12-18.html</link>
+      <guid isPermaLink="true">https://www.theloneaquarist.com/issues/2026-12-18.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Lead: Top 10 of 2026 #10: Quality Marine Labs Captive-Bred Gem Tang. 31 stories from 26 outlets</description>
+    </item>
     <item>
       <title>Weekly Dive — 2026-12-11</title>
       <link>https://www.theloneaquarist.com/issues/2026-12-11.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://www.theloneaquarist.com/issues/2026-08-18.html</guid>
       <pubDate>Tue, 18 Aug 2026 00:00:00 GMT</pubDate>
       <description>Lead: Beyond PAM: digital photography and RGB color analysis as a cost-effective method for coral bleaching assessment. 6 stories from 6 outlets</description>
-    </item>
-    <item>
-      <title>Weekly Dive — 2026-08-16</title>
-      <link>https://www.theloneaquarist.com/issues/2026-08-16.html</link>
-      <guid isPermaLink="true">https://www.theloneaquarist.com/issues/2026-08-16.html</guid>
-      <pubDate>Sun, 16 Aug 2026 00:00:00 GMT</pubDate>
-      <description>Lead: I Learned Why So Many Reefers Turn to AI for Answers. 6 stories from 6 outlets</description>
     </item>
   </channel>
 </rss>
