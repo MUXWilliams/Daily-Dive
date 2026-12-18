@@ -68,7 +68,8 @@ class SourceType(StrEnum):
     # newsletters, and an inbox is the door they left open.
     IMAP = "imap"
     # An index of the literature rather than a publisher of it. OpenAlex is
-    # free, needs no key, and answers the question no single feed can: what
+    # free, takes an optional key (OPENALEX_API_KEY, see
+    # ingest.OPTIONAL_API_KEY_ENV) for a usable quota, and answers the question no single feed can: what
     # came out this week, across every journal at once.
     #
     # The one source type whose outlet name is not fixed by config. Crediting

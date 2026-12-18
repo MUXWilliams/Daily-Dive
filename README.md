@@ -414,10 +414,17 @@ the committed files without rebuilding the issue or sending another email.
 ### Credentials
 
 Keep values in the service that uses them. GitHub Actions reads
-`ANTHROPIC_API_KEY` for scoring, `YOUTUBE_API_KEY` for videos, `IMAP_USER` and
+`ANTHROPIC_API_KEY` for scoring, `YOUTUBE_API_KEY` for videos,
+`OPENALEX_API_KEY` for the journal queries' quota, `IMAP_USER` and
 `IMAP_PASSWORD` for newsletters, and `BUTTONDOWN_API_KEY` for the mailing list.
 The scheduling Worker has its own `GITHUB_TOKEN` for workflow dispatch.
 Bluesky and Crossref use public endpoints and need no additional credentials.
+OpenAlex works without its key but shares a small keyless budget, and a 429
+there removes the papers from an issue.
+
+A source that errors on a publishing run does not stop the issue. Its fetch is
+retried once if the host answers 429 or 503 with a short wait, and if it still
+fails, the run opens a GitHub issue listing the failed sources and why.
 
 ### Friday schedule and duplicate protection
 
@@ -538,7 +545,7 @@ not on markup.
 | **v1** ✅ | Haiku pass scores and categorizes every item. |
 | **v2** ✅ | Picks, archive, Resource section, scoring eval, email delivery, on-site signup, search indexing, email recovery and resend. |
 | **v3** ✅ | Issue RSS, feed links in signup areas and email. |
-| **December 2026** ✅ | Direct source links, headline repair, format icons, Before We Dive In, duplicate-send guards and Pages retry. |
+| **December 2026** ✅ | Direct source links, headline repair, format icons, Before We Dive In, duplicate-send guards and Pages retry. OpenAlex API key, one retry on 429/503, a GitHub issue for sources that fail on a publishing run, and secrets blanked from logs. |
 | **later** | A writing pass with a grounding check — the piece that would teach the most about where these models fail, and the one still unbuilt. |
 
 ## Cost

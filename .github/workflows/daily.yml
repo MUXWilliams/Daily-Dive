@@ -279,6 +279,10 @@ jobs:
           # Without this the five video sources are skipped with a warning and
           # the rest of the issue builds normally.
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          # Raises the OpenAlex quota. Without it the journal queries go out
+          # keyless, as before, and may be refused with a 429 — which is what
+          # left the 2026-12-11 issue with no papers.
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
           # The newsletter mailbox. Without these the IMAP sources are skipped
           # with a warning and the rest of the issue builds normally.
           IMAP_USER: ${{ secrets.IMAP_USER }}
@@ -550,6 +554,28 @@ jobs:
       # someone asked whether the newsletter had gone out. An issue reaches the
       # editor's inbox, and its body — written by cli._refusal_report — names
       # the phrase, the story it is in, and the resend to run.
+      # Not a failure: the issue published from everything that answered. But
+      # on 2026-12-11 both OpenAlex queries answered 429, the run was green,
+      # and the issue shipped with no papers — found a week later by reading
+      # logs. The marker is written only inside the CLI's publish gate, so a
+      # partial test run never opens one. Its body is source ids and status
+      # lines from cli._report_failed_sources, never feed content.
+      - name: Open an issue if sources failed
+        if: always() && steps.gate.outputs.publish == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          if [ -f .sources-failed ]; then
+            cat .sources-failed
+            gh issue create --repo "$REPO" \
+              --title "Sources failed in this week's issue ($(date -u +%Y-%m-%d))" \
+              --body-file .sources-failed \
+              || echo "Could not open an issue about the failed sources." >&2
+          else
+            echo "Every source answered."
+          fi
+
       - name: Fail if the send was refused
         if: always()
         env:

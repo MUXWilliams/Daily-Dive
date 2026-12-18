@@ -33,6 +33,9 @@ FIXTURE_DIR = Path(__file__).resolve().parent.parent / "tests" / "fixtures"
 # run built from one already committed, nor a failed send from a failed issue.
 BUILT_MARKER = Path(".run-built")
 SEND_FAILED_MARKER = Path(".send-failed")
+# A source that errored on a run that published. The issue still went out, so
+# this does not fail the run; the workflow opens a GitHub issue from it.
+SOURCES_FAILED_MARKER = Path(".sources-failed")
 
 # One issue per Friday. A Pacific Friday spans two UTC dates, so the automatic
 # run's guard (in daily.yml) and its last-line send check both look back this
@@ -42,12 +45,32 @@ SEND_FAILED_MARKER = Path(".send-failed")
 SAME_FRIDAY_DAYS = 1
 
 
-def _collect_mail(source: Source, days: int, client: httpx.Client) -> list[Item]:
+Failures = list[tuple[str, str]]
+
+
+def _failure_reason(exc: Exception) -> str:
+    """One line on why a source failed, safe to put in a public issue.
+
+    A status error is reduced to its status: its message quotes a URL, and
+    ingest already strips the key from it, but a GitHub issue is public and
+    the status is all the editor needs to act on.
+    """
+    if isinstance(exc, httpx.HTTPStatusError):
+        return f"HTTP {exc.response.status_code} {exc.response.reason_phrase}".strip()
+    text = " ".join(str(exc).split())[:200]
+    return f"{type(exc).__name__}: {text}" if text else type(exc).__name__
+
+
+def _collect_mail(
+    source: Source, days: int, client: httpx.Client, failures: Failures | None = None
+) -> list[Item]:
     """Newsletters for one IMAP source, or nothing if we have no credentials."""
+    failures = [] if failures is None else failures
     user = os.environ.get(ingest.IMAP_USER_ENV, "").strip() or brand.CONTACT_EMAIL
     password = os.environ.get(ingest.IMAP_PASSWORD_ENV, "").strip()
     if not password:
         log.warning("skipping %s: no %s in the environment", source.id, ingest.IMAP_PASSWORD_ENV)
+        failures.append((source.id, f"no {ingest.IMAP_PASSWORD_ENV} in the environment"))
         return []
     try:
         return mailbox.fetch(source, user=user, password=password, days=days, client=client)
@@ -55,6 +78,7 @@ def _collect_mail(source: Source, days: int, client: httpx.Client) -> list[Item]
         # A mailbox that won't open should cost the newsletter section, not
         # the issue — same posture as a feed that 500s.
         log.error("failed %s: %s", source.id, exc)
+        failures.append((source.id, _failure_reason(exc)))
         return []
 
 
@@ -93,7 +117,7 @@ def _remember(db: Path, fetched: list[Item], pending_cache: PendingCache) -> Non
 
 
 def _collect_live(
-    sources: list[Source], db: Path, days: int
+    sources: list[Source], db: Path, days: int, failures: Failures | None = None
 ) -> tuple[list[Item], list[Item], PendingCache]:
     """Fetch everything, and say which of it is new.
 
@@ -106,12 +130,17 @@ def _collect_live(
     **Writes nothing.** It reads the seen log to work out what is new and hands
     the writes back, because whether a run deserves to be remembered is not
     knowable from here. See `_remember`.
+
+    Every source that errored is appended to `failures` as (id, reason), so a
+    publishing run can say which sections came up short. See
+    `_report_failed_sources`.
     """
+    failures = [] if failures is None else failures
     items: list[Item] = []
     with store.connect(db) as conn, ingest.Fetcher() as fetcher:
         for source in sources:
             if source.type is SourceType.IMAP:
-                found = _collect_mail(source, days, fetcher._client)
+                found = _collect_mail(source, days, fetcher._client, failures)
                 log.info("%s: %d items", source.id, len(found))
                 items.extend(found)
                 continue
@@ -119,14 +148,17 @@ def _collect_live(
                 result = fetcher.fetch(source, conn)
             except ingest.RobotsDisallowed as exc:
                 log.warning("skipping %s: %s", source.id, exc)
+                failures.append((source.id, "robots.txt now disallows this URL"))
                 continue
             except ingest.MissingCredential as exc:
                 # Not fatal: a missing key should cost you the video section,
                 # not the issue.
                 log.warning("skipping %s: %s", source.id, exc)
+                failures.append((source.id, str(exc)))
                 continue
             except httpx.HTTPError as exc:
                 log.error("failed %s: %s", source.id, exc)
+                failures.append((source.id, _failure_reason(exc)))
                 continue
 
             if result.body is None:  # 304, nothing changed
@@ -142,6 +174,31 @@ def _collect_live(
         pending = list(fetcher.pending_cache)
         log.info("%d items (%d new to the archive)", len(items), len(fresh))
     return items, fresh, pending
+
+
+def _report_failed_sources(failures: Failures, date: datetime) -> str:
+    """The body of the GitHub issue a publishing run opens about failed sources.
+
+    Not a failed run: the issue went out, built from everything that answered.
+    But a red X on a Friday afternoon is invisible and a green one more so. On
+    2026-12-11 both OpenAlex queries answered 429, the run was green, and the
+    issue shipped with no papers in it; nobody knew until the logs were read a
+    week later. An issue reaches the editor's inbox the same morning.
+
+    Written from source ids and reasons only — never feed content — because
+    the body is pasted into a public issue.
+    """
+    rows = "\n".join(f"| `{sid}` | {reason.replace('|', '/')} |" for sid, reason in failures)
+    return (
+        f"The {date:%Y-%m-%d} issue published without these sources. "
+        "Everything else that answered is in it.\n\n"
+        "| Source | Why |\n|---|---|\n"
+        f"{rows}\n\n"
+        "Nothing a failed source would have carried was marked seen, so its "
+        "stories are still eligible next week. A 429 means the API asked us to "
+        "slow down: check the key secret for that service. A run-by-run view "
+        "is in the Feed check summary on the Actions run.\n"
+    )
 
 
 def _resolve_discoveries(items: list[Item], fetched: list[Item], db: Path) -> list[Item]:
@@ -703,6 +760,51 @@ def _cmd_eval(args) -> int:
     return 0
 
 
+# Every secret this process can hold. Their values are blanked from every log
+# line, whoever logs it. httpx logs each request URL at INFO, and the YouTube
+# and OpenAlex keys ride in the URL. Actions masks secrets on the console, but
+# the build tees the same stream into run.log and uploads it as an artifact,
+# and a file the run wrote is not masked. The repository is public.
+SECRET_ENV = (
+    "ANTHROPIC_API_KEY",
+    "YOUTUBE_API_KEY",
+    "OPENALEX_API_KEY",
+    "BUTTONDOWN_API_KEY",
+    "IMAP_PASSWORD",
+    "GITHUB_TOKEN",
+)
+
+
+class RedactSecrets(logging.Filter):
+    """Replace any secret value from the environment with *** in a record."""
+
+    def __init__(self, names: tuple[str, ...] = SECRET_ENV) -> None:
+        super().__init__()
+        # Read once, at startup, from the environment. Short values are
+        # skipped: blanking a two-character string would shred every line.
+        self._values = sorted(
+            {v for n in names if len(v := os.environ.get(n, "").strip()) >= 8},
+            key=len, reverse=True,
+        )
+
+    def filter(self, record: logging.LogRecord) -> bool:
+        if not self._values:
+            return True
+        message = record.getMessage()
+        redacted = message
+        for value in self._values:
+            redacted = redacted.replace(value, "***")
+        if redacted != message:
+            record.msg, record.args = redacted, None
+        return True
+
+
+def _install_redaction() -> None:
+    redact = RedactSecrets()
+    for handler in logging.getLogger().handlers:
+        handler.addFilter(redact)
+
+
 def main(argv: list[str] | None = None) -> int:
     args = build_parser().parse_args(argv)
 
@@ -710,6 +812,7 @@ def main(argv: list[str] | None = None) -> int:
         level=logging.DEBUG if getattr(args, "verbose", False) else logging.INFO,
         format="%(levelname)s %(name)s: %(message)s",
     )
+    _install_redaction()
 
     if args.command == "send":
         return _cmd_send(args)
@@ -779,11 +882,14 @@ def main(argv: list[str] | None = None) -> int:
         return 2
 
     pending_cache: PendingCache = []
+    failures: Failures = []
     if args.offline:
         fetched = _collect_offline(sources)
         items = fetched
     else:
-        fetched, items, pending_cache = _collect_live(sources, args.db, args.max_age_days)
+        fetched, items, pending_cache = _collect_live(
+            sources, args.db, args.max_age_days, failures
+        )
         if len(items) < len(fetched):
             log.info("%d item(s) already ran in an earlier issue", len(fetched) - len(items))
     if fetched:
@@ -880,7 +986,7 @@ def main(argv: list[str] | None = None) -> int:
 
     # Stale markers from a previous run in the same checkout would let the
     # workflow publish a page this run never built.
-    for marker in (BUILT_MARKER, SEND_FAILED_MARKER):
+    for marker in (BUILT_MARKER, SEND_FAILED_MARKER, SOURCES_FAILED_MARKER):
         marker.unlink(missing_ok=True)
 
     issue = Issue(date=datetime.now(UTC), items=items)
@@ -917,6 +1023,14 @@ def main(argv: list[str] | None = None) -> int:
         # available to the next attempt. See _remember.
         if not args.offline:
             _remember(args.db, fetched, pending_cache)
+        if failures:
+            # Only here, inside the publish gate: a --source or --limit test
+            # that hits a 429 is not news, and should not open an issue.
+            log.warning("%d source(s) failed this run: %s", len(failures),
+                        ", ".join(sid for sid, _ in failures))
+            SOURCES_FAILED_MARKER.write_text(
+                _report_failed_sources(failures, issue.date), encoding="utf-8"
+            )
         with store.connect(args.db) as conn:
             fresh = store.record_published(conn, issue.items, issue.date)
         log.info("recorded %d newly published item(s)", fresh)
