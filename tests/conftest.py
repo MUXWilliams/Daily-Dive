@@ -1,7 +1,7 @@
 """Make the suite's paths mean what they say.
 
 Most of these tests read repository files by relative path — `sources.toml`,
-`.github/workflows/daily.yml`, `CLAUDE.md`, `site/about.html` — because the
+`.github/workflows/daily.yml`, `AGENTS.md`, `site/about.html` — because the
 things being asserted *are* repository files: that the workflow's cron matches
 the recency window, that the about page carries the contact address, that no
 template claims a cadence the schedule does not keep.
