@@ -7,12 +7,98 @@ A weekly news digest for the saltwater and reef aquarium hobby, published as
 It reads the feeds that matter — trade publications, YouTube channels, marine
 science accounts, journal queries and a few newsletters — dedupes what overlaps,
 scores it, sorts it into sections, and produces one scannable page every Friday.
-Every item credits and links its source; this aggregates other people's
-reporting and never writes its own.
+Each story links to its source. The digest covers reefkeeping, livestock, trade
+news, primary research, oceanography and public aquarium practice.
 
-The differentiator is depth. The hobby press is largely marketing, so this
-carries primary literature, oceanography and public-aquarium practice alongside
-the trade news.
+[Read the latest issue](https://www.theloneaquarist.com/) ·
+[Browse back issues](https://www.theloneaquarist.com/archive.html) ·
+[Subscribe by email](https://www.theloneaquarist.com/subscribe.html) ·
+[Follow by RSS](https://www.theloneaquarist.com/feed.xml)
+
+## December 2026 update
+
+Readers can now scan three stories at the top of the issue, see what kind of
+content each link opens and follow a Bluesky discovery straight to the article
+or paper when the destination is clear. These changes apply to newly rendered
+issues. Previously published pages and emails remain as delivered.
+
+### Before We Dive In
+
+[PR #22](https://github.com/MUXWilliams/Daily-Dive/pull/22) and
+[PR #23](https://github.com/MUXWilliams/Daily-Dive/pull/23) replaced the four
+headline bullets with a pale blue opening panel after Isaac’s Friday greeting.
+Each entry pairs a format icon with a linked headline and a short teaser.
+The [shared template](templates/_opening.html.j2) keeps the page and email in
+sync. Each featured story still appears in full in its regular section or
+the Resource slot.
+
+- **Selection.** [The renderer](dailydive/render.py) chooses up to three
+  stories from the finished issue. Editor’s picks take priority. At each
+  selection, a new topic adds 0.03 and a new format adds 0.03 to a story’s
+  relevance for this decision alone. Video wins a remaining tie, then issue
+  order decides. This leaves section order and the publication threshold intact.
+- **Writing.** The existing scoring call returns `intro_title` and `teaser`
+  separately from the main headline and gist. The prompt asks for a 4–12 word
+  title of at most 80 characters and a single sentence of at most 26 words.
+  Both fields are required in the response. Empty strings are allowed for
+  dropped stories or insufficient evidence. The renderer uses the story title
+  and first gist sentence when dedicated copy is missing or rejected. A story
+  with neither teaser nor gist gets a link alone.
+- **Counts.** A 23-story issue shows three highlights and “Plus 20 more
+  stories” with topics drawn from the remaining 20. The line disappears when
+  all stories fit. An empty issue has no opening panel. The email subject
+  still uses the first ranked story, which can differ from the first highlight.
+
+### Content-type icons
+
+[PR #21](https://github.com/MUXWilliams/Daily-Dive/pull/21) added six formats
+to the opening and story credits. [Format detection](dailydive/formats.py)
+uses the destination, source metadata and title at render time. A topic such
+as Community can contain several formats.
+
+| Format | How readers encounter it |
+|---|---|
+| ![Video](site/assets/formats/video.png) Video | YouTube and Vimeo videos, with runtime in the credit when available |
+| ![Article](site/assets/formats/article.png) Article | Publisher stories and the fallback for unrecognized destinations |
+| ![Podcast](site/assets/formats/podcast.png) Podcast | Podcast episodes, including recognized video podcasts such as Reef Beef |
+| ![Research](site/assets/formats/research.png) Research | DOI links, PubMed, OpenAlex discoveries and recognized journal articles |
+| ![Discussion](site/assets/formats/discussion.png) Discussion | Direct Bluesky, Reddit and recognized forum links |
+| ![Guide](site/assets/formats/guide.png) Guide | Recognized guides, tutorials, resource paths and how-to articles |
+
+The web uses [inline SVG drawings](templates/_format.html.j2). Email uses
+[transparent PNGs](site/assets/formats/) at absolute URLs, displayed at 21 px
+in the opening and 16 px in credits. Credit labels remain readable with images
+blocked. When changing icons, update both versions and deploy the PNGs before
+the first send. A video featured under Resource keeps its video or podcast icon.
+
+### From a Bluesky post to the original source
+
+[PR #20](https://github.com/MUXWilliams/Daily-Dive/pull/20) added
+[link resolution](dailydive/bluesky.py) before scoring and headline repair
+across feeds.
+
+1. Bluesky RSS identifies posts. On live runs the resolver looks up public post
+   records in batches of up to 25 and compares inline links with the link card.
+2. It removes known tracking parameters and expands HTTPS links on `ow.ly`,
+   `bit.ly`, `t.co` and `tinyurl.com` with up to three HEAD requests. It keeps
+   the post if discovery fails, there are no links or more than three distinct
+   candidates, a target fails validation, or the links disagree after cleanup.
+3. For one clear destination, the story links there and credits the domain.
+   A matching Crossref record can supply the DOI link, paper title, journal
+   and abstract. Otherwise the scorer uses the link preview or just the post.
+   No publisher page is scraped. A direct link does not guarantee free access
+   or a working destination.
+4. The saved issue keeps the post URL in `extra.discovered_via`, the original
+   credit in `extra.discovery_source` and the evidence type in `extra.evidence`.
+   “Shared” dates the post, which may point to older reporting.
+5. Direct feed coverage takes precedence over the same URL found on Bluesky.
+   The pipeline checks earlier destinations and stages both post and article
+   identities for the publishing run. A later repost or temporary API outage
+   is less likely to produce a duplicate.
+
+In a replay of the December 11 issue, nine of ten Bluesky links resolved to
+external sources. One had Crossref metadata, six had link previews and two
+relied on the post text. The remaining story stayed on Bluesky.
 
 *(The repo is named `Daily-Dive` and the crawler identifies as `DailyDiveBot`.
 Both predate the rename to weekly and are deliberately left alone — publishers
@@ -22,60 +108,92 @@ may have allowlisted the user-agent string.)*
 
 - **29 live sources**: 10 Bluesky accounts, 8 YouTube channels via the Data API,
   4 IMAP newsletters, 3 WordPress feeds, 2 OpenAlex journal queries, 2 others.
-- **Scores every item** with one batched Claude Haiku pass — category, 0–1
-  relevance, promo flag, ≤40-word gist. About **0.08¢ an item**, so a run costs
-  what the week costs: 39 items in mid-August was 3¢, the 104-item run on
-  28 August was 8¢.
-- **Publishes** to GitHub Pages: a front page, a dated permalink per issue, an
-  archive, an about & sourcing policy page, a subscribe page, and a generated
-  `robots.txt` and `sitemap.xml`.
+- **Scores eligible feed items** in batches with Claude Haiku 4.5. The same
+  request handles categorization, relevance, promotion checks, headline
+  repairs, a gist of up to 40 words and the opening copy.
+- **Publishes** a front page, dated issues, archive, about and subscribe
+  pages, RSS feed, robots file and sitemap on GitHub Pages.
 - **Takes signups on its own domain** — a Buttondown form embedded in the issue
   footer and on `/subscribe`, rather than an iframe or an off-site bounce.
-- **Emails** the issue to a Buttondown list automatically every Friday at
-  7 a.m. Pacific, started by a small Cloudflare Worker, with GitHub's own schedule
-  as the fallback. If the provider refuses an email,
-  the run opens a GitHub issue saying why, and the week can be resent.
-- **Opens with a greeting** on the page and in the email, which remarks on the
-  week when it was unusually light or heavy and says nothing extra otherwise.
+- **Starts the Friday build at 7 a.m. Pacific.** A Cloudflare Worker triggers
+  GitHub Actions. After scoring and rendering, Buttondown handles email.
+  Two GitHub schedules provide backup. See [Delivery](#delivery) for recovery.
+- **Opens with Isaac’s greeting** and the featured stories on the page and in
+  email. A short aside marks unusually light or heavy weeks.
 - **Accepts editor's picks** — stories the crawler cannot reach, filed through
   an issue form that labels them, with a workflow that labels any filed another
   way.
 - **Measures its own scoring** against a hand-labelled set of 128 real items.
 
-No server anywhere. Actions runs the pipeline, Pages serves it, and scoring has
-cost about a dollar to date.
-
 ## Quick start
 
 ```bash
-uv venv && uv pip install -e ".[dev]"
+uv sync --extra dev --extra ai
 
-uv run daily-dive sources                  # what's configured
-uv run daily-dive preview                  # render the frozen fixture, no network
-uv run daily-dive run --offline            # build from fixtures
-uv run ruff check . && uv run pytest -q    # what CI runs, offline and free
+uv run --no-sync daily-dive sources                  # what's configured
+uv run --no-sync daily-dive preview                  # render the frozen fixture, no network
+uv run --no-sync daily-dive run --offline --max-age-days 0 --out site/preview/feeds
+uv run --no-sync ruff check . && uv run --no-sync pytest -q    # what CI runs, offline and free
 ```
 
-Output lands in `site/` — `index.html`, a dated permalink under `site/issues/`,
-plus `archive.html`, `about.html`, `subscribe.html`, `robots.txt` and
+Use `preview` to inspect the layout. The offline feed test disables the age
+filter so the older XML fixtures still appear. Both use sample content.
+
+A full publishing run writes to `site/` — `index.html`, a dated permalink under `site/issues/`,
+plus `archive.html`, `about.html`, `subscribe.html`, `feed.xml`, `robots.txt` and
 `sitemap.xml`. Each issue also saves a copy of itself beside its permalink,
 such as `site/issues/2026-10-09.json`, which is what a resend sends.
 
-Useful while iterating:
+With the virtual environment active, use these commands to check individual steps.
 
 ```bash
-daily-dive run --source reefbuilders --limit 5   # one feed — a partial run never publishes
-daily-dive probe <url>                           # test a candidate feed before adding it
+mkdir -p site/preview
+daily-dive run --source reefbuilders --limit 5 --out site/preview --db site/preview/check.sqlite3
+daily-dive probe https://reefbuilders.com/feed/                           # test a candidate feed before adding it
 daily-dive send --fixture --dry-run              # the exact email request, key redacted
-daily-dive send --issue <date> --without <phrase> --dry-run   # preview a resend
+daily-dive send --issue 2026-12-11 --dry-run   # preview a resend
 daily-dive eval sheet --out sheet.html           # build the scoring labelling page
 ```
+
+### Check a Friday issue without publishing
+
+Run these commands from an authenticated checkout with GitHub CLI. They use
+the [Build issue workflow](.github/workflows/daily.yml) on `main`.
+
+```bash
+# Read the Buttondown list and display a redacted fixture request. No live send.
+gh workflow run daily.yml --ref main -f sendcheck=true -f send=false -f automatic=false
+
+# Exercise live feeds, scoring, links and layout. This uses paid scoring tokens.
+gh workflow run daily.yml --ref main -f limit=15 -f score=true -f send=false -f automatic=false
+
+# Set BUILD_RUN_ID to the completed limited build’s ID from the list.
+gh run list --workflow daily.yml --limit 5
+read -r -p "Limited build run ID? " BUILD_RUN_ID
+gh run download "$BUILD_RUN_ID" --name site --dir "preview-$BUILD_RUN_ID"
+```
+
+**Keep a positive limit or a source filter on any live preview.** Turning off
+`send` alone still allows a full build to publish and consume the week’s items.
+The limit applies before scoring, so 15 candidates may yield fewer stories.
+Check the run summary for the skipped publication step. Open the downloaded
+`site/index.html` and check the three links, teasers, icons and remaining count
+against the dated issue JSON. Keep preview files out of the published site.
+
+The [December verification run](https://github.com/MUXWilliams/Daily-Dive/actions/runs/50195441265)
+passed 379 tests, scored 15 candidates and retained four stories. All three
+featured stories had dedicated opening copy. The [mailing-list check](https://github.com/MUXWilliams/Daily-Dive/actions/runs/50195930940)
+verified read access and a dry run. Neither check sent an email or published
+an issue. Run `node --test trigger/worker.test.mjs` for the separate scheduler tests.
 
 ## The pipeline
 
 ```
-ingest → normalize → dedupe/archive → shorts filter → recency → score →
-picks → collapse → resource → render → commit → deploy → send
+ingest → normalize → remove seen items and duplicates → filter Shorts and old items
+→ resolve Bluesky links → deduplicate destinations → score → add picks
+→ collapse similar stories → select Resource and highlights → render page and issue JSON
+→ update archive, feed and sitemap → render and send email if requested
+→ commit generated files and database → deploy Pages
 ```
 
 | Module | Job |
@@ -85,6 +203,9 @@ picks → collapse → resource → render → commit → deploy → send
 | `normalize.py` | feed dialects in, one `Item` model out |
 | `mailbox.py` | IMAP newsletters in — read-only, sender allowlist |
 | `youtube.py` | Shorts detection by duration; there is no `isShort` field |
+| [`bluesky.py`](dailydive/bluesky.py) | Resolve post links, retain discovery credits and enrich DOI records |
+| [`formats.py`](dailydive/formats.py) | Classify link formats for the opening and credits |
+| [`feed.py`](dailydive/feed.py) | Build issue-level RSS from the archive index |
 | `score.py` | the Haiku pass, batched 20 at a time |
 | `picks.py` | editor's picks from GitHub issues |
 | `thumbs.py` | the Resource video's still, fetched and validated at build time |
@@ -99,7 +220,7 @@ picks → collapse → resource → render → commit → deploy → send
 `dailydive.sqlite3` is committed on purpose and is load-bearing: `items` is a
 *seen* log, `published` is what actually reached a page, `scores` records what
 the model decided **including what it threw away**, `http_cache` holds ETags,
-and `sent` records which weeks reached inboxes.
+and `sent` records issues accepted by the email provider.
 
 The seen log and the HTTP cache are written only when a run publishes. They
 used to be written as feeds were fetched, so a run that failed partway still
@@ -115,7 +236,7 @@ block. Reef2Reef, Humble.Fish, Reddit and YouTube's per-channel RSS all refuse
 this crawler; the answer has always been a sanctioned door — the YouTube Data
 API, Bluesky RSS, IMAP newsletters, editor's picks — or leaving the source out.
 
-**Probe before configuring.** `daily-dive probe <url>` reports HTTP verdict,
+**Probe before configuring.** `daily-dive probe https://reefbuilders.com/feed/` reports HTTP verdict,
 entry count, newest-entry age and feed title. Six feeds once parsed cleanly and
 had published nothing in years. A feed that parses is not a feed that publishes.
 
@@ -147,9 +268,12 @@ type system rather than in convention or a prompt:
 - **Picks never carry an author.** A pick credits the site — "Reef2Reef", never
   a username. Forum members did not ask to be published, and a test asserts an
   author can never be set on one.
-- Headlines are reproduced as the outlet wrote them. The one exception is the
-  *email subject line*, where a headline arriving in full caps is re-cased —
-  all-caps is a spam signal, and a subject line is ours to compose.
+- Clear headlines normally stay intact. The scorer may replace fragments,
+  vague announcements, truncated titles or promotional language using the
+  supplied evidence. The validator checks length, formatting and numbers
+  against the input. A rejected suggestion leaves the existing title in place.
+  The opening can use a shorter title. Neither changes the destination.
+- The subject line normalizes all-caps titles and limits the lead to 70 characters.
 - The fetcher honors `robots.txt`, identifies itself with a contact address,
   limits itself to one request per second per host, and sends conditional-GET
   headers so an ordinary run re-fetches almost nothing.
@@ -210,18 +334,16 @@ everything else here defensible.
 
 ## Scoring, and how it is measured
 
-`--score` sends every item through Claude Haiku 4.5 with structured output — a
-category from a closed enum, a relevance, a promo flag and a gist — and drops
-everything below the threshold before rendering.
+`--score` evaluates eligible candidates in batches of 20. A missing category,
+a promotion flag or relevance below the default 0.45 threshold excludes an
+item. Editor’s picks join after scoring. See the [current prompt](prompts/score.system.md)
+and [response validation](dailydive/score.py).
 
 Notes worth knowing before editing `score.py` or `prompts/score.system.md`:
 
 - **The system prompt is a frozen prefix, marked cacheable.** Interpolating
   anything per-request would invalidate the cache and quietly multiply cost.
-  It does not always *take*, though: at roughly 2,800 tokens the prompt sits
-  under Haiku's 4,096-token cache minimum, and a measured run reported
-  `cache hit 0%`. Read the number in the cost line rather than assuming the
-  marking worked.
+  Check the run’s reported cache hit rate to see whether caching took effect.
 - **The model never writes a URL.** Links are attached from source data on
   either side of the call, so a hallucinated link is unrepresentable rather than
   merely unlikely.
@@ -251,7 +373,7 @@ The file name is a hash of the prompt itself, so it changes exactly when the
 prompt changes and never when it doesn't — nobody has to remember to bump a
 version.
 
-Four versions so far:
+Four historical evaluations are checked into [docs/eval](docs/eval/).
 
 | Prompt | Top 20 | ρ | Leads buried |
 |---|---|---|---|
@@ -260,8 +382,8 @@ Four versions so far:
 | `c2407f69c031` | 19/20 | +0.46 | 9 |
 | `22a65be98aff` | 18/20 | **+0.50** | 8 |
 
-`7a3c49dadcca` is the one that ships, as the best measured. The two after it
-were attempts to fix the same rule, and both were reverted.
+The December update changed the scoring prompt. Its committed hash at PR #23
+was `eb6130611552`. The historical table does not measure the new prompt.
 
 **Most of the differences in that table are within noise.** The fourth run
 showed scoring had never had its temperature pinned. Between two prompts that
@@ -282,33 +404,40 @@ SDK's `extra_body`, proved first on a run that can't publish.
 
 ## Delivery
 
-The page is the canonical artifact; the email is a copy of it. A refused send
-turns the run red but never costs the issue its publication.
+The website and email use the same saved issue. The CLI attempts delivery
+before GitHub commits the generated files and deploys Pages. If a Pages
+deployment fails, [PR #19](https://github.com/MUXWilliams/Daily-Dive/pull/19)
+adds one retry after 60 seconds. If both attempts fail, check the send log
+and the committed issue before taking action. **Redeploy the site** republishes
+the committed files without rebuilding the issue or sending another email.
 
-Sending runs **automatically on the Friday schedule**, alongside scoring. It was
-opt-in until the first send had been proved end to end by hand — an inbox cannot
-be un-sent, so that was worth doing once before letting it run unattended.
+### Credentials
 
-**The run is started from outside GitHub.** GitHub's schedule is best-effort.
-It dropped two of the first three Friday runs, and after that its 10:17 UTC run
-started between 14:27 and 17:00 UTC: four to seven hours late, and later each
-week. So a Cloudflare Worker, `trigger/worker.js`, keeps the clock. At Friday
-7 a.m. Pacific it asks GitHub's API to run the workflow with `automatic` set,
-which behaves exactly like the schedule, and GitHub starts it within seconds.
-Cloudflare's cron is UTC only, so the Worker fires at 14:00 and 15:00 UTC and
-goes ahead on whichever is 7 a.m. in Los Angeles that week. Its
-token can start a workflow and do nothing else. Setup is in
-[trigger/README.md](trigger/README.md).
+Keep values in the service that uses them. GitHub Actions reads
+`ANTHROPIC_API_KEY` for scoring, `YOUTUBE_API_KEY` for videos, `IMAP_USER` and
+`IMAP_PASSWORD` for newsletters, and `BUTTONDOWN_API_KEY` for the mailing list.
+The scheduling Worker has its own `GITHUB_TOKEN` for workflow dispatch.
+Bluesky and Crossref use public endpoints and need no additional credentials.
 
-GitHub's own schedule stays as the fallback, with two attempts: Friday 15:17
-UTC and an 18:47 catch-up. 15:17 UTC is 7:17 a.m. Pacific in winter and 8:17 in
-summer, so even a punctual fallback cannot publish before 7 a.m. In practice
-both arrive hours late. That makes up to three automatic
-runs each Friday, and exactly one builds. Runs queue rather than overlap. A
-guard job ends any automatic run once **this Friday's** issue exists: a page
-dated today or yesterday by UTC. A Pacific Friday spans two UTC dates. Behind
-the guard, an automatic `daily-dive run --weekly` will not email if the `sent`
-table holds an issue dated today or yesterday.
+### Friday schedule and duplicate protection
+
+The [Cloudflare Worker](trigger/worker.js) checks the time in Los Angeles.
+Its two Friday triggers cover daylight saving time. Only the one at 7 a.m.
+Pacific starts [Build issue](.github/workflows/daily.yml) on `main` with `automatic=true`. The time below
+is the scheduled start of processing. Delivery follows the build.
+
+| Trigger | UTC | Pacific standard time | Pacific daylight time |
+|---|---|---|---|
+| Cloudflare primary | 14:00 or 15:00 | 7:00 a.m. | 7:00 a.m. |
+| GitHub backup | 15:17 | 7:17 a.m. | 8:17 a.m. |
+| GitHub catch-up | 18:47 | 10:47 a.m. | 11:47 a.m. |
+
+GitHub schedules can run late. Runs queue behind one another. An automatic
+run skips the build if a dated page exists for today or yesterday in UTC.
+The CLI also checks those dates in the `sent` table before a weekly send.
+These checks cover a Pacific Friday that crosses midnight UTC. See the
+[Worker setup and troubleshooting guide](trigger/README.md) for credentials
+and the midweek self-check.
 
 The rule has been wrong in both directions:
 
@@ -318,23 +447,22 @@ The rule has been wrong in both directions:
   window, so the Worker's 7 a.m. run skipped. The week's issue went out at
   17:44, from a fallback whose window had moved past it.
 
-A **manual dispatch still has to tick `send`**, because a mid-week run by hand
-is almost always a test.
+[PR #17](https://github.com/MUXWilliams/Daily-Dive/pull/17) and
+[PR #18](https://github.com/MUXWilliams/Daily-Dive/pull/18) added and narrowed
+the duplicate-send checks. For a manual preview, leave `automatic` and `send`
+off and follow [the preview procedure](#check-a-friday-issue-without-publishing).
 
-The email opens with the same greeting as the page, from the same code, so the
-two can't drift apart. A test compares them.
+### Recovering from a refused email
 
-**When the provider refuses an email**, the page still publishes, and:
+If the provider refuses delivery, the workflow still attempts to publish the
+page. After deployment it reports the failure.
 
-- the run fails, and opens a GitHub issue naming the blocked phrase and the
-  story it appears in;
+- Check the GitHub issue for the error and any identified phrase or story.
 - **Actions → Resend an issue** sends that week from its saved copy, optionally
   leaving out the story with a given phrase. A first run only previews; sending
-  takes a second run with **send** ticked;
-- the `sent` table records every week that reached inboxes, and a resend refuses
-  any week already in it, so no week can be sent twice;
-- nothing is dropped automatically. Whether a story goes out is the editor's
-  call, not the spam filter's.
+  takes a second run with **send** ticked.
+- The resend command refuses an issue date already recorded in `sent`.
+- The editor decides whether to omit a story. Nothing is dropped automatically.
 
 That came out of 9 October, when Buttondown refused the email over a journal's
 name. It was resent the next day without that story. See
@@ -373,7 +501,13 @@ outlets, once reached the live site.
 
 `seo.py` writes `robots.txt` and `sitemap.xml` on every publishing run,
 generated from `site/issues/index.json` rather than by scanning the output —
-the same sidecar the archive page reads, and the one RSS will read next.
+the same index used by the archive page and the [RSS feed](https://www.theloneaquarist.com/feed.xml).
+
+[PR #12](https://github.com/MUXWilliams/Daily-Dive/pull/12),
+[PR #13](https://github.com/MUXWilliams/Daily-Dive/pull/13) and
+[PR #14](https://github.com/MUXWilliams/Daily-Dive/pull/14) added RSS and
+linked it from signup areas and email. The feed lists up to 20 recent issues.
+Each entry links to a dated issue and includes its size and lead headline.
 
 The sitemap is the part that matters. The dated permalinks are linked from
 exactly one page, `archive.html`, so a crawler that never reaches it never
@@ -403,22 +537,16 @@ not on markup.
 | **v0** ✅ | Pipeline with no AI. Fetch, dedupe, render, full attribution. |
 | **v1** ✅ | Haiku pass scores and categorizes every item. |
 | **v2** ✅ | Picks, archive, Resource section, scoring eval, email delivery, on-site signup, search indexing, email recovery and resend. |
-| **v3** | RSS out. `site/issues/index.json` is already the right shape for it. |
+| **v3** ✅ | Issue RSS, feed links in signup areas and email. |
+| **December 2026** ✅ | Direct source links, headline repair, format icons, Before We Dive In, duplicate-send guards and Pages retry. |
 | **later** | A writing pass with a grounding check — the piece that would teach the most about where these models fail, and the one still unbuilt. |
 
 ## Cost
 
-Actions and Pages are free on a public repo, and Buttondown is free under 100
-subscribers. Scoring is the only line item, at roughly **0.08¢ an item**
-measured, so it scales with the week rather than being a fixed figure. The
-104-item run on 28 August cost about 8¢, and a full 128-item eval pass $0.10.
-
-To date: the `scores` table holds 1,326 verdicts, which at that rate is about
-**$1.03**. That undercounts, because runs before the table existed in
-mid-August aren't in it. The README used to say "comfortably under a dollar",
-which was true until about late September.
-
-`pricing.py` prints the real number on every run, which is the point of it.
+Scoring cost varies with the amount of source text and the response length.
+Opening copy uses the existing scoring request. The December verification run with
+15 candidates reported $0.0157 for one call. [Token accounting](dailydive/pricing.py) prints the estimate for
+each run. Check the workflow summary for actual usage.
 
 ## Reading further
 
