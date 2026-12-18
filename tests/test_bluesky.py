@@ -105,7 +105,7 @@ def test_deduplication_and_delayed_archive(tmp_path, monkeypatch):
 
 def test_scoring_can_repair_a_fragment_without_changing_credit():
     title = "Researchers release coral survey results"
-    verdict = score.ItemScore(uid=ITEM.uid, category=Category.HUSBANDRY,
+    verdict = score.ItemScore(intro_title="", teaser="", uid=ITEM.uid, category=Category.HUSBANDRY,
                               relevance=.8, gist="A survey.", headline=title)
     item, = score.apply_scores([ITEM], {ITEM.uid: verdict})
     assert item.title == title and item.url == POST and item.source_name == ITEM.source_name
