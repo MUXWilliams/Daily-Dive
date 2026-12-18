@@ -1,0 +1,30 @@
+{# Shared by the page and email. Keep layout styles inline for inboxes. #}
+{% from "_format.html.j2" import icon %}
+{% set left = issue.items|length - highlights|length %}
+<div {% if not in_email %}class="opening" {% endif %}style="border-radius:10px;background:#eaf6f8;padding:17px 18px 14px;font-family:'Segoe UI',Helvetica,Arial,sans-serif;word-break:break-word;">
+  <h2 style="color:#103c51;font-size:22px;letter-spacing:-.55px;line-height:1.2;margin:0 0 3px;">Before We Dive In</h2>
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;text-align:left;">
+    {% for story in highlights %}
+    {% set rule = "" if loop.first else "border-top:1px solid #c7e1e6;" %}
+    {% set label = story.item | content_type %}
+    <tr>
+      <td width="32" valign="top" style="{{ rule }}padding:15px 0 12px;color:#245365;">
+        {% if in_email %}
+        <img width="21" height="21" src="{{ brand.SITE_URL }}/assets/formats/{{ label|lower }}.png" alt="{{ label }}" style="display:block;border:0;">
+        {% else %}
+        <span role="img" aria-label="{{ label }}">{{ icon(label, 21) }}</span>
+        {% endif %}
+      </td>
+      <td valign="top" style="{{ rule }}font-family:'Segoe UI',Helvetica,Arial,sans-serif;padding:13px 0 14px;">
+        <a href="{{ story.item.url }}" rel="noopener nofollow external" style="font-size:16px;line-height:1.32;font-weight:700;color:#10577c;text-decoration:underline;text-decoration-color:#8abac8;text-underline-offset:3px;">{{ story.title }}</a>
+        {% if story.teaser %}
+        <div style="margin-top:5px;line-height:1.45;font-size:14px;color:#334f5c;">{{ story.teaser }}</div>
+        {% endif %}
+      </td>
+    </tr>
+    {% endfor %}
+  </table>
+  {% if left %}
+  <div style="border-top:1px solid #c7e1e6;padding-top:11px;font-size:13px;line-height:1.45;color:#385866;"><strong style="color:#10475d;">Plus {{ left }} more {{ 'story' if left == 1 else 'stories' }}</strong>{% if areas %} on {{ areas }}{% endif %}.</div>
+  {% endif %}
+</div>

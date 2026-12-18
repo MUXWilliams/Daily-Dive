@@ -366,34 +366,49 @@ def test_intro_highlights_come_from_the_issue_itself():
     items = [item(url=f"https://a.invalid/{n}", title=f"Story {n}") for n in range(6)]
     issue = Issue(date=datetime(2026, 8, 13, tzinfo=UTC), items=items)
 
-    bullets, plus = render.highlights(issue, limit=4)
-    assert bullets == [f"Story {n}" for n in range(4)]
-    assert plus and plus.startswith("Plus 2 more")
-
-    html = render.render_issue(issue)
-    for line in bullets:
-        assert line in html
-
-
-def test_intro_omits_the_plus_line_when_nothing_is_left_over():
-    items = [item(url=f"https://a.invalid/{n}", title=f"Story {n}") for n in range(3)]
-    issue = Issue(date=datetime(2026, 8, 13, tzinfo=UTC), items=items)
-
-    bullets, plus = render.highlights(issue, limit=4)
-    assert len(bullets) == 3
-    assert plus is None
+    featured, _ = render.highlights(issue)
+    assert [story.item for story in featured] == items[:3]
+    for html in (render.render_issue(issue), render.render_email(issue)):
+        opening = html.split("Before We Dive In")[1].split("Let’s dive")[0]
+        assert "Plus 3 more stories" in opening
+        assert opening.count("<a ") == 3
+        for story in featured:
+            assert story.title in opening and story.item.url in opening
 
 
-def test_intro_plus_line_names_the_remaining_areas():
+def test_intro_handles_short_issues():
+    for n in range(5):
+        issue = _sized_issue(n)
+        for html in (render.render_issue(issue), render.render_email(issue)):
+            assert ("Before We Dive In" in html) == bool(n)
+            assert ("Plus " in html) == (n == 4)
+            if n == 4:
+                assert "Plus 1 more story" in html
+
+
+def test_intro_plus_line_names_only_remaining_areas():
     items = [
-        item(url="https://a.invalid/1", category_hint=Category.INDUSTRY),
-        item(url="https://a.invalid/2", category_hint=Category.INDUSTRY),
-        item(url="https://a.invalid/3", category_hint=Category.COMMUNITY),
-        item(url="https://a.invalid/4", category_hint=Category.WILD_REEFS),
+        item(url=f"https://a.invalid/{i}", category_hint=cat)
+        for i, cat in enumerate([Category.INDUSTRY, Category.INDUSTRY, Category.COMMUNITY,
+                                 Category.WILD_REEFS, Category.COMMUNITY])
     ]
     issue = Issue(date=datetime(2026, 8, 13, tzinfo=UTC), items=items)
-    _, plus = render.highlights(issue, limit=2)
-    assert "community" in plus and "wild reefs" in plus
+    featured, areas = render.highlights(issue)
+    assert [h.item for h in featured] == [items[0], items[2], items[3]]
+    assert areas == "reefkeeping and industry news"
+
+
+def test_intro_keeps_picks_and_uses_safe_fallbacks():
+    pick = item(url="https://a.invalid/pick", extra={"pick":"1", "gist":"First sentence. Second sentence."})
+    lead = item(url="https://a.invalid/lead", extra={"relevance":"0.99",
+                "intro_title":"An opening <title>", "teaser":"A teaser & context."})
+    issue = Issue(date=pick.published_at, items=[lead, pick])
+    for html in (render.render_issue(issue), render.render_email(issue)):
+        opening = html.split("Before We Dive In")[1].split("Let’s dive")[0]
+        assert opening.index(pick.url) < opening.index(lead.url)
+        assert "First sentence." in opening and "Second sentence." not in opening
+        assert "An opening &lt;title&gt;" in opening and "A teaser &amp; context." in opening
+        assert "Second sentence." in html
 
 
 def test_empty_issue_shows_no_intro():
@@ -2182,12 +2197,13 @@ def test_resource_keywords_match_words_not_substrings():
         assert render.RESOURCE_WORDS.search(hit), hit
 
 
-def test_the_resource_video_appears_exactly_once_on_the_page():
+def test_the_resource_video_appears_once_in_the_body_and_once_in_the_intro():
     """It is promoted out of its category, not copied into a second section."""
     howto = video("bbb", "How to dose alkalinity", "0.60")
     issue = Issue(date=datetime(2026, 8, 15, tzinfo=UTC), items=[video("aaa", "Reef tour", "0.9"), howto])
     html = render.render_issue(issue)
-    assert html.count("watch?v=bbb") == 1
+    assert html.split("</section>", 1)[1].count("watch?v=bbb") == 1
+    assert html.split("</section>", 1)[0].count("watch?v=bbb") == 1
     assert "<span>Resource</span>" in html
 
 
@@ -3293,7 +3309,7 @@ def test_the_tempo_line_renders_above_the_highlights():
     """It belongs with the greeting, not with the bullets."""
     html = render.render_issue(_sized_issue(40))
     assert 'class="tempo"' in html
-    assert html.index('class="tempo"') < html.index('class="lead-in"')
+    assert html.index('class="tempo"') < html.index("Before We Dive In")
 
     ordinary = render.render_issue(_sized_issue(20))
     assert 'class="tempo"' not in ordinary
@@ -3319,11 +3335,11 @@ def test_the_email_greets_the_reader_like_the_page_does():
     person behind this were the ones seeing no person at all."""
     html = render.render_email(_sized_issue(20))
 
-    assert f"Howdy, it's {brand.EDITOR} again." in html
+    assert f"Howdy, it’s {brand.EDITOR} again." in html
     assert brand.AUDIENCE in html
     assert "welcome back to" in html
     # Above the bullets, as on the page.
-    assert html.index("Howdy") < html.index("This week")
+    assert html.index("Howdy") < html.index("Before We Dive In")
 
 
 def test_the_email_carries_the_tempo_line_on_the_same_weeks_the_page_does():
@@ -3337,14 +3353,14 @@ def test_the_email_carries_the_tempo_line_on_the_same_weeks_the_page_does():
             assert "font-style:italic" not in html, f"{n} items"
         else:
             assert line in html, f"{n} items"
-            assert html.index(line) < html.index("This week")
+            assert html.index(line) < html.index("Before We Dive In")
 
 
 def test_the_email_intro_is_inlined_like_everything_else():
     """A class attribute here would be styled by a <style> block that Gmail can
     strip outright, and the greeting would arrive as unstyled text."""
     html = render.render_email(_sized_issue(34))
-    intro = html[html.index("Howdy"):html.index("This week")]
+    intro = html[html.index("Howdy"):html.index("Before We Dive In")]
     assert "class=" not in intro
     assert "style=" in intro
     # Literal hex, never a CSS variable — email has no var().
@@ -3360,10 +3376,10 @@ def test_the_page_and_the_email_greet_the_reader_identically():
 
     def greeting(html: str) -> str:
         start = html.index("Happy ")
-        return " ".join(html[start:html.index(".", start) + 1].split())
+        return " ".join(html[start:html.index("!", start) + 1].split())
 
     assert greeting(render.render_issue(issue)) == greeting(render.render_email(issue))
-    assert f"welcome back to my {brand.PUBLICATION}." in render.render_issue(issue)
+    assert f"welcome back to my {brand.PUBLICATION}!" in render.render_issue(issue)
 
 
 def test_the_catch_up_run_cannot_publish_a_second_issue():

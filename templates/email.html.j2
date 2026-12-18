@@ -96,8 +96,8 @@
       ordinary week by design — see render.tempo. -#}
   {% if issue.items %}
   <tr><td style="padding:16px 22px 0; font-family:{{ FONT }}; font-size:15px; line-height:1.6; color:{{ INK }};">
-    <p style="margin:0 0 10px;">Howdy, it's {{ brand.EDITOR }} again.</p>
-    <p style="margin:0;">Happy {{ issue.date | datefmt('weekday') }}, {{ brand.AUDIENCE }}, and welcome back to my {{ brand.PUBLICATION }}.</p>
+    <p style="margin:0 0 10px;">Howdy, it’s {{ brand.EDITOR }} again.</p>
+    <p style="margin:0;">Happy {{ issue.date | datefmt('weekday') }}, {{ brand.AUDIENCE }}, and welcome back to my {{ brand.PUBLICATION }}!</p>
     {%- if tempo %}
     <p style="margin:10px 0 0; font-style:italic; color:{{ SOFT }};">{{ tempo }}</p>
     {%- endif %}
@@ -107,21 +107,14 @@
   {# ---------------------------------------------------------- highlights #}
   {% if highlights %}
   <tr><td style="padding:16px 22px 0; font-family:{{ FONT }}; font-size:15px; line-height:1.5; color:{{ INK }};">
-    <strong style="font-size:13px; letter-spacing:.06em; text-transform:uppercase; color:{{ FAINT }};">This week</strong>
-    <ul style="margin:8px 0 0; padding:0 0 0 20px;">
-      {% for line in highlights %}
-      <li style="margin:0 0 5px; color:{{ SOFT }};">{{ line }}</li>
-      {% endfor %}
-      {% if highlights_plus %}
-      <li style="margin:0; color:{{ FAINT }};">{{ highlights_plus }}</li>
-      {% endif %}
-    </ul>
+    {% set in_email = true %}
+    {% include "_opening.html.j2" %}
   </td></tr>
   {% endif %}
 
   {%- if issue.items %}
   <tr><td style="padding:14px 22px 0; font-family:{{ FONT }}; font-size:15px; line-height:1.6; color:{{ INK }};">
-    Let's <em>dive</em> into the news touching our hobby&hellip;
+    Let’s dive into the rest of this week’s news.
   </td></tr>
   {%- endif %}
 

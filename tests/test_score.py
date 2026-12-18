@@ -290,3 +290,22 @@ def test_prompt_asks_for_two_sentences_within_the_enforced_cap():
     prompt = score_mod.load_system_prompt()
     assert "two sentences" in prompt
     assert str(score_mod.GIST_MAX_WORDS) in prompt
+
+
+def test_opening_copy_preserves_full_title_and_gist():
+    it = item("one", raw_text="A coral survey involved 24 divers.")
+    verdict = score(it.uid, intro_title="How divers survey coral reefs",
+                    teaser="The team recruited 24 divers.", gist="Full summary.")
+    result, = apply_scores([it], {it.uid: verdict})
+    assert result.title == it.title and result.extra["gist"] == verdict.gist
+    assert result.extra["intro_title"] == verdict.intro_title
+    assert result.extra["teaser"] == verdict.teaser
+
+
+@pytest.mark.parametrize("bad", ["They counted 43 new species.", "Open this https://bad.example now.",
+                                 " ".join(["word"] * 27) + ".", "Unfinished"])
+def test_bad_opening_copy_falls_back_without_dropping_story(bad):
+    it = item("one")
+    verdict = score(it.uid, intro_title="Bad <html> title here", teaser=bad)
+    result, = apply_scores([it], {it.uid: verdict})
+    assert "intro_title" not in result.extra and "teaser" not in result.extra

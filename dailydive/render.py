@@ -11,12 +11,13 @@ import re
 import struct
 from datetime import datetime
 from pathlib import Path
+from typing import NamedTuple
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 from . import brand
 from .formats import content_type
-from .models import Category, Issue, assert_attributable
+from .models import Category, Issue, Item, assert_attributable
 
 TEMPLATE_DIR = Path(__file__).resolve().parent.parent / "templates"
 
@@ -107,31 +108,49 @@ def tempo(issue: Issue) -> str | None:
     return bank[issue.date.isocalendar()[1] % len(bank)]
 
 
-def highlights(issue: Issue, limit: int = 4) -> tuple[list[str], str | None]:
-    """The morning's headline bullets, plus a line covering the remainder.
+class Highlight(NamedTuple):
+    item: Item
+    title: str
+    teaser: str
 
-    Derived from the ranked items rather than written separately, so the intro
-    can never advertise a story the issue doesn't contain. Items arrive sorted
-    by relevance from the scoring pass; without scores this falls back to
-    document order, which is the source feeds' own ordering.
-    """
-    if not issue.items:
-        return [], None
 
-    top = issue.items[:limit]
-    rest = issue.items[limit:]
+def _highlight(item: Item) -> Highlight:
+    title = item.extra.get("intro_title") or item.title
+    teaser = item.extra.get("teaser")
+    if not teaser:
+        # Editor's picks and earlier issues have no dedicated opening copy.
+        gist = item.extra.get("gist", "").strip()
+        teaser = re.split(r"(?<=[!?])\s+|(?<!\b[A-Z]\.)(?<!Dr\.)(?<=\.)\s+(?=[A-Z])", gist, maxsplit=1)[0]
+    return Highlight(item, title, teaser if teaser != title else "")
 
-    plus = None
-    if rest:
-        areas = []
-        for item in rest:
-            name = item.category_hint.value if item.category_hint else "more"
-            if name not in areas:
-                areas.append(name)
-        listed = ", ".join(a.lower() for a in areas[:3])
-        plus = f"Plus {len(rest)} more across {listed}"
 
-    return [i.title for i in top], plus
+def highlights(issue: Issue, limit: int = 3) -> tuple[list[Highlight], str]:
+    """Keep picks first. Give new subjects and formats a small edge in close calls."""
+    remaining = list(issue.items)
+    featured = []
+    topics, formats = set(), set()
+
+    def priority(item: Item):
+        kind = content_type(item)
+        bonus = .03 * (item.category_hint not in topics) + .03 * (kind not in formats)
+        return bool(item.extra.get("pick")), round(_relevance(item) + bonus, 4), kind == "Video"
+
+    while remaining and len(featured) < limit:
+        story = max(remaining, key=priority)
+        remaining.remove(story)
+        topics.add(story.category_hint)
+        formats.add(content_type(story))
+        featured.append(_highlight(story))
+
+    names = {
+        Category.COMMUNITY: "reefkeeping", Category.INDUSTRY: "industry news",
+        Category.LIVESTOCK: "livestock", Category.HUSBANDRY: "science",
+        Category.WILD_REEFS: "wild reefs", Category.EVENTS: "events",
+    }
+    areas = [name for cat, name in names.items() if any(i.category_hint == cat for i in remaining)]
+    if len(areas) > 1:
+        areas = [", ".join(areas[:-1]), areas[-1]]
+    return featured, " and ".join(areas)
 
 
 def _datefmt(dt: datetime, style: str = "long") -> str:
@@ -338,7 +357,7 @@ def render_issue(
     env.filters["runtime"] = _runtime
     env.filters["content_type"] = content_type
     template = env.get_template("issue.html.j2")
-    bullets, plus = highlights(issue)
+    featured, areas = highlights(issue)
     resource = pick_resource(issue)
     return template.render(
         issue=issue,
@@ -352,8 +371,8 @@ def render_issue(
         header_width=header[1] if header else None,
         header_height=header[2] if header else None,
         brand=brand,
-        highlights=bullets,
-        highlights_plus=plus,
+        highlights=featured,
+        areas=areas,
         tempo=tempo(issue),
         canonical_path=canonical_path,
         archive_href=archive_href,
@@ -451,7 +470,7 @@ def render_email(
     env.filters["datefmt"] = _datefmt
     env.filters["runtime"] = _runtime
     env.filters["content_type"] = content_type
-    bullets, plus = highlights(issue)
+    featured, areas = highlights(issue)
     resource = pick_resource(issue)
     return env.get_template("email.html.j2").render(
         issue=issue,
@@ -459,8 +478,8 @@ def render_email(
         resource=resource,
         thumb=thumb_url,
         brand=brand,
-        highlights=bullets,
-        highlights_plus=plus,
+        highlights=featured,
+        areas=areas,
         tempo=tempo(issue),
         preheader=og_description(issue),
     )

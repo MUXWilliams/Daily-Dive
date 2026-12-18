@@ -7,8 +7,8 @@
   'Discussion': 'M17 13a3 3 0 0 1-3 3H9l-5 4v-5a3 3 0 0 1-2-3V7a3 3 0 0 1 3-3h9a3 3 0 0 1 3 3ZM6 9h7M6 12h4M20 8q2 0 2 3v10l-4-3h-4',
   'Guide': 'M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5Q17 3 12 6v14M5 9l4 1m6 0 4-1',
 } %}
-{% macro icon(label) -%}
-<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="{{ paths[label] }}"/></svg>
+{% macro icon(label, size=16) -%}
+<svg aria-hidden="true" width="{{ size }}" height="{{ size }}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="{{ paths[label] }}"/></svg>
 {%- endmacro %}
 {% macro web(label) -%}
 <span class="format">{{ icon(label) }}{{ label }}</span>

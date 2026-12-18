@@ -62,6 +62,11 @@ picks → collapse → resource → render → commit → deploy → send`
   Evidence can be a Crossref record, link preview or just the post. No page
   scraping. Keep the RSS post on failure. Stage both identities for the normal
   successful archive write. Offline runs never do these lookups.
+- **Before We Dive In** uses the same _opening.html.j2 for web and email.
+  The score pass supplies short intro_title and teaser fields. Fall back to
+  the full title and first gist sentence. Pick up to three stories with editor
+  picks first. Each new format and topic receives a 0.03 relevance bonus
+  for this selection only. Keep all stories in the issue body.
 - **`score.py` + `prompts/score.system.md`** — one Haiku pass over every item,
   batched. Assigns a category, a 0–1 relevance, a promo flag and a ≤40-word
   gist, with an optional headline repair. Below `DEFAULT_THRESHOLD` (0.45) is dropped. Costs about 3c a run; total
