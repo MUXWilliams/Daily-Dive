@@ -69,8 +69,10 @@ class ItemScore(BaseModel):
     # omitted field was legal. Requiring it makes the schema do the asking.
     gist: str
     headline: str | None = None
-    intro_title: str | None = None
-    teaser: str | None = None
+    # Require an explicit answer. The first live batch omitted both optional
+    # fields for every kept story. Empty strings request the safe fallback.
+    intro_title: str
+    teaser: str
     beat: IndustryBeat | None = None
 
 

@@ -53,7 +53,7 @@ class FakeClient:
 
 
 def score(uid: str, **kw) -> ItemScore:
-    defaults = dict(uid=uid, category=Category.INDUSTRY, relevance=0.8, is_promo=False, gist="g")
+    defaults = dict(uid=uid, intro_title="", teaser="", category=Category.INDUSTRY, relevance=0.8, is_promo=False, gist="g")
     return ItemScore(**{**defaults, **kw})
 
 
@@ -309,3 +309,8 @@ def test_bad_opening_copy_falls_back_without_dropping_story(bad):
     verdict = score(it.uid, intro_title="Bad <html> title here", teaser=bad)
     result, = apply_scores([it], {it.uid: verdict})
     assert "intro_title" not in result.extra and "teaser" not in result.extra
+
+
+def test_live_scoring_schema_requires_opening_copy():
+    schema = ScoreBatch.model_json_schema()
+    assert {"intro_title", "teaser"} <= set(schema["$defs"]["ItemScore"]["required"])

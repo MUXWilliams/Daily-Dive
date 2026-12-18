@@ -547,7 +547,7 @@ def test_scoring_requires_a_gist():
     from dailydive.score import ItemScore
 
     with pytest.raises(ValidationError):
-        ItemScore(uid="x", relevance=0.9)
+        ItemScore(intro_title="", teaser="", uid="x", relevance=0.9)
 
 
 def test_volume_report_counts_each_window_per_outlet():
@@ -1631,7 +1631,7 @@ def test_a_community_source_overrides_the_models_category():
     from dailydive.score import ItemScore, apply_scores
 
     vid = item(url="https://youtube.invalid/watch?v=1", source_id="yt-brs")
-    scored = {vid.uid: ItemScore(uid=vid.uid, relevance=0.8, category=Category.HUSBANDRY,
+    scored = {vid.uid: ItemScore(intro_title="", teaser="", uid=vid.uid, relevance=0.8, category=Category.HUSBANDRY,
                                  is_promo=False, gist="A tank tour that mentions alkalinity.")}
     out = apply_scores([vid], scored, community_sources=frozenset({"yt-brs"}))
     assert out[0].category_hint is Category.COMMUNITY
@@ -1641,7 +1641,7 @@ def test_a_non_community_source_keeps_the_models_category():
     from dailydive.score import ItemScore, apply_scores
 
     art = item(url="https://reefbuilders.invalid/a", source_id="reefbuilders")
-    scored = {art.uid: ItemScore(uid=art.uid, relevance=0.8, category=Category.HUSBANDRY,
+    scored = {art.uid: ItemScore(intro_title="", teaser="", uid=art.uid, relevance=0.8, category=Category.HUSBANDRY,
                                  is_promo=False, gist="A husbandry article.")}
     out = apply_scores([art], scored, community_sources=frozenset({"yt-brs"}))
     assert out[0].category_hint is Category.HUSBANDRY
@@ -2405,8 +2405,8 @@ def test_scores_round_trip_including_the_ones_below_threshold(tmp_path):
     from dailydive.score import ItemScore
 
     scores = {
-        "kept": ItemScore(uid="kept", category=Category.HUSBANDRY, relevance=0.9, gist="g"),
-        "dropped": ItemScore(uid="dropped", category=None, relevance=0.1, gist="g"),
+        "kept": ItemScore(intro_title="", teaser="", uid="kept", category=Category.HUSBANDRY, relevance=0.9, gist="g"),
+        "dropped": ItemScore(intro_title="", teaser="", uid="dropped", category=None, relevance=0.1, gist="g"),
     }
     db = tmp_path / "db.sqlite3"
     with store.connect(db) as conn:
@@ -2551,7 +2551,7 @@ def test_stored_and_fresh_scores_are_interchangeable(tmp_path):
     from dailydive import eval as eval_mod
     from dailydive.score import ItemScore
 
-    fresh = ItemScore(uid="u", category=Category.HUSBANDRY, relevance=0.7, gist="g")
+    fresh = ItemScore(intro_title="", teaser="", uid="u", category=Category.HUSBANDRY, relevance=0.7, gist="g")
     with store.connect(tmp_path / "db.sqlite3") as conn:
         store.record_scores(conn, {"u": fresh}, prompt_hash="p", model="m")
         stored = store.scores_for(conn, prompt_hash="p", model="m")["u"]
