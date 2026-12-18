@@ -552,7 +552,8 @@ each run. Check the workflow summary for actual usage.
 
 | | |
 |---|---|
-| Session briefing | [`CLAUDE.md`](CLAUDE.md) — read this first if you are picking the project up |
+| Shared contributor instructions | [`AGENTS.md`](AGENTS.md) covers editorial rules, development, previews and release safeguards |
+| Claude Code | [`CLAUDE.md`](CLAUDE.md) imports the shared instructions and points to project skills |
 | What it teaches | [`docs/learning.md`](docs/learning.md) — what building this demonstrated about AI systems, including what went wrong |
 | Submitting a pick | [`docs/picks.md`](docs/picks.md) — the form, the GitHub issue, and how it reaches the page |
 | Delivery reasoning | [`docs/delivery.md`](docs/delivery.md) |

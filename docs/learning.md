@@ -81,10 +81,9 @@ place the name exists.
 
 ### Context is not memory
 
-`CLAUDE.md` exists because a chat window is not durable state. It carries the
-hard rules, the pipeline, the conventions and the open threads, and two tests
-keep it honest: one asserts the rules are actually named in it, the other walks
-every file path it references and fails if one has moved. A briefing that has
+[AGENTS.md](../AGENTS.md) carries the shared rules, pipeline, conventions
+and open questions. [CLAUDE.md](../CLAUDE.md) imports it for Claude Code.
+Tests check the six safeguards, the import and the local file references. A briefing that has
 quietly gone stale is worse than no briefing, because it spends trust before the
 reader finds out.
 
@@ -168,8 +167,8 @@ any good.**
 
 That distinction — correctness versus quality — is the central one in applied AI
 work, and this project currently lives entirely on one side of it. The bridge
-rule sits in `CLAUDE.md` as an open thread for exactly this reason: it has faced
-a six-item run and there is no way to know whether it holds at scale.
+rule remains an [open question](../AGENTS.md#open-questions). A successful
+build alone cannot tell us whether it holds at scale.
 
 ### No model has ever been compared against another
 

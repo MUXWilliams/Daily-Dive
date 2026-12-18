@@ -2090,9 +2090,8 @@ def test_the_preview_carries_the_same_chrome_as_a_real_front_page(tmp_path):
 # ------------------------------------------------------------ session briefing
 
 def test_the_briefing_names_the_rules_that_must_not_be_broken():
-    """CLAUDE.md is what a fresh session reads instead of a chat history. If a
-    hard-won invariant isn't in it, the next session doesn't know it exists."""
-    brief = Path("CLAUDE.md").read_text(encoding="utf-8")
+    """Both agents should get these safeguards from the shared instructions."""
+    brief = Path("AGENTS.md").read_text(encoding="utf-8")
     for rule in [
         "credits and links its source",       # attribution
         "never forge a User-Agent",           # how blocked sources are handled
@@ -2104,10 +2103,19 @@ def test_the_briefing_names_the_rules_that_must_not_be_broken():
         assert rule in brief, rule
 
 
-def test_the_briefing_points_at_files_that_exist():
-    """A briefing that sends the next session to a moved file is worse than
-    none — it spends their trust before they find out."""
-    brief = Path("CLAUDE.md").read_text(encoding="utf-8")
+def test_claude_imports_the_shared_instructions():
+    lines = Path("CLAUDE.md").read_text(encoding="utf-8").splitlines()
+    assert lines[0] == "@AGENTS.md"
+
+
+@pytest.mark.parametrize("filename", ["AGENTS.md", "CLAUDE.md"])
+def test_the_briefing_points_at_files_that_exist(filename):
+    """Check both Markdown links and paths written as inline code."""
+    brief = Path(filename).read_text(encoding="utf-8")
+    for link in re.findall(r"\]\(([^)]+)\)", brief):
+        path = link.split("#", 1)[0]
+        if path and "://" not in path:
+            assert Path(path).exists(), path
     for path in re.findall(r"`([a-zA-Z0-9_./-]+\.(?:py|md|toml|yml|json|sqlite3))`", brief):
         candidate = Path(path)
         if candidate.suffix == ".sqlite3":
@@ -2933,7 +2941,7 @@ def test_the_readme_names_the_current_publication():
 
 def test_the_readme_points_at_files_that_exist():
     """A front page that links to a moved file spends a reader's trust before
-    they find out — the same test CLAUDE.md already has."""
+    they find out — the same check used for the contributor instructions."""
     readme = Path("README.md").read_text(encoding="utf-8")
     for path in re.findall(r"\]\(([a-zA-Z0-9_./-]+\.(?:py|md|toml|yml|json|html))\)", readme):
         assert Path(path).exists(), path

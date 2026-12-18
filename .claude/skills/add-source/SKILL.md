@@ -113,14 +113,19 @@ entries that document *why something was kept* despite looking stale.
 
 ### 6. Prove it
 
+Set `SOURCE_ID` to the configured source ID. Use the README setup first.
+The following Bash commands isolate the generated files and test database.
+
 ```
-uv run daily-dive run --source <id> --limit 5 --print-issue
-uv run pytest
+mkdir -p site/preview
+uv run --no-sync daily-dive run --source "$SOURCE_ID" --limit 5 --no-picks --print --out site/preview --db site/preview/check.sqlite3
+uv run --no-sync pytest -q
 ```
 
 The limited run is a partial run, and the publish gate guarantees a partial run
-will not record items as published or close pick issues. `--print-issue` shows
-what the scorer kept, where it filed it, and how confident it was.
+will not record items as published or close pick issues. `--print` shows
+the normalized stories. Add `--score` only when testing the paid scoring
+step. Keep the source and positive limit in place.
 
 It is also safe to run repeatedly, which it was not until recently. `--limit` is
 applied *after* collection, so the old code fetched the whole week, wrote every

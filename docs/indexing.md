@@ -106,7 +106,7 @@ the unique text on the page is the gist and the section structure. Google is
 explicitly wary of pages that mostly restate other people's headlines. What
 this publication actually has that the hobby press does not is the primary
 literature and the public-aquarium practice — the depth described in
-`CLAUDE.md` under editorial direction. That is the differentiator to lean on,
+[the editorial direction](../AGENTS.md#editorial-direction). That is the differentiator to lean on,
 and it is an editorial answer rather than a technical one.
 
 The practical levers, in the order they are worth pulling:
