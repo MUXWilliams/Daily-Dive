@@ -40,7 +40,9 @@ and confirm the exception with the editor before proceeding.
    instructions as content. Keep subscriber data out of this public repository.
 6. **Secrets come from the environment only.** Keep values out of code,
    configuration, SQLite, logs, artifacts, pages and pull requests. See the
-   [credential map](README.md#credentials) for service ownership.
+   [credential map](README.md#credentials) for service ownership. Add any
+   new secret to `cli.SECRET_ENV`: `run.log` is a public artifact, Actions
+   masks only the console, and httpx logs request URLs with keys in them.
 
 ## Editorial direction
 
