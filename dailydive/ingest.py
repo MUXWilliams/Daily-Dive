@@ -42,9 +42,59 @@ class MissingCredential(RuntimeError):
     """A source needs an API key that isn't in the environment."""
 
 
+def _retry_wait(resp: httpx.Response) -> float | None:
+    """Seconds to wait before one retry, or None if this answer is final."""
+    if resp.status_code not in RETRY_STATUSES:
+        return None
+    header = resp.headers.get("Retry-After", "").strip()
+    if not header:
+        return RETRY_DEFAULT_WAIT
+    try:
+        wait = float(header)
+    except ValueError:
+        # An HTTP-date. Rare from APIs, and parsing it buys little: wait the
+        # default once rather than guessing at a clock we do not share.
+        return RETRY_DEFAULT_WAIT
+    return wait if 0 <= wait <= RETRY_MAX_WAIT else None
+
+
+def _redacted_status_error(
+    resp: httpx.Response, shown_url: str
+) -> httpx.HTTPStatusError:
+    """The usual status error, naming the un-keyed URL.
+
+    httpx's own message quotes the request URL, and the request URL carries
+    the API key. That message is logged, tee'd into run.log, uploaded as an
+    artifact and now written into a GitHub issue; Actions masks secrets in the
+    console but not inside a file the run wrote.
+    """
+    kind = "Client" if resp.status_code < 500 else "Server"
+    message = f"{kind} error '{resp.status_code} {resp.reason_phrase}' for url '{shown_url}'"
+    return httpx.HTTPStatusError(message, request=resp.request, response=resp)
+
+
 # env var -> the source types that need it. Keys are read at request time and
 # never written to sources.toml, the database, or a log line.
 API_KEY_ENV = {SourceType.YOUTUBE_API: "YOUTUBE_API_KEY"}
+
+# Keys that raise a quota rather than unlock the API. OpenAlex has required a
+# key since 2026-02-13 and answers keyless callers from a small shared budget.
+# On 2026-12-11 both OpenAlex queries got 429 Too Many Requests, the run stayed
+# green, and the issue went out with no papers in it. Optional, unlike
+# YouTube's, so a missing secret degrades to the old keyless request instead of
+# costing the Research section outright.
+#
+# env var, query parameter. Sent only on the outbound request, like the
+# YouTube key: never in sources.toml, the cache table, or a log line.
+OPTIONAL_API_KEY_ENV = {SourceType.OPENALEX: ("OPENALEX_API_KEY", "api_key")}
+
+# One polite second attempt when a host says "slow down". A 429 or 503 that
+# names a short wait is a rate limit, not an outage, and waiting as asked is
+# what respecting the limit means. A longer wait than this is a quota that a
+# few seconds will not fix, so the source fails and the alert says so.
+RETRY_STATUSES = frozenset({429, 503})
+RETRY_DEFAULT_WAIT = 10.0
+RETRY_MAX_WAIT = 60.0
 
 # The mailbox account. The address is not a secret — it is the one printed on
 # the about page — but the app password is, and it only ever comes from here.
@@ -159,13 +209,20 @@ class Fetcher:
         file, the cache table, or a log message — only the outbound request.
         """
         url = source.url if url is None else url
+        joiner = "&" if "?" in url else "?"
+        if source.type in OPTIONAL_API_KEY_ENV:
+            env_var, param = OPTIONAL_API_KEY_ENV[source.type]
+            key = os.environ.get(env_var, "").strip()
+            if not key:
+                log.warning("%s: no %s — asking keylessly, which may be refused", source.id, env_var)
+                return url
+            return f"{url}{joiner}{param}={key}"
         env_var = API_KEY_ENV.get(source.type)
         if env_var is None:
             return url
         key = os.environ.get(env_var, "").strip()
         if not key:
             raise MissingCredential(f"{source.id} needs {env_var} in the environment")
-        joiner = "&" if "?" in url else "?"
         return f"{url}{joiner}key={key}"
 
     def fetch(self, source: Source, conn: sqlite3.Connection) -> FetchResult:
@@ -183,12 +240,22 @@ class Fetcher:
         request_url = self._authorize(source, resolved)
         self._throttle(urlsplit(resolved).netloc)
         resp = self._client.get(request_url, headers=headers)
+        wait = _retry_wait(resp)
+        if wait is not None:
+            log.warning(
+                "%s answered %d — waiting %.0fs and asking once more",
+                source.id, resp.status_code, wait,
+            )
+            time.sleep(wait)
+            self._throttle(urlsplit(resolved).netloc)
+            resp = self._client.get(request_url, headers=headers)
 
         if resp.status_code == 304:
             log.info("%s unchanged (304)", source.id)
             return FetchResult(source=source, body=None, status=304, from_cache=True)
 
-        resp.raise_for_status()
+        if not resp.is_success:
+            raise _redacted_status_error(resp, resolved)
         # Buffered, not written. An ETag saved here means "we have already seen
         # this version", and a run that fetches and then fails has not seen it
         # in any sense that matters — the next run would be answered 304 with

@@ -24,3 +24,4 @@ site/preview/
 # from "the issue failed". Never committed — they describe one run, not state.
 .run-built
 .send-failed
+.sources-failed

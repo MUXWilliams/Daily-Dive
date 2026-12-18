@@ -447,8 +447,11 @@ category_hint = "Husbandry & Science"
 # is_oa:true is editorial, not technical: a citation the reader cannot open is
 # not worth much, so this asks only for papers they can actually read.
 #
-# The mailto is OpenAlex's documented request — it puts us in their polite
-# pool. It is the public contact address, the same one on the about page.
+# The mailto is the public contact address, the same one on the about page.
+# It used to buy the "polite pool"; since 2026-02-13 OpenAlex wants an API
+# key instead, and keyless requests share a small budget. On 2026-12-11 both
+# queries got 429 and the issue had no papers. The key is OPENALEX_API_KEY,
+# appended at request time by ingest — never written here.
 #
 # Probed empty, recorded so nobody adds it: title_and_abstract.search:
 # "public aquarium" matches nothing at all, and "reef aquarium" likewise. The
