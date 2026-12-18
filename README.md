@@ -545,7 +545,7 @@ not on markup.
 | **v1** ✅ | Haiku pass scores and categorizes every item. |
 | **v2** ✅ | Picks, archive, Resource section, scoring eval, email delivery, on-site signup, search indexing, email recovery and resend. |
 | **v3** ✅ | Issue RSS, feed links in signup areas and email. |
-| **December 2026** ✅ | Direct source links, headline repair, format icons, Before We Dive In, duplicate-send guards and Pages retry. |
+| **December 2026** ✅ | Direct source links, headline repair, format icons, Before We Dive In, duplicate-send guards and Pages retry. OpenAlex API key, one retry on 429/503, a GitHub issue for sources that fail on a publishing run, and secrets blanked from logs. |
 | **later** | A writing pass with a grounding check — the piece that would teach the most about where these models fail, and the one still unbuilt. |
 
 ## Cost
