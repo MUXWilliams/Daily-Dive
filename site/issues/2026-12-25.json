@@ -1,0 +1,451 @@
+{
+ "date": "2026-12-25T15:03:19.321283Z",
+ "items": [
+  {
+   "source_id": "openalex-reef-fish",
+   "source_name": "Journal of Applied Veterinary Sciences",
+   "title": "Brooklynellosis, an emerging threat to worldwide warmwater offshore mariculture: Epidemiology, pathology, diagnosis and treatment",
+   "url": "https://doi.org/10.21608/javs.2026.550410.2133",
+   "published_at": "2026-12-21T00:00:00Z",
+   "author": "Alaa Eldin Eissa et al.",
+   "raw_text": "Brooklynella hostilis is an emerging, highly destructive ciliate parasite affecting warmwater offshore mariculture, causing rapid epizootics through direct transmission, particularly in high-density, warm-water environments. The parasite causes severe gill damage, increased mucus secretion, swelling of branchial filaments, as well as massive dermal ulceration, triggering fatal respiratory and osmoregulatory failure with a high likelihood of mass kills within a few days. Although the parasite is non-host-specific, it primarily impacts high-value warm-water mariculture species, including groupers, seabreams, and snappers. In the ornamental marine world, reef fish such as clownfish, angelfish, tangs, seahorses, and pipefish are considered the most susceptible species. Gill impression smears can be a helpful, rapid, quantitative diagnostic tool in which the Brooklynella trophozoite count per microscopic field can be used as a scoring system to determine the severity of the disease, while histopathology can be used as a supportive qualitative diagnostic technique to track disease progression and determine the resultant type of tissue damage. Treatment of Brooklynellosis is relatively impractical in offshore cages due to the difficulties and high manpower required to install tarpaulin for effective application of chemicals such as formalin, peracetic acid, and hydrogen peroxide. However, chemical treatment, besides freshwater treatment, can be quite effective if therapeutic intervention is achieved at the very early stage of the disease cycle in an infected aquarium.",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "venue": "Journal of Applied Veterinary Sciences",
+    "section": "Journal",
+    "doi": "https://doi.org/10.21608/javs.2026.550410.2133",
+    "intro_title": "Brooklynella parasite outbreak threat to warm-water farms",
+    "teaser": "A deadly ciliate parasite causes rapid mass kills in warm-water fish farms, raising quarantine concerns for home and public aquariums.",
+    "relevance": "0.90"
+   }
+  },
+  {
+   "source_id": "reefbuilders",
+   "source_name": "Reef Builders",
+   "title": "World’s First Alfiani Flasher Wrasse Collected in Indonesia",
+   "url": "https://reefbuilders.com/2026/12/24/worlds-first-alfiani-flasher-wrasse-collected-in-indonesia/",
+   "published_at": "2026-12-24T14:30:00Z",
+   "author": "Guest Writer",
+   "raw_text": "Rare wrasse lovers, rejoice! Ever since its description in 2016, Alfian&#8217;s Flasher Wrasse, Paracheilinus alfinai, has been the fish we could only dream about. It&#8217;s a small slice of rainbow and for a decade it has lived only on our screens and in the pages of our books. Nobody had one, nobody offered one, and&#8230; Source",
+   "category_hint": "Livestock & Corals",
+   "extra": {
+    "intro_title": "Alfiani Flasher Wrasse first collected",
+    "teaser": "Ten years after its scientific description, Alfiani's Flasher Wrasse has entered aquarium trade for the first time.",
+    "gist": "Paracheilinus alfinai, described in 2016, has been collected for the first time in Indonesia and is now entering the aquarium trade. A species kept only in published accounts until now becomes available to aquarists.",
+    "relevance": "0.80"
+   }
+  },
+  {
+   "source_id": "scripps-bsky",
+   "source_name": "scripps.ucsd.edu",
+   "title": "🌡️ 🌊 The network of robotic oceangoing floats known as Argo reported that November ocean temperatures were…",
+   "url": "https://scripps.ucsd.edu/news/global-robotic-network-reports-record-breaking-heat-below-ocean-surface",
+   "published_at": "2026-12-22T20:18:00Z",
+   "author": null,
+   "raw_text": "Post: 🌡️ 🌊 The network of robotic oceangoing floats known as Argo reported that November ocean temperatures were more than 16°F above normal in the pool of Pacific Ocean water that heats up during El Niño events. Learn more:",
+   "category_hint": "Wild Reefs",
+   "extra": {
+    "discovered_via": "https://bsky.app/profile/scrippsocean.bsky.social/post/3n5buqt2rw523",
+    "discovery_source": "Scripps Institution of Oceanography — Bluesky",
+    "evidence": "post only",
+    "intro_title": "November Pacific heat anomaly reaches 16°F above normal",
+    "teaser": "Argo floats detected extreme warming in the tropical Pacific region that drives El Niño, signalling potential bleaching conditions ahead.",
+    "relevance": "0.78"
+   }
+  },
+  {
+   "source_id": "frontiers-marine",
+   "source_name": "Frontiers in Marine Science — Journal",
+   "title": "Disturbance, herbivory, and the trajectory of reef substrate composition in the middle Florida Keys",
+   "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.1981723",
+   "published_at": "2026-12-22T00:00:00Z",
+   "author": "Tara J. Cronin",
+   "raw_text": "Prior research has hypothesized that the rapid transition of Caribbean coral reefs from high coral cover to high macroalgae cover may be due to strong negative substrate associations and/or the loss of herbivory leading to alternate states that once shifted are difficult to reverse. Here, we evaluate the community structure of coral reefs in the middle Florida Keys over 14 years spanning multiple disturbances to answer the following questions. (1) How has substrate cover changed over the past decade including acute responses to disturbance? (2) Are reefs becoming more similar in substrate composition? (3) To what extent is macroalgae abundance related to parrotfish biomass? (4) What is the expected substrate cover for these reefs a decade from now? Offshore reefs had the lowest hard coral abundance and declined the least. Mid-channel reefs had intermediate hard coral abundance and declined the most. Nearshore reefs had the highest hard coral abundance with a modest, non-significant decline. Soft corals decreased significantly on offshore and mid-channel reefs during acute stress events. Macroalgae also declined while turf algae increased for all regions. Parrotfish biomass increased in all three regions, but there were no correlations between macroalgal cover and parrotfish biomass. Using rate of change extrapolation, we predict that hard corals and sponges will persist on nearshore and offshore reefs while soft corals will decrease. Fleshy macroalgae will be replaced by turf algae. Parrotfish biomass will rise with a shift toward more scraper species nearshore and algae feeders offshore. These observations and projections strongly suggest that there is little evidence for a trade-off between hard corals and macroalgae nor is there evidence of an indirect benefit of parrotfish herbivory on hard coral cover.",
+   "category_hint": "Wild Reefs",
+   "extra": {
+    "section": "Journal",
+    "intro_title": "Florida Keys reefs show persistent algae dominance",
+    "teaser": "Fourteen years of data suggest Caribbean reefs may be locked into macroalgae-dominated states by both substrate properties and reduced herbivory.",
+    "relevance": "0.78"
+   }
+  },
+  {
+   "source_id": "reefbuilders",
+   "source_name": "Reef Builders",
+   "title": "Fire Hazard and Emergency Stop-Sale Order",
+   "url": "https://reefbuilders.com/2026/12/24/fire-hazard-and-emergency-stop-sale-order/",
+   "published_at": "2026-12-24T19:57:25Z",
+   "author": "Raj Shingadia",
+   "raw_text": "If, like me, you have your RODI and saltwater vats in the garage, then you’ve certainly faced the dilemma of freezing water changes and top-offs in the middle of winter. I know I’m not the only one that’s strung together multiple aquarium heaters on an extension cord in an attempt to heat the water, resulting&#8230; Source",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "intro_title": "Fire hazard in winter heating setups",
+    "teaser": "A common winter heating method—chaining aquarium heaters on extension cords—has been banned after fire risk documentation.",
+    "gist": "An electric-heating setup for winter water changes presents a documented fire hazard, triggering a stop-sale order. Hobbyists using extension cords to heat RODI and saltwater must review their winter heating methods immediately.",
+    "relevance": "0.75"
+   }
+  },
+  {
+   "source_id": "frontiers-marine",
+   "source_name": "Frontiers in Marine Science — Journal",
+   "title": "Contrasting benthic trajectories of coastal and insular coral communities under thermal extremes in the Central Mexican Pacific",
+   "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.2041980",
+   "published_at": "2026-12-23T00:00:00Z",
+   "author": "Amílcar Leví Cupul-Magaña",
+   "raw_text": "Benthic composition is a key indicator of coral community condition because it reflects changes in habitat structure, ecological function, and responses to disturbance. This study evaluated spatio-temporal variation in benthic community composition between a coastal coral community, Cuastecomates Cove (CC), and an insular protected area, Islas Marietas National Park (IMNP), from 2012 to 2025. Although both sites were influenced by regional climatic variability, they exhibited contrasting patterns of benthic community change. Temporal differences were mainly explained by changes in Pocillopora cover, shifts in rock, sand, rubble, and macroalgae, and local patterns. At the local level, a Category II marine heatwave spanning late 2023 and the first half of 2024 at CC was followed by a gradual decline in reef-building coral cover, accompanied by increases in rock, sand, rubble, and calcareous algae. In IMNP, coral cover increased until 2023, then declined abruptly in 2024–2025, with the near-total loss of branching Pocillopora at shallow sites during a Category III marine heatwave. Environmental analyses associated IMNP with greater accumulated thermal stress, whereas CC was associated with higher sea surface temperature, chlorophyll-a, and light attenuation. These results suggest that differences in accumulated thermal stress and local environmental conditions shaped distinct responses. In insular coral reefs, thermal stress from 2023 to 2025 coincided with abrupt declines and major shifts in community composition. In contrast, the coastal community exhibited a more gradual decline in coral cover, suggesting distinct temporal patterns of benthic change between reef systems.",
+   "category_hint": "Wild Reefs",
+   "extra": {
+    "section": "Journal",
+    "intro_title": "Mexican reefs show divergent responses to heat stress",
+    "teaser": "Two nearby Pacific sites exposed to the same climate drivers exhibited strikingly different shifts in coral dominance, suggesting local factors shape thermal resilience.",
+    "relevance": "0.75",
+    "similar": "1"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Coral Reefs",
+   "title": "Heat stress response of symbiotic and non-symbiotic coral cells",
+   "url": "https://doi.org/10.1007/s00338-026-03020-9",
+   "published_at": "2026-12-20T00:00:00Z",
+   "author": "Daniel Aagren Nielsen et al.",
+   "raw_text": "Ocean warming is causing ongoing destruction to coral reefs around the globe via its detrimental effect on the vital relationship between reef building scleractinian corals and their endosymbiotic microalgal partners of the family Symbiodiniaceae. Despite extensive research and multiple known triggers, a comprehensive, theoretical framework for the expulsion of the symbiotic algae from the coral tissue during heat stress remains enigmatic. Increase in reactive oxygen species (ROS) has long been heralded as an important trigger for bleaching during heat and light stress, but little causative evidence exists. To elucidate connections between symbiont and host metabolic states, here we employed single-cell fluorescence microscopy analyses to explore the effect of mild, high and acute heat stress (27–33 °C, 2–10 days exposure) on physiological parameters (general metabolic activity, ROS production and antioxidant capacity) of endosymbiotic and non-symbiotic animal cells in the hard coral Acropora millepora. These parameters were correlated with bulk F V /F M, cell size and auto-fluorescence of the resident endosymbiotic microalgae to assess the general state of the symbiosis. We found that the response of endosymbiotic versus non-symbiotic coral cells differed with heat stress, with the latter appearing more resilient, maintaining their pool of reduced thiols even at decreased esterase levels. Mild heat stress (2 days at 29 °C) caused a drop in ROS production in endosymbiotic coral cells relative to other treatments and cell types, correlating with signs of increased vitality of the endosymbiotic microalgae, hinting at a possible mechanism of dysbiosis not driven by microalgal metabolic malaise but rather opportunistic endosymbiont growth advantage.",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "venue": "Coral Reefs",
+    "section": "Journal",
+    "doi": "https://doi.org/10.1007/s00338-026-03020-9",
+    "intro_title": "Study probes cellular pathways driving coral bleaching",
+    "teaser": "Researchers investigate how heat activates the cellular signals that cause corals to expel their algae.",
+    "gist": "Research examines how heat stress triggers bleaching by studying symbiotic and non-symbiotic coral cells and the role of reactive oxygen species. Understanding the cellular mechanism of bleaching could reveal intervention points for protecting corals.",
+    "relevance": "0.75"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Marine Policy",
+   "title": "Benefit-cost analysis in coral reef restoration",
+   "url": "https://doi.org/10.1016/j.marpol.2026.107404",
+   "published_at": "2026-12-23T00:00:00Z",
+   "author": "Tara Abrina et al.",
+   "raw_text": "Uncertainties about the future of coral reefs drive the increase in coral restoration efforts globally. Assessing the broader impacts of coral restoration to humans is crucial for continued public and funding support. The Benefit-Cost Analysis (BCA) may be useful for this assessment; however, there is substantial variation in the valuation, treatment of uncertainties, and distribution in coral restoration BCAs. We mapped out these methodological variations in coral restoration literature. Conducting a systematic review, we find a paucity of formal BCAs, which we distinguish from cost-effectiveness analyses, partial, and qualitative BCAs. While variations are a feature of modeling, context-specific BCAs are more transparent and flexible in addressing BCA issues than global, meta-analytical BCAs. Although this suggests a limitation of the BCA to assess coral reef interventions at the global scale, it may be appropriate for the small scale of most coral restoration projects. Most formal BCAs also do not include a distribution analysis. The context-dependence of BCAs suggests there is much potential for stakeholder engagement through mediated modeling. That said, BCA has the potential to be used in more deliberative decision-making at the local level, which could translate to continued support for coral restoration at the global level.",
+   "category_hint": "Wild Reefs",
+   "extra": {
+    "venue": "Marine Policy",
+    "section": "Journal",
+    "doi": "https://doi.org/10.1016/j.marpol.2026.107404",
+    "intro_title": "Coral restoration needs rigorous economic evaluation",
+    "teaser": "Existing benefit-cost analyses of restoration vary wildly in method, suggesting the field lacks standards for measuring real conservation returns.",
+    "gist": "A systematic review found wide variation in how coral restoration projects value benefits and costs, and a scarcity of formal analyses. Sound valuation methods strengthen the case for restoration funding and help identify which projects deliver real conservation gain.",
+    "relevance": "0.72"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Microorganisms",
+   "title": "Prokaryotic Community Structure and Assembly Patterns in Gorgonian Corals from the South China Sea",
+   "url": "https://doi.org/10.3390/microorganisms0004758059",
+   "published_at": "2026-12-22T00:00:00Z",
+   "author": "Cheng Zhong et al.",
+   "raw_text": "Although hard-coral microbiomes are well studied, the prokaryotic community associated with gorgonian corals, particularly from the South China Sea, remains poorly characterized. Here, 16S rRNA gene V4-V5 high-throughput sequencing was used to compare the prokaryotic community among five gorgonian coral species (Paramuricea sp. (Ps), Melithaea ochracea (Mo), Astrogorgia sinensis (As), Melithaea squamata (Ms), and Euplexaura curvata (Ec)) from Sanya offshore waters. A total of 48 phyla and 800 genera were recovered, including bacterial and archaeal taxa. All samples were dominated by Pseudomonadota (61.55%), followed by Bacteroidota (14.06%), Planctomycetota (6.11%), Actinomycetota (2.53%), Bdellovibrionota (1.52%), Thermoproteota (1.35%), Cyanobacteriota (1.23%), and Chloroflexota (0.59%). Alpha diversity revealed significant interspecific differences, with Ps highest and Mo lowest. β-diversity identified host species as the predominant driver of community structure, with host-associated clustering and biomarkers: Flavobacterium in Ps, Planctomycetota-related lineages in Mo, Endozoicomonas in As, Nautella in Ms, and Enterobacterales–Pseudomonadales-related taxa in Ec. Based on functional predictions, chemoheterotrophy appeared to be the predominant shared function, whereas stress-tolerant and potentially pathogenic phenotypes were predicted to be widely distributed. Collectively, these results provide evidence that host species identity determines both the taxonomic composition and ecological assembly of gorgonian coral-associated microbiota.",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "venue": "Microorganisms",
+    "section": "Journal",
+    "doi": "https://doi.org/10.3390/microorganisms0004758059",
+    "intro_title": "Gorgonian coral microbiomes characterized",
+    "teaser": "A genetic survey of five gorgonian species reveals complex prokaryotic communities that likely play key roles in coral function and survival.",
+    "gist": "Researchers sequenced bacterial and archaeal communities from five gorgonian coral species in the South China Sea, recovering 48 phyla. Understanding coral microbiomes helps explain how symbionts support coral health and may inform husbandry of these species in captivity.",
+    "relevance": "0.72"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Journal of Tropical Ecology",
+   "title": "Habitat variation of the predatory gastropod Drupella margariticola in tropical marine lakes and coral reefs of the Raja Ampat Islands, Indonesia",
+   "url": "https://doi.org/10.1017/s0266467426100947",
+   "published_at": "2026-12-21T00:00:00Z",
+   "author": "Ludi Parwadani Aji et al.",
+   "raw_text": "Gastropods of the genus Drupella are commonly found on coral reefs. As corallivores, they can contribute to severe coral mortality during population outbreaks. In the Raja Ampat Islands (Southwest Papua, Indonesia), which are known for their karstic limestone landscapes and marine lakes, Drupella margariticola (Broderip, 1833) was observed on coral reefs and in marine high-connectivity lakes that had contact with the surrounding open sea and contained diverse assemblages of hard corals. Unexpectedly, this species was also observed on mussel beds of Brachidontes sp. in a more isolated, low-connectivity lake, where hard corals were absent and mussels appeared to be the only available prey. Low-connectivity lakes are generally known to have higher temperatures, lower salinities, and lower tidal amplitudes than high-connectivity lakes. The occupation of marine lakes with different abiotic conditions and two distinct kinds of prey species suggests that D. margariticola may exhibit trophic flexibility in marine environments that so far have not been studied before with regard to its prey availability.",
+   "category_hint": "Wild Reefs",
+   "extra": {
+    "venue": "Journal of Tropical Ecology",
+    "section": "Journal",
+    "doi": "https://doi.org/10.1017/s0266467426100947",
+    "intro_title": "Corallivorous snail found in multiple habitats",
+    "teaser": "An Indonesian study reveals Drupella margariticola can thrive off coral when isolated, expanding how ecologists understand this reef predator.",
+    "relevance": "0.72"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Journal of Experimental Marine Biology and Ecology",
+   "title": "Physical contact interactions of five soft corals with the scleractinian coral Acropora cf. pulchra (Acroporidae) in North Sulawesi (Indonesia)",
+   "url": "https://doi.org/10.1016/j.jembe.2026.152251",
+   "published_at": "2026-12-24T00:00:00Z",
+   "author": "Medy Ompi et al.",
+   "raw_text": "Changing environmental conditions are causing shifts in benthic dominance on coral reefs, altering global reef composition and function. Soft corals are key living components of many tropical reefs, however, under certain conditions (e.g. disturbed reefs), soft corals can displace hard corals and become the dominating benthic organism. In the Indo-Pacific, soft coral-dominated reefs are the most common alternative reef type (i.e. non-hard-coral-dominated). However, limited knowledge exists on the extent of soft coral impacts on hard corals. This study used field experiments to investigate contact interactions between five soft coral species (Capnella imbricata, Conglomeratusclera coerulea, Sclerophytum flexibile, Lobophytum crassum, and Xenia sp.) and a branching hard coral (Acropora cf. pulchra) on Bangka Island, North Sulawesi, Indonesia. Damage to A. cf. pulchra was assessed through observations of bleaching, necrosis, algal cover and mucus production. All soft coral species induced damage to A. cf. pulchra, however the severity of damage was species-specific. Xenia sp. induced the greatest damage resulting in increased hard coral bleaching, necrosis, algal cover and mucus production. S. flexibile and C. imbricata had the weakest effects on A. cf. pulchra. Bleaching was highest at the soft-hard coral interaction point compared to the whole hard coral fragment, demonstrating the role of direct contact in interaction outcomes. These findings suggest soft corals are aggressive competitors, potentially involving shading, abrasion, physical contact or allelopathic mechanisms in the competitive replacement of hard coral and their proliferation on coral reefs. As soft coral dominance increases on Indo-Pacific reefs, understanding these competitive interactions is essential for informing reef conservation and restoration.",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "venue": "Journal of Experimental Marine Biology and Ecology",
+    "section": "Journal",
+    "doi": "https://doi.org/10.1016/j.jembe.2026.152251",
+    "intro_title": "Soft coral competition with hard corals quantified",
+    "teaser": "New field data reveals how five soft-coral species physically interact with and displace hard corals—relevant to both wild and captive reefs.",
+    "gist": "Field experiments in Indonesia document physical contact between five soft corals and Acropora pulchra, with direct implications for hard-coral displacement on reefs. Results clarify soft-coral impacts on hard corals in home and wild reef systems.",
+    "relevance": "0.70"
+   }
+  },
+  {
+   "source_id": "openalex-reef-fish",
+   "source_name": "Regional Studies in Marine Science",
+   "title": "First characterisation of shallow-water fish communities in Santo Antão, Cabo Verde: Patterns and conservation needs",
+   "url": "https://doi.org/10.1016/j.rsma.2026.105818",
+   "published_at": "2026-12-23T00:00:00Z",
+   "author": "Tristan Ornelas et al.",
+   "raw_text": "Shallow‑water reef fish assemblages play essential ecological and socioeconomic roles but remain poorly characterised across many Small Island Developing States, including Cabo Verde. The island of Santo Antão in Cabo Verde lacks baseline data on its reef fish communities, despite its conservation significance. We surveyed shallow-water reef fish at 28 sites across two campaigns (November 2022, June 2023) using video-transects. We recorded 54 taxa (out of which 45 could be identified to species level), including seven Cabo Verde endemics, and counted 41,201 individuals across 89 transects. Community composition and density of fish varied strongly among sites and were primarily structured by habitat complexity, with high complexity sites supporting greater Shannon diversity (H´) and higher densities, while fishing pressure had weaker, less consistent effects. Multivariate analyses (db-RDA [capscale], PERMANOVA and manyglm) identified habitat complexity as the dominant predictor of compositional differences. Assemblages were numerically dominated by the Pomacentridae family, though high dominance coincided with reduced diversity at some sites. These results provide the first island-scale baseline for Santo Antão’s reef fish communities, identify local biodiversity hotspots and ecologically distinct sites, and supply essential data to support adaptive, co-managed conservation and fisheries measures in Cabo Verde.",
+   "category_hint": "Wild Reefs",
+   "extra": {
+    "venue": "Regional Studies in Marine Science",
+    "section": "Journal",
+    "doi": "https://doi.org/10.1016/j.rsma.2026.105818",
+    "intro_title": "Cabo Verde reef fish baseline established",
+    "teaser": "Surveys off Santo Antão documented 54 fish taxa including seven endemic species using video transects, providing the island's first standardized fish community data.",
+    "relevance": "0.68"
+   }
+  },
+  {
+   "source_id": "reefs",
+   "source_name": "Reefs.com",
+   "title": "Sicce Syncra SDC 3.0 Tested: Real Flow, Head and Power Draw at Every Controller Level",
+   "url": "https://reefs.com/sicce-syncra-sdc-3-0-tested-flow-head-power/",
+   "published_at": "2026-12-21T20:00:16Z",
+   "author": "danireef",
+   "raw_text": "After the Syncra Silent 1.5 and the Syncra Silent 2.0 , the Sicce Syncra SDC 3.0 landed in the DaniReef LAB. This time everything changes: no longer an AC pump with mechanical adjustment, but a 24 V DC pump with electronic flow control through a Wi-Fi controller and the ContrALL app.&#8230; The post Sicce Syncra SDC 3.0 Tested: Real Flow, Head and Power Draw at Every Controller Level appeared first on Reefs.com .",
+   "category_hint": "Community",
+   "extra": {
+    "intro_title": "Sicce releases Wi-Fi controllable DC pump",
+    "teaser": "The Syncra SDC 3.0 ditches mechanical control for electronic adjustment through smartphone app.",
+    "gist": "Sicce released the Syncra SDC 3.0, a 24-volt DC pump with Wi-Fi control and electronic flow adjustment via app, replacing mechanical adjustment. Hobbyists upgrading to programmable flow control now have a third-party alternative with published performance data.",
+    "relevance": "0.68",
+    "beat": "Product"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "ISPRS Journal of Photogrammetry and Remote Sensing",
+   "title": "Building transferable spectral libraries for coral reef benthic habitat mapping: Equipment and geographic considerations",
+   "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.035",
+   "published_at": "2026-12-21T00:00:00Z",
+   "author": "Joanna N. Smart et al.",
+   "raw_text": "Hyperspectral remote sensing from satellites, aircraft and drones offers potential for mapping and monitoring several attributes of coral reefs. Appropriate spectral libraries can be a key part of these approaches. Despite an increasing deployment of hyperspectral sensors, there is limited consensus on optimal methods for collecting underwater spectral signatures and libraries, and how these spectral signatures of coral benthic features vary between locations. Using an Analytical Spectral Devices handheld-2 UVNIR spectrometer, we assessed how collection method (LED lighting and field of view) and site of collection (Heron Reef, QLD and Coral Bay, WA) affect the submerged spectral reflectance signatures of coral reef benthic features. We compared differences in spectral reflectance signatures with Spectral Angle Mapper (SAM). Equipment configuration substantially altered spectral reflectance signatures, with artificial LED illumination producing an absorption feature in reflectance near 450 nm in 12 benthic substrate types. The extent to which equipment configuration altered spectral signatures varied across benthic substrate types. Site variability in spectral reflectance signatures increased with benthic substrate thematic resolution: at fine classification levels (e.g. coral colours and morphology), large differences in spectral reflectance were observed between locations, while broad categories (e.g. live coral, macroalgae, sand) showed spectral similarity between sites. To enable effective use of spectral libraries for coral reef mapping across different satellite sensors and reef locations, we recommend that in situ collection of spectral reflectance libraries be conducted under ambient lighting with field-of-view configurations that appropriately encompass target morphological variability, as these conditions most closely approximate the illumination geometry and integration characteristics that airborne and satellite sensors observe. These results suggest tha",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+    "section": "Journal",
+    "doi": "https://doi.org/10.1016/j.isprsjprs.2026.12.035",
+    "intro_title": "Method for transferable reef spectral mapping",
+    "teaser": "Scientists optimizing how to collect underwater light signatures so satellite and drone imagery can map reefs consistently worldwide.",
+    "relevance": "0.68"
+   }
+  },
+  {
+   "source_id": "yt-wwc",
+   "source_name": "World Wide Corals",
+   "title": "A Reef Store Inside a Seafood Restaurant! | Mexico City Coral Tour",
+   "url": "https://www.youtube.com/watch?v=tRg4OasgUiA",
+   "published_at": "2026-12-24T21:00:29Z",
+   "author": "World Wide Corals",
+   "raw_text": "Vic is still in Mexico City visiting a setup unlike anything we’ve filmed before: a thriving, 9-year-old mixed reef inside a bustling seafood restaurant, with a full retail coral store tucked away on the second floor! What started when Mike’s wife wanted a holding tank for fresh restaurant clams quickly turned into a daily-fragged reef display running zero routine water changes, 950 PAR under angled Radions, and a homemade seafood mash straight from the kitchen. (Turn on English captions or YouTube’s auto-translate in your settings!) In this video: • Inside a 9-year-old mixed reef built in a Mexico City seafood restaurant—plus the story of how live clams sparked a full-blown coral shop upstairs. • Why Mike runs 4 original VorTech MP40s on Reef Crest mode and mounts 8 Radion XR15 Gen 6 LEDs at an angle inside his canopy to eliminate shadows. • Balanced nutrients for daily fragging: Keeping nitrates at 8–10 ppm and phosphates at 0.08 ppm so corals handle cutting and transport stress. • Zero routine water changes & simple filtration: Replacing water naturally through coral sales, running a calcium reactor with a second chamber, and dosing ICP-guided trace elements into the ATO. • Upstairs tour of Reef School: Exploring the second-floor retail space, official Neptune Systems Apex warranty center in Mexico, and how higher nutrients help shipped corals acclimate. • Marine aquariums, corals, and equipment in Mexico | Reef School Mexico https://pshop.reefschoolmexico.com/ • Mariscos Baby Fish Seafood Restaurant · Álvaro Obregón, Ciudad de México, Cd. de México https://maps.app.goo.gl/oshsp4bprwGcPPoB7?g_st=aw World Wide Corals: At World Wide Corals, seeing how hobbyists turn pure passion into thriving coral businesses reminds us why this community is so special. Whether it’s keeping filtration simple right next to a restaurant kitchen or dialing in nutrition so corals handle fragging stress, real-world adaptability is what keeps reef tanks thriving for nearly a decade. What",
+   "category_hint": "Community",
+   "extra": {
+    "video_id": "tRg4OasgUiA",
+    "duration_s": "1355",
+    "intro_title": "Reef inside a seafood restaurant",
+    "teaser": "A working mixed reef in a busy restaurant demonstrates stable husbandry without water changes—and reveals how diverse nutrient sources can sustain a system.",
+    "relevance": "0.65"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "International Journal of Research and Innovation in Applied Science",
+   "title": "Ecological Characterization of Corals, Invertebrates, and Fish of the Coral Reef of Mohéli National Park (MNP), Comoros: Case of the Itsamia Site",
+   "url": "https://doi.org/10.51584/ijrias.2026.11120076",
+   "published_at": "2026-12-23T00:00:00Z",
+   "author": "Ali Said et al.",
+   "raw_text": "This study aims to conduct an ecological inventory of corals (hard and soft corals), benthic invertebrates, and reef fish at the Itsamia site, in order to contribute to a better understanding of marine biodiversity and provide baseline data useful for the management and conservation of this reef. These organisms, which play a key role in regulating algae and maintaining the trophic balance of the reef, remain poorly documented in the country. To achieve this objective, the Reef Check method was used as a sampling technique. It allows the assessment of coral reef health through simple biological and benthic indicators measured along standardized underwater transects. The method was applied across six transects to identify the different groups of organisms and substrates. The surveys revealed remarkable reef biodiversity, dominated by hard corals (18.8%), particularly Acropora, Porites, and Turbinaria, while soft corals were less abundant (5,5 %). Three species of invertebrates were observed: Charonia tritonis, Octopus cyanea, and Diadema setosum. The ichthyofauna was also rich and diverse, with 82 individuals belonging to 15 taxa, including wrasses (Cheilinus lunulatus, Cheilinus undulatus, and Thalassoma sp.); cornetfishes (Fistularia tabacaria and Fistularia commersonii); triggerfishes (Sufflamen bursa, Balistapus undulatus, and Odonus niger); groupers (Variola louti and Epinephelus sp.); damselfishes (Amphiprion nigripes, Chromis viridis, and Abudefduf vaigiensis); and surgeonfishes (Acanthurus lineatus and Acanthurus leucosternon). These results will contribute to guiding sustainable management strategies for Mohéli National Park and strengthening efforts to conserve regional marine biodiversity. This study highlights the urgent need to reinforce conservation measures in response to the growing threats posed by climate change and anthropogenic pressures.",
+   "category_hint": "Wild Reefs",
+   "extra": {
+    "venue": "International Journal of Research and Innovation in Applied Science",
+    "section": "Journal",
+    "doi": "https://doi.org/10.51584/ijrias.2026.11120076",
+    "intro_title": "Comoros reef baseline inventory complete",
+    "teaser": "Researchers used Reef Check methods to document coral and fish diversity at an understudied site, creating a foundation for monitoring.",
+    "relevance": "0.65"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Journal of Tropical Biodiversity and Biotechnology",
+   "title": "The Relationship Between Live Hard Coral Cover and the Abundance of Chaetodontidae Reef Fishes in Tabuhan Island, Banyuwangi",
+   "url": "https://doi.org/10.22146/jtbb.26895",
+   "published_at": "2026-12-22T00:00:00Z",
+   "author": "Awal Ramadhan et al.",
+   "raw_text": "Tabuhan Island, Banyuwangi has a well-preserved coral reef ecosystem that is utilized for various ecotourism activities such as snorkelling and diving. In addition, the area also served as a site for traditional fishing and the collection of ornamental reef fish. The aim of this study was to determine the condition of live hard coral cover, the abundance of Chaetodontidae reef fish, and the relationship between live hard coral cover and the abundance of Chaetodontidae reef fish. The research employed a survey method at three locations with different conditions. Data on coral cover were collected using the Underwater Photo Transect (UPT) method, while data on Chaetodontidae fish were carried out using the Underwater Visual Census (UVC) method. The relationship between live hard coral cover and the abundance of Chaetodontidae were analysed using Pearson correlation. The results showed that the coral cover condition in Tabuhan Island was categorized as moderate, with a percentage of 49.11 %. Porites was the most commonly genus found in the location. The abundance of Chaetodontidae reef fish ranged from 0.080 ind m-2 to 0.216 ind m-2. The most frequently observed species was Chaetodon kleinii. Pearson correlation analysis indicated a strong positive relationship between coral cover condition and the abundance of Chaetodontidae, with a correlation coefficient of r=0.999. The better the coral cover condition in Tabuhan Island, the higher the abundance of Chaetodontidae fish. Coral reef ecosystem conservation efforts should be a top priority to ensure the sustainability of Chaetodontidae populations.",
+   "category_hint": "Wild Reefs",
+   "extra": {
+    "venue": "Journal of Tropical Biodiversity and Biotechnology",
+    "section": "Journal",
+    "doi": "https://doi.org/10.22146/jtbb.26895",
+    "intro_title": "Coral cover and butterflyfish tied to reef health",
+    "teaser": "Indonesian research links hard coral abundance directly to populations of the reef fish most dependent on them.",
+    "gist": "A survey at Tabuhan Island examined the relationship between live coral cover and butterflyfish abundance across three reef sites. Butterflyfish depend on live coral for food and shelter, making this relationship a key indicator of reef ecosystem health.",
+    "relevance": "0.65"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Jurnal Intelek Dan Cendikiawan Nusantara",
+   "title": "Wildfire, Thermal Stress, and the Coral Microbiome: A Review of Threats and Intervention Potential for Indonesian Reefs",
+   "url": "https://jicnusantara.com/index.php/jicn/article/view/8714",
+   "published_at": "2026-12-20T00:00:00Z",
+   "author": "Nisrina Tari",
+   "raw_text": "Indonesia harbours the world's largest and most biodiverse coral reef ecosystems, encompassing over 32,000 km² of reef and approximately 10% of global shallow reef area, yet its reefs face increasing thermal stress and other environmental disturbances. Wildfire-derived aerosols, particulates, ash, and organic compounds can reach marine environments, while experimental studies show that these materials impair coral physiology and alter coral-associated microbial communities. This structured narrative review synthesises primary research on Indonesian reef thermal vulnerability, wildfire transport and exposure, microbiome responses, and beneficial microorganisms for corals (BMCs). Evidence indicates that wildfire particulates can reduce photosynthesis and calcification and disrupt bacterial diversity and sulfur metabolism; selected BMC interventions have improved coral performance during thermal stress in non-Indonesian systems. Indonesian studies demonstrate local capacity for coral microbiome characterisation and bacterial disease biocontrol, but the effects of combined wildfire and heat exposure remain insufficiently characterised in Indonesian reefs. Priorities include integrated fire–reef monitoring, factorial exposure experiments, and staged evaluation of locally derived microbial interventions.",
+   "category_hint": "Wild Reefs",
+   "extra": {
+    "venue": "Jurnal Intelek Dan Cendikiawan Nusantara",
+    "section": "Journal",
+    "intro_title": "Review links wildfire smoke and heat stress to Indonesian reef decline",
+    "teaser": "Wildfire particles reaching marine environments impair coral physiology alongside thermal stress in the world's most biodiverse reef region.",
+    "gist": "A review examines how wildfire aerosols and thermal stress harm Indonesian reefs through physiological damage and shifts in coral-associated microbial communities. Indonesia's reefs face compounded threats that could alter how corals respond to and recover from stress.",
+    "relevance": "0.65"
+   }
+  },
+  {
+   "source_id": "yt-reefdudes",
+   "source_name": "ReefDudes",
+   "title": "The Future of Reef Tank Technology - Can It All Work Together?  ft. Terence and Joe from AvidAqua",
+   "url": "https://www.youtube.com/watch?v=8YJgAju6fAw",
+   "published_at": "2026-12-24T13:29:44Z",
+   "author": "ReefDudes",
+   "raw_text": "Join Terence, Joe and me as we talk about breaking down the walled gardens of aquarium technology and ask the big question… can't all our reef tank equipment just play nice and work together? We'll explore some exciting new features, cross-brand integrations, the AvidAqua InSight display and a seriously cool 3D interactive aquarium interface designed to simplify reef tank management. Could this be the future of aquarium control? More freedom to choose the equipment we love, fewer barriers between brands and a simpler way to manage our reefs. Lots of cool tech to explore, live demos and great discussion. Bring your questions. This should be a fun one! Looking to pick up an Insight? https://bulkreefsupply.sjv.io/jRk40n Join the Community https://www.facebook.com/groups/reefdudes Eyecandy https://www.instagram.com/reefdudes/ Ask a question http://reefdudes.com/ask Want to support the channel? Purchase your gear through my Amazon link TG-7 https://amzn.to/4dHqOyi BRS https://bulkreefsupply.sjv.io/avidaqua or become a Patreon https://www.patreon.com/reefdudes",
+   "category_hint": "Community",
+   "extra": {
+    "video_id": "8YJgAju6fAw",
+    "duration_s": "4254",
+    "intro_title": "Cross-brand reef tank control in development",
+    "teaser": "AvidAqua is working toward aquarium tech that lets hobbyists mix brands—and control them all from one interface.",
+    "gist": "AvidAqua is demonstrating cross-brand equipment integration, a 3D interactive interface, and other reef-tank technology features designed to break equipment \"walled gardens.\" Simplified control across brands could reduce purchasing lock-in for reefkeepers.",
+    "relevance": "0.60",
+    "beat": "Product"
+   }
+  },
+  {
+   "source_id": "reefs",
+   "source_name": "Reefs.com",
+   "title": "Inside Red Starfish: How a Chinese Protein Skimmer Factory Works (Video)",
+   "url": "https://reefs.com/inside-red-starfish-chinese-protein-skimmer-factory/",
+   "published_at": "2026-12-23T20:00:51Z",
+   "author": "danireef",
+   "raw_text": "What’s behind a protein skimmer? Not how it works, but how it’s born: who cuts the acrylic, who glues it, who fits the pump and who tests it before it lands in your sump. During our trip to China for CIPS 2026 , we got the chance to find out: Red Starfish opened the doors of its factory in Zhongshan, Guangdong province.&#8230; The post Inside Red Starfish: How a Chinese Protein Skimmer Factory Works (Video) appeared first on Reefs.com .",
+   "category_hint": "Community",
+   "extra": {
+    "intro_title": "Red Starfish factory visit reveals skimmer assembly",
+    "teaser": "Inside a Chinese protein-skimmer factory: how Red Starfish cuts acrylic, glues components, and tests units before shipment.",
+    "gist": "Red Starfish opened its Guangdong factory to media, showing manufacturing of its protein skimmers. Factory transparency on acrylic cutting, assembly, and testing offers hobbyists insight into the assembly of a critical piece of reef equipment.",
+    "relevance": "0.60",
+    "beat": "Manufacturing"
+   }
+  },
+  {
+   "source_id": "openalex-coral",
+   "source_name": "Jurnal Biologi Tropis",
+   "title": "Integrating Biodiversity and Local Knowledge: The Role of Gastropods and Bivalves in the Coral Reef Ecosystem of Dondon Beach, Central Lombok, Indonesia",
+   "url": "https://doi.org/10.29303/jbt.v26i4b.13929",
+   "published_at": "2026-12-23T00:00:00Z",
+   "author": "Dining Aidil Candri et al.",
+   "raw_text": "Mollusks are a dominant component of the macrobenthic fauna in tropical coastal ecosystems and are widely used as indicators of habitat quality. This study documented the diversity and ethnomolluscan utilization of bivalves and gastropods in the coral reef habitat at Dondon Beach, Central Lombok, Indonesia. Specimens were collected in June 2025 using opportunistic sampling and identified by shell morphology, and structured interviews were conducted with 20 respondents representing various stakeholder groups. This design supports a descriptive species inventory rather than a statistically robust estimate of abundance. A total of 23 species were recorded on the coral reef, comprising five bivalves and 18 gastropods. Water quality was within ranges suitable for mollusks: pH 7.72, temperature 29.8°C, salinity 35‰, and water transparency 100%. Variation in shell morphology reflects adaptation to local habitat conditions. Local communities utilize several reef-associated taxa, mainly for food, although utilization remains largely subsistence. These findings highlight the ecological importance and socioeconomic value of mollusks and the need for integrated, community-based coastal management at Dondon Beach.",
+   "category_hint": "Wild Reefs",
+   "extra": {
+    "venue": "Jurnal Biologi Tropis",
+    "section": "Journal",
+    "doi": "https://doi.org/10.29303/jbt.v26i4b.13929",
+    "intro_title": "Indonesian reef mollusks documented",
+    "teaser": "A survey of bivalves and gastropods at Dondon Beach integrated biodiversity inventory with interviews about local use and stakeholder perspectives.",
+    "relevance": "0.60"
+   }
+  },
+  {
+   "source_id": "scripps-bsky",
+   "source_name": "kpbs.org",
+   "title": "What record-high sea temperatures mean for San Diego's marine life",
+   "url": "https://www.kpbs.org/podcasts/kpbs-midday-edition/what-record-high-sea-temperatures-mean-for-san-diegos-marine-life",
+   "published_at": "2026-12-18T17:29:00Z",
+   "author": null,
+   "raw_text": "San Diego's oceans are warming. How are record-high sea temperatures changing our local marine ecosystem?\nPost: 🌡️ We know the ocean off San Diego is extra warm right now, but how are the elevated temperatures impacting marine life? Scripps Oceanography marine biologist Brice Semmens sat down with KPBS to share more.",
+   "category_hint": "Wild Reefs",
+   "extra": {
+    "discovered_via": "https://bsky.app/profile/scrippsocean.bsky.social/post/3n4xjg3r4dp2k",
+    "discovery_source": "Scripps Institution of Oceanography — Bluesky",
+    "evidence": "link preview",
+    "intro_title": "San Diego ocean warming reaches record levels",
+    "teaser": "Record sea temperatures off San Diego are reshaping the region's marine ecosystem, according to Scripps oceanographers.",
+    "gist": "San Diego's waters are experiencing record-high temperatures; marine biologist Brice Semmels discusses impacts on local marine life. Warming off California signals broader changes affecting reef systems and cold-water species range.",
+    "relevance": "0.60"
+   }
+  },
+  {
+   "source_id": "frontiers-marine",
+   "source_name": "Frontiers in Marine Science — Journal",
+   "title": "Percent cover and module layout of artificial reef units shape short-term aggregation in two temperate reef fishes",
+   "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.1992155",
+   "published_at": "2026-12-24T00:00:00Z",
+   "author": "Qi Wang",
+   "raw_text": "Reef units assembled from identical modules can offer very different habitat, yet the effects of module cover and arrangement within a fixed unit footprint are rarely isolated. In a static-water laboratory assay, we quantified short-term reef-zone aggregation of two coastal fishes, Hexagrammos otakii and Sebastes schlegelii, in a 7 × 2 m concrete channel divided into a reef-unit zone with 18 grid positions and a bare-bottom control zone. The aggregation rate was the percentage of released fish recorded in the reef-unit zone at the end of each 30-min trial. Experiment 1 screened seven cover levels (0–60%) and five module layouts with H. otakii at 100 individuals (n = 5). Experiment 2 used the selected cross-shaped hollow layout to test species identity, density (50, 100 and 150 individuals), body length ( 10 cm) and a 50:50 mixed-species treatment. At 0% cover, where both compartments were bare, the reef-zone side retained 16.80 percentage points (pp) more fish than the control side (58.40% vs 41.60%, P = 0.004), a side bias that rules out 0% cover as an unbiased no-reef baseline. Occupancy rose from 45.48% at 10% cover to about 63% at 20–40% and to 71.76–72.04% at 50–60%; 50% and 60% were equivalent within a ±5 pp margin (P = 0.006), so 50% is a cost-efficient reference rather than an ecological optimum. Layout effects were significant at 10–50% cover (P < 0.05) but not at 60% (P = 0.55), and the leading layout changed with cover. At 100 individuals S. schlegelii aggregated more strongly than H. otakii (90.60% vs 80.00%), and the two species responded differently to density; body length had no detectable effect, although wide confidence intervals do not exclude a moderate one. In the mixture each species was stocked at 50 individuals, so the decline of S. schlegelii is confounded with conspecific density and is not evidence of competitive exclusion. These results define design principles for reef units and generate field-testable hypotheses; they do not demonstrate ",
+   "category_hint": "Husbandry & Science",
+   "extra": {
+    "section": "Journal",
+    "intro_title": "Artificial reef module design affects fish behavior",
+    "teaser": "How much coverage and how modules are arranged both shift where fish choose to spend time—findings applicable to tank aquascaping.",
+    "gist": "Lab tests show that the cover and arrangement of modular artificial reef units significantly affects fish aggregation behavior in two temperate species. Results may help inform design of aquarium reef structures or public-aquarium exhibits.",
+    "relevance": "0.55",
+    "similar": "1"
+   }
+  },
+  {
+   "source_id": "frontiers-marine",
+   "source_name": "Frontiers in Marine Science — Journal",
+   "title": "First photographic record of the lobate ctenophore Leucothea in Atlantic Canadian waters",
+   "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.2062083",
+   "published_at": "2026-12-22T00:00:00Z",
+   "author": "Halldis Ringvold",
+   "raw_text": "The diversity and distribution of gelatinous zooplankton in Atlantic Canadian waters remain incompletely documented. Here, we report the first photographic record of the lobate ctenophore Leucothea cf. multicornis from Nova Scotia, Canada, which is otherwise known from warm-temperate to tropical waters. We observed several specimens during a freediving session near Fox Point Beach on 26 October 2025 and documented them with photographs. One photographed specimen measured approximately 18 cm in length and exhibited morphological characteristics consistent with L. cf. multicornis, including long substomodaeal ctene rows extending into the oral lobes, complex winding of meridional canals, cylindrical papillae covering the body, and two prominent primary tentacles. The observation occurred within a mixed zooplankton aggregation containing other ctenophores and gelatinous organisms. Although the available morphological evidence supports the provisional identification, the absence of a collected specimen and molecular data prevents definitive confirmation. This occurrence probably represents a transient arrival associated with seasonal oceanographic conditions rather than a previously undocumented component of the regional fauna. This record extends the documented range of Leucothea to Atlantic Canada and shows how opportunistic underwater observations complement marine biodiversity inventories. Further observations and targeted monitoring will be necessary to establish the frequency, seasonality, and persistence of this ctenophore in the region.",
+   "category_hint": "Wild Reefs",
+   "extra": {
+    "section": "Journal",
+    "intro_title": "Tropical ctenophore recorded in Canadian Atlantic waters",
+    "teaser": "A warm-water ctenophore was photographed off Nova Scotia for the first time, suggesting range shifts driven by warming.",
+    "gist": "The first photographic record of the lobate ctenophore Leucothea multicornis in Atlantic Canadian waters extends the known range of a tropical species northward. Range expansions of tropical fauna into cooler waters signal ocean warming and changing reef fauna composition.",
+    "relevance": "0.55"
+   }
+  },
+  {
+   "source_id": "scripps-bsky",
+   "source_name": "scripps.ucsd.edu",
+   "title": "California Mystery Fish Changes Its Tune During Marine Heat Wave",
+   "url": "https://scripps.ucsd.edu/news/california-mystery-fish-changes-its-tune-during-marine-heat-wave",
+   "published_at": "2026-12-21T18:35:00Z",
+   "author": null,
+   "raw_text": "In the deep blue sea, scientists have detected sounds from a mystery fish species off California. Now, new research led by UC San Diego’s Scripps Institution of Oceanography is using these underwater ...\nPost: 🎶 Who’s singing in the deep? Nearly two decades of underwater recordings reveal that a mystery fish chorus was detected farther north during “the Blob” marine heat wave. Scripps scientists are still working to identify the singer! Learn more about the new study. ⤵️",
+   "category_hint": "Wild Reefs",
+   "extra": {
+    "discovered_via": "https://bsky.app/profile/scrippsocean.bsky.social/post/3n576k5gybk2k",
+    "discovery_source": "Scripps Institution of Oceanography — Bluesky",
+    "evidence": "link preview",
+    "intro_title": "Mystery fish chorus moved north during heat wave",
+    "teaser": "An unidentified fish species changed its singing range during California's warmest years, hinting at climate-driven habitat shifts.",
+    "relevance": "0.55"
+   }
+  }
+ ]
+}

@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-25",
+  "href": "issues/2026-12-25.html",
+  "items": 25,
+  "outlets": 19,
+  "lead": "Sicce Syncra SDC 3.0 Tested: Real Flow, Head and Power Draw at Every Controller Level"
+ },
+ {
   "date": "2026-12-18",
   "href": "issues/2026-12-18.html",
   "items": 31,
