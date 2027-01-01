@@ -77,6 +77,19 @@ TEMPO_HEAVY = (
 )
 
 
+def occasion(issue: Issue) -> str:
+    """What the greeting wishes the reader a happy one of.
+
+    The weekday, except in the first issue of a year: "Happy New Year". The
+    first seven days of January hold exactly one Friday, so that is one issue a
+    year and nobody has to remember to put it back. A late fallback run that
+    dates its issue Saturday the 2nd is still covered.
+    """
+    if issue.date.month == 1 and issue.date.day <= 7:
+        return "New Year"
+    return _datefmt(issue.date, "weekday")
+
+
 def tempo(issue: Issue) -> str | None:
     """One sentence about the size of the week, or None on an ordinary one.
 
@@ -373,6 +386,7 @@ def render_issue(
         brand=brand,
         highlights=featured,
         areas=areas,
+        occasion=occasion(issue),
         tempo=tempo(issue),
         canonical_path=canonical_path,
         archive_href=archive_href,
@@ -480,6 +494,7 @@ def render_email(
         brand=brand,
         highlights=featured,
         areas=areas,
+        occasion=occasion(issue),
         tempo=tempo(issue),
         preheader=og_description(issue),
     )
