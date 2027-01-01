@@ -3390,6 +3390,23 @@ def test_the_page_and_the_email_greet_the_reader_identically():
     assert f"welcome back to my {brand.PUBLICATION}!" in render.render_issue(issue)
 
 
+def test_the_first_issue_of_a_year_says_happy_new_year():
+    """On the page and in the email, for that one issue, then back to the day
+    by itself. 2027-01-01 is the Friday; the 2nd is a late fallback run."""
+    def issue(y, m, d):
+        return _sized_issue(20, datetime(y, m, d, 15, tzinfo=UTC))
+
+    for day in (1, 2):
+        for html in (render.render_issue(issue(2027, 1, day)), render.render_email(issue(2027, 1, day))):
+            assert f"Happy New Year, {brand.AUDIENCE}, and welcome back to my {brand.PUBLICATION}!" in html
+            assert "Happy Friday" not in html
+
+    for y, m, d in ((2026, 12, 25), (2027, 1, 8)):
+        for html in (render.render_issue(issue(y, m, d)), render.render_email(issue(y, m, d))):
+            assert f"Happy Friday, {brand.AUDIENCE}" in html
+            assert "New Year" not in html
+
+
 def test_the_catch_up_run_cannot_publish_a_second_issue():
     """Two crons fire on the same Friday. If both built, the second would
     overwrite index.html with whatever few items were new since the first and
