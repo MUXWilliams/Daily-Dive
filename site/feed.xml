@@ -6,7 +6,14 @@
     <description>A weekly digest of saltwater and reef aquarium news. Every item links to its source.</description>
     <language>en</language>
     <atom:link href="https://www.theloneaquarist.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Weekly Dive — 2027-01-01</title>
+      <link>https://www.theloneaquarist.com/issues/2027-01-01.html</link>
+      <guid isPermaLink="true">https://www.theloneaquarist.com/issues/2027-01-01.html</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Lead: Overgrown 200-Gallon Reef With Minimal Lighting! | Guadalajara Tank Tour. 20 stories from 17 outlets</description>
+    </item>
     <item>
       <title>Weekly Dive — 2026-12-25</title>
       <link>https://www.theloneaquarist.com/issues/2026-12-25.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://www.theloneaquarist.com/issues/2026-08-28.html</guid>
       <pubDate>Fri, 28 Aug 2026 00:00:00 GMT</pubDate>
       <description>Lead: R2R LIVE with Dr. Randy Holmes-Farley! How do corals add calcium and carbonate to their skeletons? 36 stories from 22 outlets</description>
-    </item>
-    <item>
-      <title>Weekly Dive — 2026-08-21</title>
-      <link>https://www.theloneaquarist.com/issues/2026-08-21.html</link>
-      <guid isPermaLink="true">https://www.theloneaquarist.com/issues/2026-08-21.html</guid>
-      <pubDate>Fri, 21 Aug 2026 00:00:00 GMT</pubDate>
-      <description>Lead: Jamie's Dinoflagellate Journey. 13 stories from 10 outlets</description>
     </item>
   </channel>
 </rss>
